@@ -1,0 +1,571 @@
+{
+  "n": 2712,
+  "screened": 8192,
+  "selection": {
+    "neither": 5480,
+    "original/always/protected": 2712
+  },
+  "arms": {
+    "original_neutral": {
+      "wins": 416,
+      "roles": {
+        "mafia": 1778,
+        "police": 934
+      },
+      "counts": {
+        "civilian_first_ballots": 16365,
+        "eligible": 11604,
+        "opportunity_2": 5430,
+        "ballot_only_2": 1414,
+        "bundled_2": 1414,
+        "challenge_2": 1414,
+        "follows_true_call": 5772,
+        "opportunity_1": 6140,
+        "opportunity_favors_police": 6027,
+        "ballot_only_1": 9528,
+        "ballot_only_favors_police": 9224,
+        "bundled_1": 5761,
+        "bundled_favors_police": 5470,
+        "challenge_1": 5761,
+        "follows_false_call": 3617,
+        "bundled_0": 4429,
+        "challenge_0": 4429,
+        "ballot_only_0": 662,
+        "opportunity_favors_mafia": 113,
+        "ballot_only_favors_mafia": 304,
+        "bundled_favors_mafia": 291,
+        "opportunity_0": 34
+      },
+      "eligible_games": 2187,
+      "counter_attempt_games": 0,
+      "modified_nights": 2712
+    },
+    "original_ballot_only": {
+      "wins": 578,
+      "roles": {
+        "mafia": 2469,
+        "police": 226,
+        "civilian": 17
+      },
+      "counts": {
+        "civilian_first_ballots": 16365,
+        "eligible": 11604,
+        "opportunity_2": 5430,
+        "ballot_only_2": 1414,
+        "bundled_2": 1414,
+        "challenge_2": 1414,
+        "follows_true_call": 10183,
+        "opportunity_1": 6140,
+        "opportunity_favors_police": 6027,
+        "ballot_only_1": 9528,
+        "ballot_only_favors_police": 9224,
+        "bundled_1": 5761,
+        "bundled_favors_police": 5470,
+        "challenge_1": 9528,
+        "actually_changed": 4736,
+        "bundled_0": 4429,
+        "ballot_only_0": 662,
+        "challenge_0": 662,
+        "opportunity_favors_mafia": 113,
+        "ballot_only_favors_mafia": 304,
+        "bundled_favors_mafia": 291,
+        "follows_false_call": 975,
+        "opportunity_0": 34
+      },
+      "eligible_games": 2187,
+      "counter_attempt_games": 0,
+      "modified_nights": 2712
+    },
+    "original_challenge": {
+      "wins": 580,
+      "roles": {
+        "mafia": 2156,
+        "police": 540,
+        "civilian": 16
+      },
+      "counts": {
+        "civilian_first_ballots": 16365,
+        "eligible": 11604,
+        "opportunity_2": 5430,
+        "ballot_only_2": 1414,
+        "bundled_2": 1414,
+        "challenge_2": 1414,
+        "follows_true_call": 8401,
+        "opportunity_1": 6140,
+        "opportunity_favors_police": 6027,
+        "ballot_only_1": 9528,
+        "ballot_only_favors_police": 9224,
+        "bundled_1": 5761,
+        "bundled_favors_police": 5470,
+        "challenge_1": 5761,
+        "actually_changed": 2928,
+        "bundled_0": 4429,
+        "challenge_0": 4429,
+        "ballot_only_0": 662,
+        "follows_false_call": 2070,
+        "opportunity_favors_mafia": 113,
+        "ballot_only_favors_mafia": 304,
+        "bundled_favors_mafia": 291,
+        "opportunity_0": 34
+      },
+      "eligible_games": 2187,
+      "counter_attempt_games": 0,
+      "modified_nights": 2712
+    },
+    "always_neutral": {
+      "wins": 418,
+      "roles": {
+        "mafia": 1776,
+        "police": 936
+      },
+      "counts": {
+        "nominated": 1361,
+        "attempted": 1361,
+        "fulfilled": 1361,
+        "civilian_first_ballots": 16357,
+        "eligible": 11593,
+        "opportunity_2": 5419,
+        "ballot_only_2": 4600,
+        "bundled_2": 4600,
+        "challenge_2": 4600,
+        "follows_true_call": 5766,
+        "opportunity_1": 6140,
+        "opportunity_favors_police": 6027,
+        "ballot_only_1": 6959,
+        "ballot_only_favors_police": 6027,
+        "bundled_1": 3205,
+        "bundled_favors_police": 2273,
+        "challenge_1": 3205,
+        "redirected": 910,
+        "follows_false_call": 3612,
+        "bundled_0": 3788,
+        "challenge_0": 3788,
+        "ballot_only_favors_mafia": 932,
+        "bundled_favors_mafia": 932,
+        "opportunity_favors_mafia": 113,
+        "opportunity_0": 34,
+        "ballot_only_0": 34
+      },
+      "eligible_games": 2185,
+      "counter_attempt_games": 1361,
+      "modified_nights": 2712
+    },
+    "always_ballot_only": {
+      "wins": 448,
+      "roles": {
+        "mafia": 2182,
+        "police": 483,
+        "civilian": 47
+      },
+      "counts": {
+        "nominated": 1361,
+        "attempted": 1361,
+        "fulfilled": 1361,
+        "civilian_first_ballots": 16357,
+        "eligible": 11593,
+        "opportunity_2": 5419,
+        "ballot_only_2": 4600,
+        "bundled_2": 4600,
+        "challenge_2": 4600,
+        "follows_true_call": 8193,
+        "opportunity_1": 6140,
+        "opportunity_favors_police": 6027,
+        "ballot_only_1": 6959,
+        "ballot_only_favors_police": 6027,
+        "bundled_1": 3205,
+        "bundled_favors_police": 2273,
+        "challenge_1": 6959,
+        "actually_changed": 3340,
+        "redirected": 910,
+        "follows_false_call": 2431,
+        "bundled_0": 3788,
+        "ballot_only_favors_mafia": 932,
+        "bundled_favors_mafia": 932,
+        "opportunity_favors_mafia": 113,
+        "opportunity_0": 34,
+        "ballot_only_0": 34,
+        "challenge_0": 34
+      },
+      "eligible_games": 2185,
+      "counter_attempt_games": 1361,
+      "modified_nights": 2712
+    },
+    "always_challenge": {
+      "wins": 448,
+      "roles": {
+        "mafia": 1867,
+        "police": 798,
+        "civilian": 47
+      },
+      "counts": {
+        "nominated": 1361,
+        "attempted": 1361,
+        "fulfilled": 1361,
+        "civilian_first_ballots": 16357,
+        "eligible": 11593,
+        "opportunity_2": 5419,
+        "ballot_only_2": 4600,
+        "bundled_2": 4600,
+        "challenge_2": 4600,
+        "follows_true_call": 6398,
+        "opportunity_1": 6140,
+        "opportunity_favors_police": 6027,
+        "ballot_only_1": 6959,
+        "ballot_only_favors_police": 6027,
+        "bundled_1": 3205,
+        "bundled_favors_police": 2273,
+        "challenge_1": 3205,
+        "actually_changed": 1545,
+        "redirected": 910,
+        "follows_false_call": 3539,
+        "bundled_0": 3788,
+        "challenge_0": 3788,
+        "ballot_only_favors_mafia": 932,
+        "bundled_favors_mafia": 932,
+        "opportunity_favors_mafia": 113,
+        "opportunity_0": 34,
+        "ballot_only_0": 34
+      },
+      "eligible_games": 2185,
+      "counter_attempt_games": 1361,
+      "modified_nights": 2712
+    }
+  },
+  "outcomes": {
+    "method": "Paired signed tails, Clopper-Pearson marginal bounds with Bonferroni",
+    "confidence": 0.95,
+    "probability_count": 24,
+    "tail_alpha": 0.0010416666666666667,
+    "rates_unit": "proportion",
+    "interactions_direction": "original minus always",
+    "equivalence_margin": 0.01,
+    "effects": {
+      "original": {
+        "ballot_only_minus_neutral": {
+          "n": 2712,
+          "mean": 0.059734513274336286,
+          "signed_sum": 162,
+          "histogram": {
+            "-1": 7,
+            "0": 2536,
+            "1": 169
+          },
+          "ci_simultaneous": [
+            0.04172919573771795,
+            0.07732130606472888
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 169,
+              "negative": 7,
+              "positive_ci": [
+                0.048926694210642364,
+                0.07788639935053839
+              ],
+              "negative_ci": [
+                0.0005650932858095043,
+                0.00719749847292441
+              ]
+            }
+          }
+        },
+        "bundled_minus_neutral": {
+          "n": 2712,
+          "mean": 0.06047197640117994,
+          "signed_sum": 164,
+          "histogram": {
+            "-1": 5,
+            "0": 2538,
+            "1": 169
+          },
+          "ci_simultaneous": [
+            0.04289298371959573,
+            0.07761105901122002
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 169,
+              "negative": 5,
+              "positive_ci": [
+                0.048926694210642364,
+                0.07788639935053839
+              ],
+              "negative_ci": [
+                0.00027534033931836963,
+                0.006033710491046629
+              ]
+            }
+          }
+        },
+        "bundled_minus_ballot_only": {
+          "n": 2712,
+          "mean": 0.0007374631268436578,
+          "signed_sum": 2,
+          "histogram": {
+            "-1": 0,
+            "0": 2710,
+            "1": 2
+          },
+          "ci_simultaneous": [
+            -0.0025117573250859103,
+            0.004115490027069545
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 2,
+              "negative": 0,
+              "positive_ci": [
+                1.7094773346128376e-05,
+                0.004115490027069545
+              ],
+              "negative_ci": [
+                0.0,
+                0.002528852098432039
+              ]
+            }
+          }
+        }
+      },
+      "always": {
+        "ballot_only_minus_neutral": {
+          "n": 2712,
+          "mean": 0.011061946902654867,
+          "signed_sum": 30,
+          "histogram": {
+            "-1": 9,
+            "0": 2664,
+            "1": 39
+          },
+          "ci_simultaneous": [
+            3.178599754793607e-05,
+            0.02196871222728704
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 39,
+              "negative": 9,
+              "positive_ci": [
+                0.008341385203348739,
+                0.02287933696263354
+              ],
+              "negative_ci": [
+                0.0009106247353464976,
+                0.008309599205800803
+              ]
+            }
+          }
+        },
+        "bundled_minus_neutral": {
+          "n": 2712,
+          "mean": 0.011061946902654867,
+          "signed_sum": 30,
+          "histogram": {
+            "-1": 9,
+            "0": 2664,
+            "1": 39
+          },
+          "ci_simultaneous": [
+            3.178599754793607e-05,
+            0.02196871222728704
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 39,
+              "negative": 9,
+              "positive_ci": [
+                0.008341385203348739,
+                0.02287933696263354
+              ],
+              "negative_ci": [
+                0.0009106247353464976,
+                0.008309599205800803
+              ]
+            }
+          }
+        },
+        "bundled_minus_ballot_only": {
+          "n": 2712,
+          "mean": 0.0,
+          "signed_sum": 0,
+          "histogram": {
+            "-1": 0,
+            "0": 2712,
+            "1": 0
+          },
+          "ci_simultaneous": [
+            -0.002528852098432039,
+            0.002528852098432039
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 0,
+              "negative": 0,
+              "positive_ci": [
+                0.0,
+                0.002528852098432039
+              ],
+              "negative_ci": [
+                0.0,
+                0.002528852098432039
+              ]
+            }
+          }
+        }
+      }
+    },
+    "interactions": {
+      "ballot_only_minus_neutral": {
+        "n": 2712,
+        "mean": 0.048672566371681415,
+        "signed_sum": 132,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 2572,
+          "1": 136,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          0.030220434324093562,
+          0.06673687849289953
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 136,
+            "negative": 4,
+            "positive_ci": [
+              0.03817352740775762,
+              0.06436789503525008
+            ],
+            "negative_ci": [
+              0.000159868640782586,
+              0.005424240985232014
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.002528852098432039
+            ],
+            "negative_ci": [
+              0.0,
+              0.002528852098432039
+            ]
+          }
+        }
+      },
+      "bundled_minus_neutral": {
+        "n": 2712,
+        "mean": 0.049410029498525077,
+        "signed_sum": 134,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 2570,
+          "1": 138,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          0.030866803021756012,
+          0.06756147484197048
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 138,
+            "negative": 4,
+            "positive_ci": [
+              0.03881989610542006,
+              0.06519249138432102
+            ],
+            "negative_ci": [
+              0.000159868640782586,
+              0.005424240985232014
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.002528852098432039
+            ],
+            "negative_ci": [
+              0.0,
+              0.002528852098432039
+            ]
+          }
+        }
+      },
+      "bundled_minus_ballot_only": {
+        "n": 2712,
+        "mean": 0.0007374631268436578,
+        "signed_sum": 2,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 2710,
+          "1": 2,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.00504060942351795,
+          0.006644342125501584
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 2,
+            "negative": 0,
+            "positive_ci": [
+              1.7094773346128376e-05,
+              0.004115490027069545
+            ],
+            "negative_ci": [
+              0.0,
+              0.002528852098432039
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.002528852098432039
+            ],
+            "negative_ci": [
+              0.0,
+              0.002528852098432039
+            ]
+          }
+        }
+      }
+    },
+    "replacement": {
+      "original": {
+        "ballot_only_noninferior": true,
+        "equivalent": true,
+        "bundle_advantage_exceeds_margin": false
+      },
+      "always": {
+        "ballot_only_noninferior": true,
+        "equivalent": true,
+        "bundle_advantage_exceeds_margin": false
+      }
+    }
+  },
+  "component_process": {
+    "original": {
+      "changed_game_ballots": 317,
+      "changed_ballots": 1808,
+      "changed_exiles": 317,
+      "same_loss_changed": 315
+    },
+    "always": {
+      "changed_game_ballots": 315,
+      "changed_ballots": 1795,
+      "changed_exiles": 315,
+      "same_loss_changed": 315
+    }
+  }
+}

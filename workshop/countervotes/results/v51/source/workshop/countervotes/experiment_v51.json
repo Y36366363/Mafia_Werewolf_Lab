@@ -1,0 +1,17 @@
+{
+  "version": "v51-countervote-components",
+  "parent_freeze": "results/v50/freeze.json",
+  "baseline_freeze": "results/v44/freeze.json",
+  "holdout": {"seed_start": 244000000, "n": 8192},
+  "smoke": {"seed_start": 245000000, "n": 96},
+  "practical_margin_pp": 1.0,
+  "screening_opponents": ["original", "always", "protect_lead"],
+  "arms": {
+    "original_neutral": ["original", "neutral"],
+    "original_ballot_only": ["original", "ballot_only"],
+    "original_challenge": ["original", "challenge"],
+    "always_neutral": ["always", "neutral"],
+    "always_ballot_only": ["always", "ballot_only"],
+    "always_challenge": ["always", "challenge"]
+  }
+}

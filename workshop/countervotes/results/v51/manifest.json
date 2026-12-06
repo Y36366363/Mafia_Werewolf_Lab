@@ -1,0 +1,16 @@
+{
+  "screened": 8192,
+  "qualified": 2712,
+  "games": 16272,
+  "sample_replays": 18,
+  "compatibility_replays": 12,
+  "case_replays": 9,
+  "elapsed": 128.35575187508948,
+  "files": {
+    "cases.json.gz": "a475e82ce37d9a3e38850cf46ae3625391dfd9bd1b0f92e89156ca667e762cbd",
+    "freeze.json": "cb09dc4d5968edf26d5090691c3b4bd930f61b7e42cedc46e9fbc4c6a5ac4507",
+    "pairs.json.gz": "06eebb06ea293d8a7299edcb5ae9e892b7eb2b8b60fc7e899b0df6f286448907",
+    "screen.json.gz": "e3eda4a54b3fec7908ee7a1c16a56740cb59290cf5078484b0c066f7248a6234",
+    "summary.json": "e987a4668dc27c0fb5ea79b68e1a6fad922b2e91cdbb346bf43938f738671e94"
+  }
+}
