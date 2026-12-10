@@ -1,0 +1,82 @@
+{
+  "screened": 8192,
+  "shared_day_one": 2720,
+  "opponents": {
+    "original": {
+      "own_day_one": 2720,
+      "own_survivors": 0,
+      "survival": {
+        "n": 2720,
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0013552864498952975
+        ]
+      },
+      "joint_fraction": {
+        "n": 8192,
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.000450201296708682
+        ]
+      },
+      "killed_source_roles": {
+        "police": 2720
+      },
+      "live_nonteam_claimant_pool_sizes": {
+        "1": 2720
+      },
+      "only_pair_claimant_target": 2720,
+      "live_nonteam_claimant_target": 2720,
+      "arms": null,
+      "paired_effects": null,
+      "replacement": null
+    },
+    "always": {
+      "own_day_one": 2720,
+      "own_survivors": 0,
+      "survival": {
+        "n": 2720,
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0013552864498952975
+        ]
+      },
+      "joint_fraction": {
+        "n": 8192,
+        "count": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.000450201296708682
+        ]
+      },
+      "killed_source_roles": {
+        "police": 2720
+      },
+      "live_nonteam_claimant_pool_sizes": {
+        "1": 2720
+      },
+      "only_pair_claimant_target": 2720,
+      "live_nonteam_claimant_target": 2720,
+      "arms": null,
+      "paired_effects": null,
+      "replacement": null
+    }
+  },
+  "both_opponents_survival": {
+    "n": 2720,
+    "count": 0,
+    "rate": 0.0,
+    "ci95": [
+      0.0,
+      0.0013552864498952975
+    ]
+  },
+  "common_outcomes": null
+}

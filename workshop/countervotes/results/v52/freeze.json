@@ -1,0 +1,36 @@
+{
+  "config": {
+    "version": "v52-natural-night-two",
+    "parent_freeze": "workshop/countervotes/results/v51/freeze.json",
+    "holdout": {
+      "seed_start": 246000000,
+      "n": 8192
+    },
+    "smoke": {
+      "seed_start": 247000000,
+      "n": 96
+    }
+  },
+  "phase": "holdout",
+  "assets": {
+    "workshop/countervotes/experiment_v52.json": "92b0f36efc4679b58c80f8a73c9270932852151135c6ab03ce675826dfb7418e",
+    "workshop/countervotes/protocol_v52.md": "710b91ea5d3566d1f222988173dd93ed387a639651bd537c10861f21c3165238",
+    "scripts/run_natural_countervotes_v52.py": "6882a0fe63719746e62d5246fb4a54a7721ef498977479bbe5af80cce1fabf68",
+    "tests/test_natural_countervotes_v52.py": "4ddc6ac66d89ebee6463402dd62edf3eb33a900cabad1aa9d68ad31160454f36"
+  },
+  "parents": {
+    "workshop/countervotes/results/v51/freeze.json": "cb09dc4d5968edf26d5090691c3b4bd930f61b7e42cedc46e9fbc4c6a5ac4507",
+    "results/v50/freeze.json": "2a1d63f3c58c6b423359f4abffe6103386c5b2b5712bbc40931101d20ef1e01a",
+    "results/v49/freeze.json": "cb226edcb16dbb81579a5ef17511bc268e24543f68d90778ff595af41fee49a7",
+    "results/v48/freeze.json": "c5611fefab1124fd911002562ed71cc55eff0cec22257fed9339fe6eb1c431ff",
+    "results/v47/freeze.json": "ea8b95ef538fcaa5d255f33859c5cb3e3d7cecc760b111ce17cdf797d1f632db",
+    "results/v46/freeze.json": "171bee3d8b0d118c5aac7eef6995477b2fdfc667f91bebebb0cd3652a055af5d",
+    "results/v45/freeze.json": "6694d119e8d9ba94f9f9e2e8f211e7307a6e26a9f74f4338eaf5da26019aac50",
+    "results/v44/freeze.json": "9fa772ebba048e39aa95fb85f61b38feff171a6bf3ce436208fcb9d6135d0776",
+    "results/v43/freeze.json": "e3ace46df2d3203372286220232dfb4cb83192f77b9578926f5d04e3cea9e3ed",
+    "results/v42/freeze.json": "329d8a4337cfb917eb5778717ed9c85469db5787f78a40b9e9e1b379857a6f3f",
+    "results/v41/freeze.json": "64d50d82f6c6f03afc058ae04399508201e63e07aaa57f4f51f71173949c4cc8"
+  },
+  "python": "3.12.3",
+  "scipy": "1.16.3"
+}

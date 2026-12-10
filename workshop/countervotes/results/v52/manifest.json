@@ -1,0 +1,12 @@
+{
+  "screened": 8192,
+  "games": 0,
+  "case_replays": 4,
+  "files": {
+    "cases.json.gz": "f87ab53a8f9a8581723fad506fea90b31fd86aa16c42bd9a015c1251f3e08329",
+    "freeze.json": "e227a315461507ac5c9cadcd1274b3b0c00edb2503606451096a922b5eb6cb2c",
+    "pairs.json.gz": "a4b04944443134617e3f0ce2d83bd80777944443377c1b3d27d20980cd705f74",
+    "screen.json.gz": "81b9f911baaabc823152dfdd918f7c686441a7141008ab3e8b635871884404b5",
+    "summary.json": "805c30e1cddb9c50fce12e4fe4b6bd4dbb53a471656ca113ba97c7461eeabd87"
+  }
+}

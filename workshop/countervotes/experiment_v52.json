@@ -1,0 +1,6 @@
+{
+  "version": "v52-natural-night-two",
+  "parent_freeze": "workshop/countervotes/results/v51/freeze.json",
+  "holdout": {"seed_start": 246000000, "n": 8192},
+  "smoke": {"seed_start": 247000000, "n": 96}
+}
