@@ -2,6 +2,8 @@
 
 [中文文档与实验记录](README.zh.md)
 
+For the countervote study, see the [game rules and replication materials](workshop/countervotes/README.md) and the [experiment on natural Night 2 survival](workshop/countervotes/protocol_v54.md). The main result below covers a separate study of execution recommendations.
+
 ## Research question
 
 How do public coordination protocols and adversarial responses change team outcomes in a hidden-role game, and how can those effects be evaluated without giving agents information they should not have?
