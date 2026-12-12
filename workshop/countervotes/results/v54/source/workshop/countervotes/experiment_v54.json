@@ -1,0 +1,8 @@
+{
+  "version": "v54-natural-night-priorities",
+  "parent_freeze": "workshop/countervotes/results/v52/freeze.json",
+  "study_freeze": "workshop/countervotes/results/v51/freeze.json",
+  "modes": ["default", "position", "influence"],
+  "holdout": {"seed_start": 248000000, "n": 8192},
+  "smoke": {"seed_start": 249000000, "n": 96}
+}

@@ -1,0 +1,2844 @@
+{
+  "default": {
+    "n": 8192,
+    "probability_count": 144,
+    "tail_alpha": 0.00017361111111111112,
+    "opponents": {
+      "original": {
+        "coverage": {
+          "day1_pair": {
+            "count": 2657,
+            "n": 8192,
+            "rate": 0.3243408203125,
+            "ci95": [
+              0.31420654240191775,
+              0.33460018880305437
+            ]
+          },
+          "survives": {
+            "count": 0,
+            "n": 8192,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.000450201296708682
+            ]
+          },
+          "survives_given_day1_pair": {
+            "count": 0,
+            "n": 2657,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.001387399280183164
+            ]
+          },
+          "eligible": {
+            "count": 0,
+            "n": 8192,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.000450201296708682
+            ]
+          },
+          "eligible_given_survives": {
+            "count": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "changed": {
+            "ballot_only": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            },
+            "challenge": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            }
+          },
+          "changed_given_survives": {
+            "ballot_only": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            },
+            "challenge": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            }
+          },
+          "triggered": {
+            "ballot_only": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            },
+            "challenge": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            }
+          },
+          "triggered_given_survives": {
+            "ballot_only": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            },
+            "challenge": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            }
+          },
+          "dual_day2_reports": {
+            "n": 8192,
+            "count": 0,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.000450201296708682
+            ]
+          },
+          "dual_day2_reports_given_survival": {
+            "n": 0,
+            "count": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "all_openings": {
+          "n": 8192,
+          "wins": {
+            "neutral": 1015,
+            "ballot_only": 1015,
+            "challenge": 1015
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "conditional_survivors": {
+          "n": 0,
+          "wins": {
+            "neutral": 0,
+            "ballot_only": 0,
+            "challenge": 0
+          },
+          "effects": {
+            "ballot_only_minus_neutral": null,
+            "bundled_minus_neutral": null,
+            "bundled_minus_ballot_only": null
+          }
+        },
+        "night_target_roles": {
+          "police": 5611,
+          "civilian": 2581
+        },
+        "changed_night_targets_vs_default": 0,
+        "civilian_day2_ballots": 55778,
+        "civilian_eligible_comparisons_on_neutral": 0,
+        "civilian_ballots_changed": {
+          "ballot_only": 0,
+          "challenge": 0
+        },
+        "win_flips": {
+          "ballot_only": {
+            "gains": 0,
+            "losses": 0
+          },
+          "challenge": {
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      },
+      "always": {
+        "coverage": {
+          "day1_pair": {
+            "count": 2656,
+            "n": 8192,
+            "rate": 0.32421875,
+            "ci95": [
+              0.31408550758384257,
+              0.3344771700215953
+            ]
+          },
+          "survives": {
+            "count": 0,
+            "n": 8192,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.000450201296708682
+            ]
+          },
+          "survives_given_day1_pair": {
+            "count": 0,
+            "n": 2656,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.001387921281704222
+            ]
+          },
+          "eligible": {
+            "count": 0,
+            "n": 8192,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.000450201296708682
+            ]
+          },
+          "eligible_given_survives": {
+            "count": 0,
+            "n": 0,
+            "rate": null,
+            "ci95": null
+          },
+          "changed": {
+            "ballot_only": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            },
+            "challenge": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            }
+          },
+          "changed_given_survives": {
+            "ballot_only": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            },
+            "challenge": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            }
+          },
+          "triggered": {
+            "ballot_only": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            },
+            "challenge": {
+              "count": 0,
+              "n": 8192,
+              "rate": 0.0,
+              "ci95": [
+                0.0,
+                0.000450201296708682
+              ]
+            }
+          },
+          "triggered_given_survives": {
+            "ballot_only": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            },
+            "challenge": {
+              "count": 0,
+              "n": 0,
+              "rate": null,
+              "ci95": null
+            }
+          },
+          "dual_day2_reports": {
+            "n": 8192,
+            "count": 0,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.000450201296708682
+            ]
+          },
+          "dual_day2_reports_given_survival": {
+            "n": 0,
+            "count": 0,
+            "rate": null,
+            "ci95": null
+          }
+        },
+        "all_openings": {
+          "n": 8192,
+          "wins": {
+            "neutral": 1015,
+            "ballot_only": 1015,
+            "challenge": 1015
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "conditional_survivors": {
+          "n": 0,
+          "wins": {
+            "neutral": 0,
+            "ballot_only": 0,
+            "challenge": 0
+          },
+          "effects": {
+            "ballot_only_minus_neutral": null,
+            "bundled_minus_neutral": null,
+            "bundled_minus_ballot_only": null
+          }
+        },
+        "night_target_roles": {
+          "police": 5610,
+          "civilian": 2582
+        },
+        "changed_night_targets_vs_default": 0,
+        "civilian_day2_ballots": 55777,
+        "civilian_eligible_comparisons_on_neutral": 0,
+        "civilian_ballots_changed": {
+          "ballot_only": 0,
+          "challenge": 0
+        },
+        "win_flips": {
+          "ballot_only": {
+            "gains": 0,
+            "losses": 0
+          },
+          "challenge": {
+            "gains": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "shared_survivors": {
+      "count": 0,
+      "n": 8192,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.000450201296708682
+      ]
+    },
+    "all_openings_interactions": {
+      "ballot_only_minus_neutral": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "bundled_minus_neutral": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "bundled_minus_ballot_only": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "nomination_protection": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      }
+    },
+    "shared_survivor_interactions": {
+      "ballot_only_minus_neutral": null,
+      "bundled_minus_neutral": null,
+      "bundled_minus_ballot_only": null,
+      "nomination_protection": null
+    }
+  },
+  "position": {
+    "n": 8192,
+    "probability_count": 144,
+    "tail_alpha": 0.00017361111111111112,
+    "opponents": {
+      "original": {
+        "coverage": {
+          "day1_pair": {
+            "count": 2657,
+            "n": 8192,
+            "rate": 0.3243408203125,
+            "ci95": [
+              0.31420654240191775,
+              0.33460018880305437
+            ]
+          },
+          "survives": {
+            "count": 1963,
+            "n": 8192,
+            "rate": 0.2396240234375,
+            "ci95": [
+              0.23041346733575985,
+              0.2490201398384109
+            ]
+          },
+          "survives_given_day1_pair": {
+            "count": 1963,
+            "n": 2657,
+            "rate": 0.7388031614602936,
+            "ci95": [
+              0.7216544955642242,
+              0.7554241199475188
+            ]
+          },
+          "eligible": {
+            "count": 1804,
+            "n": 8192,
+            "rate": 0.22021484375,
+            "ci95": [
+              0.2112810120542424,
+              0.2293481196459241
+            ]
+          },
+          "eligible_given_survives": {
+            "count": 1804,
+            "n": 1963,
+            "rate": 0.9190015282730515,
+            "ci95": [
+              0.9060414602986392,
+              0.9306927775341698
+            ]
+          },
+          "changed": {
+            "ballot_only": {
+              "count": 1280,
+              "n": 8192,
+              "rate": 0.15625,
+              "ci95": [
+                0.14844959454415954,
+                0.16429575400123037
+              ]
+            },
+            "challenge": {
+              "count": 876,
+              "n": 8192,
+              "rate": 0.10693359375,
+              "ci95": [
+                0.1003212924435139,
+                0.11382693839917157
+              ]
+            }
+          },
+          "changed_given_survives": {
+            "ballot_only": {
+              "count": 1280,
+              "n": 1963,
+              "rate": 0.65206316861946,
+              "ci95": [
+                0.6305226024035574,
+                0.6731485102162573
+              ]
+            },
+            "challenge": {
+              "count": 876,
+              "n": 1963,
+              "rate": 0.44625573102394295,
+              "ci95": [
+                0.42410478872281665,
+                0.468567460360075
+              ]
+            }
+          },
+          "triggered": {
+            "ballot_only": {
+              "count": 1544,
+              "n": 8192,
+              "rate": 0.1884765625,
+              "ci95": [
+                0.1800584637480314,
+                0.19711684742579222
+              ]
+            },
+            "challenge": {
+              "count": 1060,
+              "n": 8192,
+              "rate": 0.12939453125,
+              "ci95": [
+                0.12219814234278853,
+                0.1368556551704221
+              ]
+            }
+          },
+          "triggered_given_survives": {
+            "ballot_only": {
+              "count": 1544,
+              "n": 1963,
+              "rate": 0.7865511971472237,
+              "ci95": [
+                0.767749257353946,
+                0.8044931350782276
+              ]
+            },
+            "challenge": {
+              "count": 1060,
+              "n": 1963,
+              "rate": 0.5399898115129903,
+              "ci95": [
+                0.5176414413770923,
+                0.5622185485446591
+              ]
+            }
+          },
+          "dual_day2_reports": {
+            "n": 8192,
+            "count": 1963,
+            "rate": 0.2396240234375,
+            "ci95": [
+              0.23041346733575985,
+              0.2490201398384109
+            ]
+          },
+          "dual_day2_reports_given_survival": {
+            "n": 1963,
+            "count": 1963,
+            "rate": 1.0,
+            "ci95": [
+              0.9981225595803062,
+              1.0
+            ]
+          }
+        },
+        "all_openings": {
+          "n": 8192,
+          "wins": {
+            "neutral": 1884,
+            "ballot_only": 2085,
+            "challenge": 2089
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0245361328125,
+              "signed_sum": 201,
+              "histogram": {
+                "-1": 7,
+                "0": 7977,
+                "1": 208
+              },
+              "ci_simultaneous": [
+                0.016918474162241064,
+                0.03206011776290828
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 208,
+                  "negative": 7,
+                  "positive_ci": [
+                    0.0196237431200922,
+                    0.03219790333503302
+                  ],
+                  "negative_ci": [
+                    0.00013778557212474683,
+                    0.002705268957851137
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0250244140625,
+              "signed_sum": 205,
+              "histogram": {
+                "-1": 3,
+                "0": 7981,
+                "1": 208
+              },
+              "ci_simultaneous": [
+                0.017764611057442183,
+                0.03218520239953694
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 208,
+                  "negative": 3,
+                  "positive_ci": [
+                    0.0196237431200922,
+                    0.03219790333503302
+                  ],
+                  "negative_ci": [
+                    1.2700935496081122e-05,
+                    0.0018591320626500177
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 8192,
+              "mean": 0.00048828125,
+              "signed_sum": 4,
+              "histogram": {
+                "-1": 0,
+                "0": 8188,
+                "1": 4
+              },
+              "ci_simultaneous": [
+                -0.0010236918282834518,
+                0.002083213475786244
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 4,
+                  "negative": 0,
+                  "positive_ci": [
+                    3.271910667127116e-05,
+                    0.002083213475786244
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "conditional_survivors": {
+          "n": 1963,
+          "wins": {
+            "neutral": 463,
+            "ballot_only": 664,
+            "challenge": 668
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 1963,
+              "mean": 0.10239429444727458,
+              "signed_sum": 201,
+              "histogram": {
+                "-1": 7,
+                "0": 1748,
+                "1": 208
+              },
+              "ci_simultaneous": [
+                0.07140971787696673,
+                0.13228022617019666
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 208,
+                  "negative": 7,
+                  "positive_ci": [
+                    0.08266620172802885,
+                    0.13285577701943319
+                  ],
+                  "negative_ci": [
+                    0.0005755508492365089,
+                    0.01125648385106212
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 1963,
+              "mean": 0.1044319918492104,
+              "signed_sum": 205,
+              "histogram": {
+                "-1": 3,
+                "0": 1752,
+                "1": 208
+              },
+              "ci_simultaneous": [
+                0.07492603299031443,
+                0.13280275394405064
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 208,
+                  "negative": 3,
+                  "positive_ci": [
+                    0.08266620172802885,
+                    0.13285577701943319
+                  ],
+                  "negative_ci": [
+                    5.302307538253727e-05,
+                    0.007740168737714421
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 1963,
+              "mean": 0.0020376974019358125,
+              "signed_sum": 4,
+              "histogram": {
+                "-1": 0,
+                "0": 1959,
+                "1": 4
+              },
+              "ci_simultaneous": [
+                -0.004264619147619762,
+                0.008671682723620873
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 4,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.00013661583705177984,
+                    0.008671682723620873
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.004401234984671542
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "night_target_roles": {
+          "civilian": 5281,
+          "police": 2911
+        },
+        "changed_night_targets_vs_default": 3032,
+        "civilian_day2_ballots": 53078,
+        "civilian_eligible_comparisons_on_neutral": 9499,
+        "civilian_ballots_changed": {
+          "ballot_only": 6653,
+          "challenge": 4346
+        },
+        "win_flips": {
+          "ballot_only": {
+            "gains": 208,
+            "losses": 7
+          },
+          "challenge": {
+            "gains": 208,
+            "losses": 3
+          }
+        }
+      },
+      "always": {
+        "coverage": {
+          "day1_pair": {
+            "count": 2656,
+            "n": 8192,
+            "rate": 0.32421875,
+            "ci95": [
+              0.31408550758384257,
+              0.3344771700215953
+            ]
+          },
+          "survives": {
+            "count": 1962,
+            "n": 8192,
+            "rate": 0.239501953125,
+            "ci95": [
+              0.23029305308206985,
+              0.24889650074145647
+            ]
+          },
+          "survives_given_day1_pair": {
+            "count": 1962,
+            "n": 2656,
+            "rate": 0.7387048192771084,
+            "ci95": [
+              0.7215509207901406,
+              0.7553310286650972
+            ]
+          },
+          "eligible": {
+            "count": 1803,
+            "n": 8192,
+            "rate": 0.2200927734375,
+            "ci95": [
+              0.21116077013105355,
+              0.22922430831386087
+            ]
+          },
+          "eligible_given_survives": {
+            "count": 1803,
+            "n": 1962,
+            "rate": 0.918960244648318,
+            "ci95": [
+              0.9059939102276388,
+              0.9306572384556161
+            ]
+          },
+          "changed": {
+            "ballot_only": {
+              "count": 759,
+              "n": 8192,
+              "rate": 0.0926513671875,
+              "ci95": [
+                0.08645739278372995,
+                0.09913682356190484
+              ]
+            },
+            "challenge": {
+              "count": 359,
+              "n": 8192,
+              "rate": 0.0438232421875,
+              "ci95": [
+                0.039492442352849516,
+                0.048482170913602754
+              ]
+            }
+          },
+          "changed_given_survives": {
+            "ballot_only": {
+              "count": 759,
+              "n": 1962,
+              "rate": 0.38685015290519875,
+              "ci95": [
+                0.3652276877037053,
+                0.4088114074670895
+              ]
+            },
+            "challenge": {
+              "count": 359,
+              "n": 1962,
+              "rate": 0.18297655453618755,
+              "ci95": [
+                0.16609675828425588,
+                0.20080931860267692
+              ]
+            }
+          },
+          "triggered": {
+            "ballot_only": {
+              "count": 992,
+              "n": 8192,
+              "rate": 0.12109375,
+              "ci95": [
+                0.1141038378548852,
+                0.1283544117842601
+              ]
+            },
+            "challenge": {
+              "count": 512,
+              "n": 8192,
+              "rate": 0.0625,
+              "ci95": [
+                0.05735354313216892,
+                0.06796029288045137
+              ]
+            }
+          },
+          "triggered_given_survives": {
+            "ballot_only": {
+              "count": 992,
+              "n": 1962,
+              "rate": 0.5056065239551478,
+              "ci95": [
+                0.48323444786458136,
+                0.5279618198061602
+              ]
+            },
+            "challenge": {
+              "count": 512,
+              "n": 1962,
+              "rate": 0.2609582059123344,
+              "ci95": [
+                0.24164023193253914,
+                0.2809930982807208
+              ]
+            }
+          },
+          "dual_day2_reports": {
+            "n": 8192,
+            "count": 1962,
+            "rate": 0.239501953125,
+            "ci95": [
+              0.23029305308206985,
+              0.24889650074145647
+            ]
+          },
+          "dual_day2_reports_given_survival": {
+            "n": 1962,
+            "count": 1962,
+            "rate": 1.0,
+            "ci95": [
+              0.9981216035782541,
+              1.0
+            ]
+          }
+        },
+        "all_openings": {
+          "n": 8192,
+          "wins": {
+            "neutral": 1882,
+            "ballot_only": 1903,
+            "challenge": 1903
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0025634765625,
+              "signed_sum": 21,
+              "histogram": {
+                "-1": 18,
+                "0": 8135,
+                "1": 39
+              },
+              "ci_simultaneous": [
+                -0.002206293535015439,
+                0.007316901614064635
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 39,
+                  "negative": 18,
+                  "positive_ci": [
+                    0.002502738573852939,
+                    0.008120061091015077
+                  ],
+                  "negative_ci": [
+                    0.0008031594769504425,
+                    0.004709032108868378
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 8192,
+              "mean": 0.0025634765625,
+              "signed_sum": 21,
+              "histogram": {
+                "-1": 18,
+                "0": 8135,
+                "1": 39
+              },
+              "ci_simultaneous": [
+                -0.002206293535015439,
+                0.007316901614064635
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 39,
+                  "negative": 18,
+                  "positive_ci": [
+                    0.002502738573852939,
+                    0.008120061091015077
+                  ],
+                  "negative_ci": [
+                    0.0008031594769504425,
+                    0.004709032108868378
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "conditional_survivors": {
+          "n": 1962,
+          "wins": {
+            "neutral": 461,
+            "ballot_only": 482,
+            "challenge": 482
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 1962,
+              "mean": 0.010703363914373088,
+              "signed_sum": 21,
+              "histogram": {
+                "-1": 18,
+                "0": 1905,
+                "1": 39
+              },
+              "ci_simultaneous": [
+                -0.009097640248929392,
+                0.030361772276944685
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 39,
+                  "negative": 18,
+                  "positive_ci": [
+                    0.010485561414373751,
+                    0.03372203450752324
+                  ],
+                  "negative_ci": [
+                    0.003360262230578552,
+                    0.019583201663303143
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 1962,
+              "mean": 0.010703363914373088,
+              "signed_sum": 21,
+              "histogram": {
+                "-1": 18,
+                "0": 1905,
+                "1": 39
+              },
+              "ci_simultaneous": [
+                -0.009097640248929392,
+                0.030361772276944685
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 39,
+                  "negative": 18,
+                  "positive_ci": [
+                    0.010485561414373751,
+                    0.03372203450752324
+                  ],
+                  "negative_ci": [
+                    0.003360262230578552,
+                    0.019583201663303143
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 1962,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 1962,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.004403473277420183,
+                0.004403473277420183
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.004403473277420183
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.004403473277420183
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "night_target_roles": {
+          "civilian": 5281,
+          "police": 2911
+        },
+        "changed_night_targets_vs_default": 3031,
+        "civilian_day2_ballots": 53078,
+        "civilian_eligible_comparisons_on_neutral": 9494,
+        "civilian_ballots_changed": {
+          "ballot_only": 4100,
+          "challenge": 1820
+        },
+        "win_flips": {
+          "ballot_only": {
+            "gains": 39,
+            "losses": 18
+          },
+          "challenge": {
+            "gains": 39,
+            "losses": 18
+          }
+        }
+      }
+    },
+    "shared_survivors": {
+      "count": 1962,
+      "n": 8192,
+      "rate": 0.239501953125,
+      "ci95": [
+        0.23029305308206985,
+        0.24889650074145647
+      ]
+    },
+    "all_openings_interactions": {
+      "ballot_only_minus_neutral": {
+        "n": 8192,
+        "mean": 0.02197265625,
+        "signed_sum": 180,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 8004,
+          "1": 184,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          0.013917941045072723,
+          0.029935614653930964
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 184,
+            "negative": 4,
+            "positive_ci": [
+              0.01705756545581369,
+              0.028911922825647512
+            ],
+            "negative_ci": [
+              3.271910667127116e-05,
+              0.002083213475786244
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "bundled_minus_neutral": {
+        "n": 8192,
+        "mean": 0.0224609375,
+        "signed_sum": 184,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 8000,
+          "1": 188,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          0.014343957447240693,
+          0.030484947185439402
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 188,
+            "negative": 4,
+            "positive_ci": [
+              0.01748358185798166,
+              0.02946125535715595
+            ],
+            "negative_ci": [
+              3.271910667127116e-05,
+              0.002083213475786244
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "bundled_minus_ballot_only": {
+        "n": 8192,
+        "mean": 0.00048828125,
+        "signed_sum": 4,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8188,
+          "1": 4,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0020801027632381744,
+          0.003139624410740967
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 4,
+            "negative": 0,
+            "positive_ci": [
+              3.271910667127116e-05,
+              0.002083213475786244
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "nomination_protection": {
+        "n": 8192,
+        "mean": -0.00048828125,
+        "signed_sum": -4,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 8188,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.003139624410740967,
+          0.0020801027632381744
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 4,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              3.271910667127116e-05,
+              0.002083213475786244
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      }
+    },
+    "shared_survivor_interactions": {
+      "ballot_only_minus_neutral": {
+        "n": 1962,
+        "mean": 0.09174311926605505,
+        "signed_sum": 180,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 1774,
+          "1": 184,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          0.05876655034354795,
+          0.12370169171210173
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 184,
+            "negative": 4,
+            "positive_ci": [
+              0.07184611143266538,
+              0.11943490395117566
+            ],
+            "negative_ci": [
+              0.000136685516494126,
+              0.008676087811697247
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.004403473277420183
+            ],
+            "negative_ci": [
+              0.0,
+              0.004403473277420183
+            ]
+          }
+        }
+      },
+      "bundled_minus_neutral": {
+        "n": 1962,
+        "mean": 0.09378185524974515,
+        "signed_sum": 184,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 1770,
+          "1": 188,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          0.0605691160870833,
+          0.125957465496475
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 188,
+            "negative": 4,
+            "positive_ci": [
+              0.07364867717620073,
+              0.12169067773554892
+            ],
+            "negative_ci": [
+              0.000136685516494126,
+              0.008676087811697247
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.004403473277420183
+            ],
+            "negative_ci": [
+              0.0,
+              0.004403473277420183
+            ]
+          }
+        }
+      },
+      "bundled_minus_ballot_only": {
+        "n": 1962,
+        "mean": 0.0020387359836901123,
+        "signed_sum": 4,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 1958,
+          "1": 4,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.00867026103834624,
+          0.013079561089117429
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 4,
+            "negative": 0,
+            "positive_ci": [
+              0.000136685516494126,
+              0.008676087811697247
+            ],
+            "negative_ci": [
+              0.0,
+              0.004403473277420183
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.004403473277420183
+            ],
+            "negative_ci": [
+              0.0,
+              0.004403473277420183
+            ]
+          }
+        }
+      },
+      "nomination_protection": {
+        "n": 1962,
+        "mean": -0.0020387359836901123,
+        "signed_sum": -4,
+        "histogram": {
+          "-2": 0,
+          "-1": 4,
+          "0": 1958,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.013079561089117429,
+          0.00867026103834624
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 4,
+            "positive_ci": [
+              0.0,
+              0.004403473277420183
+            ],
+            "negative_ci": [
+              0.000136685516494126,
+              0.008676087811697247
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.004403473277420183
+            ],
+            "negative_ci": [
+              0.0,
+              0.004403473277420183
+            ]
+          }
+        }
+      }
+    }
+  },
+  "influence": {
+    "n": 8192,
+    "probability_count": 144,
+    "tail_alpha": 0.00017361111111111112,
+    "opponents": {
+      "original": {
+        "coverage": {
+          "day1_pair": {
+            "count": 2657,
+            "n": 8192,
+            "rate": 0.3243408203125,
+            "ci95": [
+              0.31420654240191775,
+              0.33460018880305437
+            ]
+          },
+          "survives": {
+            "count": 547,
+            "n": 8192,
+            "rate": 0.0667724609375,
+            "ci95": [
+              0.06146065062479835,
+              0.07239490102736883
+            ]
+          },
+          "survives_given_day1_pair": {
+            "count": 547,
+            "n": 2657,
+            "rate": 0.20587128340233346,
+            "ci95": [
+              0.19063940282893777,
+              0.22175394604341983
+            ]
+          },
+          "eligible": {
+            "count": 492,
+            "n": 8192,
+            "rate": 0.06005859375,
+            "ci95": [
+              0.05500971390401253,
+              0.06542314996274677
+            ]
+          },
+          "eligible_given_survives": {
+            "count": 492,
+            "n": 547,
+            "rate": 0.8994515539305301,
+            "ci95": [
+              0.8711366238896173,
+              0.9233521798851899
+            ]
+          },
+          "changed": {
+            "ballot_only": {
+              "count": 457,
+              "n": 8192,
+              "rate": 0.0557861328125,
+              "ci95": [
+                0.05091389267202955,
+                0.06097728661632759
+              ]
+            },
+            "challenge": {
+              "count": 136,
+              "n": 8192,
+              "rate": 0.0166015625,
+              "ci95": [
+                0.013946623112790879,
+                0.019607886446999016
+              ]
+            }
+          },
+          "changed_given_survives": {
+            "ballot_only": {
+              "count": 457,
+              "n": 547,
+              "rate": 0.8354661791590493,
+              "ci95": [
+                0.8016869567912388,
+                0.8655689548047351
+              ]
+            },
+            "challenge": {
+              "count": 136,
+              "n": 547,
+              "rate": 0.24862888482632542,
+              "ci95": [
+                0.21293475936382927,
+                0.28706364175432536
+              ]
+            }
+          },
+          "triggered": {
+            "ballot_only": {
+              "count": 492,
+              "n": 8192,
+              "rate": 0.06005859375,
+              "ci95": [
+                0.05500971390401253,
+                0.06542314996274677
+              ]
+            },
+            "challenge": {
+              "count": 159,
+              "n": 8192,
+              "rate": 0.0194091796875,
+              "ci95": [
+                0.016532602954422538,
+                0.022634385673050747
+              ]
+            }
+          },
+          "triggered_given_survives": {
+            "ballot_only": {
+              "count": 492,
+              "n": 547,
+              "rate": 0.8994515539305301,
+              "ci95": [
+                0.8711366238896173,
+                0.9233521798851899
+              ]
+            },
+            "challenge": {
+              "count": 159,
+              "n": 547,
+              "rate": 0.2906764168190128,
+              "ci95": [
+                0.2529287137388463,
+                0.33070287090734984
+              ]
+            }
+          },
+          "dual_day2_reports": {
+            "n": 8192,
+            "count": 547,
+            "rate": 0.0667724609375,
+            "ci95": [
+              0.06146065062479835,
+              0.07239490102736883
+            ]
+          },
+          "dual_day2_reports_given_survival": {
+            "n": 547,
+            "count": 547,
+            "rate": 1.0,
+            "ci95": [
+              0.9932788505202865,
+              1.0
+            ]
+          }
+        },
+        "all_openings": {
+          "n": 8192,
+          "wins": {
+            "neutral": 1441,
+            "ballot_only": 1469,
+            "challenge": 1469
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 8192,
+              "mean": 0.00341796875,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 8164,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.0005155808774202453,
+                0.006372580710961247
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.001571991812374968,
+                    0.006372580710961247
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 8192,
+              "mean": 0.00341796875,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 8164,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.0005155808774202453,
+                0.006372580710961247
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.001571991812374968,
+                    0.006372580710961247
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "conditional_survivors": {
+          "n": 547,
+          "wins": {
+            "neutral": 13,
+            "ballot_only": 41,
+            "challenge": 41
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 547,
+              "mean": 0.051188299817184646,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 519,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.008128019627154433,
+                0.09346221480884974
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.023832812839593858,
+                    0.09346221480884974
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 547,
+              "mean": 0.051188299817184646,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 519,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.008128019627154433,
+                0.09346221480884974
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.023832812839593858,
+                    0.09346221480884974
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 547,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 547,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.015704793212439425,
+                0.015704793212439425
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "night_target_roles": {
+          "civilian": 3679,
+          "police": 4513
+        },
+        "changed_night_targets_vs_default": 1246,
+        "civilian_day2_ballots": 54680,
+        "civilian_eligible_comparisons_on_neutral": 2699,
+        "civilian_ballots_changed": {
+          "ballot_only": 2483,
+          "challenge": 652
+        },
+        "win_flips": {
+          "ballot_only": {
+            "gains": 28,
+            "losses": 0
+          },
+          "challenge": {
+            "gains": 28,
+            "losses": 0
+          }
+        }
+      },
+      "always": {
+        "coverage": {
+          "day1_pair": {
+            "count": 2656,
+            "n": 8192,
+            "rate": 0.32421875,
+            "ci95": [
+              0.31408550758384257,
+              0.3344771700215953
+            ]
+          },
+          "survives": {
+            "count": 547,
+            "n": 8192,
+            "rate": 0.0667724609375,
+            "ci95": [
+              0.06146065062479835,
+              0.07239490102736883
+            ]
+          },
+          "survives_given_day1_pair": {
+            "count": 547,
+            "n": 2656,
+            "rate": 0.2059487951807229,
+            "ci95": [
+              0.1907118480495917,
+              0.2218365982058009
+            ]
+          },
+          "eligible": {
+            "count": 492,
+            "n": 8192,
+            "rate": 0.06005859375,
+            "ci95": [
+              0.05500971390401253,
+              0.06542314996274677
+            ]
+          },
+          "eligible_given_survives": {
+            "count": 492,
+            "n": 547,
+            "rate": 0.8994515539305301,
+            "ci95": [
+              0.8711366238896173,
+              0.9233521798851899
+            ]
+          },
+          "changed": {
+            "ballot_only": {
+              "count": 457,
+              "n": 8192,
+              "rate": 0.0557861328125,
+              "ci95": [
+                0.05091389267202955,
+                0.06097728661632759
+              ]
+            },
+            "challenge": {
+              "count": 136,
+              "n": 8192,
+              "rate": 0.0166015625,
+              "ci95": [
+                0.013946623112790879,
+                0.019607886446999016
+              ]
+            }
+          },
+          "changed_given_survives": {
+            "ballot_only": {
+              "count": 457,
+              "n": 547,
+              "rate": 0.8354661791590493,
+              "ci95": [
+                0.8016869567912388,
+                0.8655689548047351
+              ]
+            },
+            "challenge": {
+              "count": 136,
+              "n": 547,
+              "rate": 0.24862888482632542,
+              "ci95": [
+                0.21293475936382927,
+                0.28706364175432536
+              ]
+            }
+          },
+          "triggered": {
+            "ballot_only": {
+              "count": 492,
+              "n": 8192,
+              "rate": 0.06005859375,
+              "ci95": [
+                0.05500971390401253,
+                0.06542314996274677
+              ]
+            },
+            "challenge": {
+              "count": 159,
+              "n": 8192,
+              "rate": 0.0194091796875,
+              "ci95": [
+                0.016532602954422538,
+                0.022634385673050747
+              ]
+            }
+          },
+          "triggered_given_survives": {
+            "ballot_only": {
+              "count": 492,
+              "n": 547,
+              "rate": 0.8994515539305301,
+              "ci95": [
+                0.8711366238896173,
+                0.9233521798851899
+              ]
+            },
+            "challenge": {
+              "count": 159,
+              "n": 547,
+              "rate": 0.2906764168190128,
+              "ci95": [
+                0.2529287137388463,
+                0.33070287090734984
+              ]
+            }
+          },
+          "dual_day2_reports": {
+            "n": 8192,
+            "count": 547,
+            "rate": 0.0667724609375,
+            "ci95": [
+              0.06146065062479835,
+              0.07239490102736883
+            ]
+          },
+          "dual_day2_reports_given_survival": {
+            "n": 547,
+            "count": 547,
+            "rate": 1.0,
+            "ci95": [
+              0.9932788505202865,
+              1.0
+            ]
+          }
+        },
+        "all_openings": {
+          "n": 8192,
+          "wins": {
+            "neutral": 1441,
+            "ballot_only": 1469,
+            "challenge": 1469
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 8192,
+              "mean": 0.00341796875,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 8164,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.0005155808774202453,
+                0.006372580710961247
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.001571991812374968,
+                    0.006372580710961247
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 8192,
+              "mean": 0.00341796875,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 8164,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.0005155808774202453,
+                0.006372580710961247
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.001571991812374968,
+                    0.006372580710961247
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 8192,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 8192,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.0010564109349547228,
+                0.0010564109349547228
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.0010564109349547228
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "conditional_survivors": {
+          "n": 547,
+          "wins": {
+            "neutral": 13,
+            "ballot_only": 41,
+            "challenge": 41
+          },
+          "effects": {
+            "ballot_only_minus_neutral": {
+              "n": 547,
+              "mean": 0.051188299817184646,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 519,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.008128019627154433,
+                0.09346221480884974
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.023832812839593858,
+                    0.09346221480884974
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ]
+                }
+              }
+            },
+            "bundled_minus_neutral": {
+              "n": 547,
+              "mean": 0.051188299817184646,
+              "signed_sum": 28,
+              "histogram": {
+                "-1": 0,
+                "0": 519,
+                "1": 28
+              },
+              "ci_simultaneous": [
+                0.008128019627154433,
+                0.09346221480884974
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 28,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.023832812839593858,
+                    0.09346221480884974
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ]
+                }
+              }
+            },
+            "bundled_minus_ballot_only": {
+              "n": 547,
+              "mean": 0.0,
+              "signed_sum": 0,
+              "histogram": {
+                "-1": 0,
+                "0": 547,
+                "1": 0
+              },
+              "ci_simultaneous": [
+                -0.015704793212439425,
+                0.015704793212439425
+              ],
+              "thresholds": {
+                "1": {
+                  "positive": 0,
+                  "negative": 0,
+                  "positive_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ],
+                  "negative_ci": [
+                    0.0,
+                    0.015704793212439425
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "night_target_roles": {
+          "civilian": 3680,
+          "police": 4512
+        },
+        "changed_night_targets_vs_default": 1246,
+        "civilian_day2_ballots": 54679,
+        "civilian_eligible_comparisons_on_neutral": 2699,
+        "civilian_ballots_changed": {
+          "ballot_only": 2483,
+          "challenge": 652
+        },
+        "win_flips": {
+          "ballot_only": {
+            "gains": 28,
+            "losses": 0
+          },
+          "challenge": {
+            "gains": 28,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "shared_survivors": {
+      "count": 547,
+      "n": 8192,
+      "rate": 0.0667724609375,
+      "ci95": [
+        0.06146065062479835,
+        0.07239490102736883
+      ]
+    },
+    "all_openings_interactions": {
+      "ballot_only_minus_neutral": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "bundled_minus_neutral": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "bundled_minus_ballot_only": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      },
+      "nomination_protection": {
+        "n": 8192,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 8192,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.0021128218699094457,
+          0.0021128218699094457
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.0010564109349547228
+            ],
+            "negative_ci": [
+              0.0,
+              0.0010564109349547228
+            ]
+          }
+        }
+      }
+    },
+    "shared_survivor_interactions": {
+      "ballot_only_minus_neutral": {
+        "n": 547,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 547,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.03140958642487885,
+          0.03140958642487885
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          }
+        }
+      },
+      "bundled_minus_neutral": {
+        "n": 547,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 547,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.03140958642487885,
+          0.03140958642487885
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          }
+        }
+      },
+      "bundled_minus_ballot_only": {
+        "n": 547,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 547,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.03140958642487885,
+          0.03140958642487885
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          }
+        }
+      },
+      "nomination_protection": {
+        "n": 547,
+        "mean": 0.0,
+        "signed_sum": 0,
+        "histogram": {
+          "-2": 0,
+          "-1": 0,
+          "0": 547,
+          "1": 0,
+          "2": 0
+        },
+        "ci_simultaneous": [
+          -0.03140958642487885,
+          0.03140958642487885
+        ],
+        "thresholds": {
+          "1": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          },
+          "2": {
+            "positive": 0,
+            "negative": 0,
+            "positive_ci": [
+              0.0,
+              0.015704793212439425
+            ],
+            "negative_ci": [
+              0.0,
+              0.015704793212439425
+            ]
+          }
+        }
+      }
+    }
+  }
+}

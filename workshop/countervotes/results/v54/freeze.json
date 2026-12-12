@@ -1,0 +1,46 @@
+{
+  "config": {
+    "version": "v54-natural-night-priorities",
+    "parent_freeze": "workshop/countervotes/results/v52/freeze.json",
+    "study_freeze": "workshop/countervotes/results/v51/freeze.json",
+    "modes": [
+      "default",
+      "position",
+      "influence"
+    ],
+    "holdout": {
+      "seed_start": 248000000,
+      "n": 8192
+    },
+    "smoke": {
+      "seed_start": 249000000,
+      "n": 96
+    }
+  },
+  "phase": "holdout",
+  "assets": {
+    "workshop/countervotes/experiment_v54.json": "94fcfaaee98d26471368150b2a00f2f0442e8ab3203b1b3b866c31ff276683ee",
+    "workshop/countervotes/protocol_v54.md": "34bc5bb956d9720d614af492dfa34d9728a5c68a581cd7df13326b38781b9ef6",
+    "scripts/run_natural_countervotes_v54.py": "e1ed7e0c09a4ece481e8b0585573f4b100be43f69e939bd6f94156bc1205d52d",
+    "mafia_lab/natural_kill_policies_v54.py": "76c6b07d9bd88ab062433142adbcc79a37262a75f331691469068c42941d84a5",
+    "mafia_lab/natural_countervote_metrics_v54.py": "27d9f0a907db0f86bfaf43c4c4c6b6676ec3ded719dca429fc8c9c9fc2863849",
+    "tests/test_natural_kill_policies_v54.py": "ce8fe7d21aa396fd813976f3f683d9f9724bfdbccfc315374e43876fad00d480",
+    "tests/test_natural_countervotes_v54.py": "160c83e8129481447c6db77b23eb993f0a99bdbd6b2e6610f4d398826dc0f426"
+  },
+  "parents": {
+    "workshop/countervotes/results/v52/freeze.json": "e227a315461507ac5c9cadcd1274b3b0c00edb2503606451096a922b5eb6cb2c",
+    "workshop/countervotes/results/v51/freeze.json": "cb09dc4d5968edf26d5090691c3b4bd930f61b7e42cedc46e9fbc4c6a5ac4507",
+    "results/v50/freeze.json": "2a1d63f3c58c6b423359f4abffe6103386c5b2b5712bbc40931101d20ef1e01a",
+    "results/v49/freeze.json": "cb226edcb16dbb81579a5ef17511bc268e24543f68d90778ff595af41fee49a7",
+    "results/v48/freeze.json": "c5611fefab1124fd911002562ed71cc55eff0cec22257fed9339fe6eb1c431ff",
+    "results/v47/freeze.json": "ea8b95ef538fcaa5d255f33859c5cb3e3d7cecc760b111ce17cdf797d1f632db",
+    "results/v46/freeze.json": "171bee3d8b0d118c5aac7eef6995477b2fdfc667f91bebebb0cd3652a055af5d",
+    "results/v45/freeze.json": "6694d119e8d9ba94f9f9e2e8f211e7307a6e26a9f74f4338eaf5da26019aac50",
+    "results/v44/freeze.json": "9fa772ebba048e39aa95fb85f61b38feff171a6bf3ce436208fcb9d6135d0776",
+    "results/v43/freeze.json": "e3ace46df2d3203372286220232dfb4cb83192f77b9578926f5d04e3cea9e3ed",
+    "results/v42/freeze.json": "329d8a4337cfb917eb5778717ed9c85469db5787f78a40b9e9e1b379857a6f3f",
+    "results/v41/freeze.json": "64d50d82f6c6f03afc058ae04399508201e63e07aaa57f4f51f71173949c4cc8"
+  },
+  "python": "3.12.3",
+  "scipy": "1.16.3"
+}
