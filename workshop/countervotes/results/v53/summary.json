@@ -1,0 +1,666 @@
+{
+  "n": 2712,
+  "games": 16272,
+  "arms": {
+    "original_neutral": {
+      "days": {
+        "1": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "civilian": 704,
+            "mafia": 1019,
+            "police": 970,
+            "none": 19
+          },
+          "town_end_if_night_reached": {
+            "police": 3.6393805309734515,
+            "mafia": 3.6242625368731565,
+            "civilian": 6.743362831858407
+          },
+          "cumulative_mafia_exiles_per_opening": 0.37573746312684364
+        },
+        "2": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 1778,
+            "police": 934
+          },
+          "town_end_if_night_reached": {
+            "police": 3.0040560471976403,
+            "mafia": 2.9686578171091447,
+            "civilian": 6.03429203539823
+          },
+          "cumulative_mafia_exiles_per_opening": 1.0313421828908556
+        },
+        "3": {
+          "night_reached": 2712,
+          "first_ballot": 2711,
+          "exiles": {
+            "mafia": 1947,
+            "civilian": 609,
+            "police": 155
+          },
+          "town_end_if_night_reached": {
+            "police": 2.2050147492625367,
+            "mafia": 2.2507374631268435,
+            "civilian": 5.551622418879056
+          },
+          "cumulative_mafia_exiles_per_opening": 1.7492625368731562
+        },
+        "4": {
+          "night_reached": 2711,
+          "first_ballot": 2382,
+          "exiles": {
+            "mafia": 1725,
+            "police": 187,
+            "civilian": 470
+          },
+          "town_end_if_night_reached": {
+            "police": 1.180745112504611,
+            "mafia": 1.6137956473625967,
+            "civilian": 5.33382515676872
+          },
+          "cumulative_mafia_exiles_per_opening": 2.385324483775811
+        },
+        "5": {
+          "night_reached": 2226,
+          "first_ballot": 959,
+          "exiles": {
+            "mafia": 673,
+            "civilian": 160,
+            "police": 126
+          },
+          "town_end_if_night_reached": {
+            "police": 0.3742138364779874,
+            "mafia": 1.2421383647798743,
+            "civilian": 4.960467205750224
+          },
+          "cumulative_mafia_exiles_per_opening": 2.633480825958702
+        },
+        "6": {
+          "night_reached": 490,
+          "first_ballot": 0,
+          "exiles": {},
+          "town_end_if_night_reached": {
+            "police": 0,
+            "mafia": 1.126530612244898,
+            "civilian": 3.889795918367347
+          },
+          "cumulative_mafia_exiles_per_opening": 2.633480825958702
+        }
+      },
+      "town_wins_by_police_left": {
+        "1": 385,
+        "2": 31
+      },
+      "mafia_wins_by_mafia_left": {
+        "2": 988,
+        "1": 1098,
+        "3": 208,
+        "4": 2
+      }
+    },
+    "original_ballot_only": {
+      "days": {
+        "1": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "civilian": 704,
+            "mafia": 1019,
+            "police": 970,
+            "none": 19
+          },
+          "town_end_if_night_reached": {
+            "police": 3.6393805309734515,
+            "mafia": 3.6242625368731565,
+            "civilian": 6.743362831858407
+          },
+          "cumulative_mafia_exiles_per_opening": 0.37573746312684364
+        },
+        "2": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 2469,
+            "police": 226,
+            "civilian": 17
+          },
+          "town_end_if_night_reached": {
+            "police": 3.265117994100295,
+            "mafia": 2.713864306784661,
+            "civilian": 6.028023598820059
+          },
+          "cumulative_mafia_exiles_per_opening": 1.2861356932153392
+        },
+        "3": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 1832,
+            "civilian": 700,
+            "police": 180
+          },
+          "town_end_if_night_reached": {
+            "police": 2.256637168141593,
+            "mafia": 2.03834808259587,
+            "civilian": 5.712020648967552
+          },
+          "cumulative_mafia_exiles_per_opening": 1.9616519174041298
+        },
+        "4": {
+          "night_reached": 2711,
+          "first_ballot": 2453,
+          "exiles": {
+            "mafia": 1704,
+            "civilian": 535,
+            "police": 214
+          },
+          "town_end_if_night_reached": {
+            "police": 1.2309111029140538,
+            "mafia": 1.4094430099594246,
+            "civilian": 5.461822205828108
+          },
+          "cumulative_mafia_exiles_per_opening": 2.589970501474926
+        },
+        "5": {
+          "night_reached": 2270,
+          "first_ballot": 1026,
+          "exiles": {
+            "mafia": 682,
+            "civilian": 202,
+            "police": 142
+          },
+          "town_end_if_night_reached": {
+            "police": 0.3894273127753304,
+            "mafia": 1.0607929515418502,
+            "civilian": 5.105726872246696
+          },
+          "cumulative_mafia_exiles_per_opening": 2.8414454277286136
+        },
+        "6": {
+          "night_reached": 401,
+          "first_ballot": 0,
+          "exiles": {},
+          "town_end_if_night_reached": {
+            "police": 0,
+            "mafia": 1.1047381546134662,
+            "civilian": 3.917705735660848
+          },
+          "cumulative_mafia_exiles_per_opening": 2.8414454277286136
+        }
+      },
+      "town_wins_by_police_left": {
+        "1": 523,
+        "2": 55
+      },
+      "mafia_wins_by_mafia_left": {
+        "2": 764,
+        "1": 1248,
+        "3": 122
+      }
+    },
+    "original_challenge": {
+      "days": {
+        "1": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "civilian": 704,
+            "mafia": 1019,
+            "police": 970,
+            "none": 19
+          },
+          "town_end_if_night_reached": {
+            "police": 3.6393805309734515,
+            "mafia": 3.6242625368731565,
+            "civilian": 6.743362831858407
+          },
+          "cumulative_mafia_exiles_per_opening": 0.37573746312684364
+        },
+        "2": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 2156,
+            "police": 540,
+            "civilian": 16
+          },
+          "town_end_if_night_reached": {
+            "police": 3.149336283185841,
+            "mafia": 2.829277286135693,
+            "civilian": 6.028392330383481
+          },
+          "cumulative_mafia_exiles_per_opening": 1.1707227138643068
+        },
+        "3": {
+          "night_reached": 2712,
+          "first_ballot": 2711,
+          "exiles": {
+            "mafia": 1885,
+            "civilian": 646,
+            "police": 180
+          },
+          "town_end_if_night_reached": {
+            "police": 2.2330383480825957,
+            "mafia": 2.134218289085546,
+            "civilian": 5.640117994100295
+          },
+          "cumulative_mafia_exiles_per_opening": 1.8657817109144543
+        },
+        "4": {
+          "night_reached": 2710,
+          "first_ballot": 2390,
+          "exiles": {
+            "mafia": 1690,
+            "civilian": 486,
+            "police": 214
+          },
+          "town_end_if_night_reached": {
+            "police": 1.2077490774907749,
+            "mafia": 1.5095940959409595,
+            "civilian": 5.407749077490775
+          },
+          "cumulative_mafia_exiles_per_opening": 2.4889380530973453
+        },
+        "5": {
+          "night_reached": 2204,
+          "first_ballot": 1025,
+          "exiles": {
+            "mafia": 681,
+            "civilian": 202,
+            "police": 142
+          },
+          "town_end_if_night_reached": {
+            "police": 0.40063520871143377,
+            "mafia": 1.1284029038112522,
+            "civilian": 5.013611615245009
+          },
+          "cumulative_mafia_exiles_per_opening": 2.7400442477876106
+        },
+        "6": {
+          "night_reached": 400,
+          "first_ballot": 0,
+          "exiles": {},
+          "town_end_if_night_reached": {
+            "police": 0,
+            "mafia": 1.1025,
+            "civilian": 3.9175
+          },
+          "cumulative_mafia_exiles_per_opening": 2.7400442477876106
+        }
+      },
+      "town_wins_by_police_left": {
+        "1": 525,
+        "2": 55
+      },
+      "mafia_wins_by_mafia_left": {
+        "2": 893,
+        "1": 1044,
+        "3": 193,
+        "4": 2
+      }
+    },
+    "always_neutral": {
+      "days": {
+        "1": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "civilian": 712,
+            "mafia": 1010,
+            "police": 971,
+            "none": 19
+          },
+          "town_end_if_night_reached": {
+            "police": 3.6390117994100293,
+            "mafia": 3.627581120943953,
+            "civilian": 6.740412979351032
+          },
+          "cumulative_mafia_exiles_per_opening": 0.3724188790560472
+        },
+        "2": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 1776,
+            "police": 936
+          },
+          "town_end_if_night_reached": {
+            "police": 3.0029498525073746,
+            "mafia": 2.9727138643067845,
+            "civilian": 6.031342182890856
+          },
+          "cumulative_mafia_exiles_per_opening": 1.0272861356932153
+        },
+        "3": {
+          "night_reached": 2712,
+          "first_ballot": 2711,
+          "exiles": {
+            "mafia": 1954,
+            "civilian": 604,
+            "police": 153
+          },
+          "town_end_if_night_reached": {
+            "police": 2.205383480825959,
+            "mafia": 2.252212389380531,
+            "civilian": 5.549778761061947
+          },
+          "cumulative_mafia_exiles_per_opening": 1.747787610619469
+        },
+        "4": {
+          "night_reached": 2711,
+          "first_ballot": 2382,
+          "exiles": {
+            "mafia": 1729,
+            "police": 186,
+            "civilian": 467
+          },
+          "town_end_if_night_reached": {
+            "police": 1.180745112504611,
+            "mafia": 1.6137956473625967,
+            "civilian": 5.33382515676872
+          },
+          "cumulative_mafia_exiles_per_opening": 2.385324483775811
+        },
+        "5": {
+          "night_reached": 2226,
+          "first_ballot": 958,
+          "exiles": {
+            "mafia": 672,
+            "civilian": 161,
+            "police": 125
+          },
+          "town_end_if_night_reached": {
+            "police": 0.3742138364779874,
+            "mafia": 1.2425876010781671,
+            "civilian": 4.960467205750224
+          },
+          "cumulative_mafia_exiles_per_opening": 2.63311209439528
+        },
+        "6": {
+          "night_reached": 488,
+          "first_ballot": 0,
+          "exiles": {},
+          "town_end_if_night_reached": {
+            "police": 0,
+            "mafia": 1.1270491803278688,
+            "civilian": 3.889344262295082
+          },
+          "cumulative_mafia_exiles_per_opening": 2.63311209439528
+        }
+      },
+      "town_wins_by_police_left": {
+        "1": 387,
+        "2": 31
+      },
+      "mafia_wins_by_mafia_left": {
+        "2": 991,
+        "1": 1093,
+        "3": 208,
+        "4": 2
+      }
+    },
+    "always_ballot_only": {
+      "days": {
+        "1": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "civilian": 712,
+            "mafia": 1010,
+            "police": 971,
+            "none": 19
+          },
+          "town_end_if_night_reached": {
+            "police": 3.6390117994100293,
+            "mafia": 3.627581120943953,
+            "civilian": 6.740412979351032
+          },
+          "cumulative_mafia_exiles_per_opening": 0.3724188790560472
+        },
+        "2": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 2182,
+            "police": 483,
+            "civilian": 47
+          },
+          "town_end_if_night_reached": {
+            "police": 3.1699852507374633,
+            "mafia": 2.8230088495575223,
+            "civilian": 6.01401179941003
+          },
+          "cumulative_mafia_exiles_per_opening": 1.176991150442478
+        },
+        "3": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 1904,
+            "civilian": 659,
+            "police": 149
+          },
+          "town_end_if_night_reached": {
+            "police": 2.2422566371681416,
+            "mafia": 2.1209439528023597,
+            "civilian": 5.643805309734513
+          },
+          "cumulative_mafia_exiles_per_opening": 1.87905604719764
+        },
+        "4": {
+          "night_reached": 2710,
+          "first_ballot": 2446,
+          "exiles": {
+            "mafia": 1710,
+            "police": 187,
+            "civilian": 549
+          },
+          "town_end_if_night_reached": {
+            "police": 1.2177121771217712,
+            "mafia": 1.48929889298893,
+            "civilian": 5.397416974169742
+          },
+          "cumulative_mafia_exiles_per_opening": 2.5095870206489677
+        },
+        "5": {
+          "night_reached": 2289,
+          "first_ballot": 996,
+          "exiles": {
+            "mafia": 678,
+            "civilian": 198,
+            "police": 120
+          },
+          "town_end_if_night_reached": {
+            "police": 0.382699868938401,
+            "mafia": 1.1384884228920926,
+            "civilian": 5.051550895587593
+          },
+          "cumulative_mafia_exiles_per_opening": 2.7595870206489677
+        },
+        "6": {
+          "night_reached": 496,
+          "first_ballot": 0,
+          "exiles": {},
+          "town_end_if_night_reached": {
+            "police": 0,
+            "mafia": 1.1008064516129032,
+            "civilian": 3.9173387096774195
+          },
+          "cumulative_mafia_exiles_per_opening": 2.7595870206489677
+        }
+      },
+      "town_wins_by_police_left": {
+        "1": 418,
+        "2": 30
+      },
+      "mafia_wins_by_mafia_left": {
+        "2": 836,
+        "1": 1296,
+        "3": 132
+      }
+    },
+    "always_challenge": {
+      "days": {
+        "1": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "civilian": 712,
+            "mafia": 1010,
+            "police": 971,
+            "none": 19
+          },
+          "town_end_if_night_reached": {
+            "police": 3.6390117994100293,
+            "mafia": 3.627581120943953,
+            "civilian": 6.740412979351032
+          },
+          "cumulative_mafia_exiles_per_opening": 0.3724188790560472
+        },
+        "2": {
+          "night_reached": 2712,
+          "first_ballot": 2712,
+          "exiles": {
+            "mafia": 1867,
+            "police": 798,
+            "civilian": 47
+          },
+          "town_end_if_night_reached": {
+            "police": 3.053834808259587,
+            "mafia": 2.939159292035398,
+            "civilian": 6.01401179941003
+          },
+          "cumulative_mafia_exiles_per_opening": 1.0608407079646018
+        },
+        "3": {
+          "night_reached": 2712,
+          "first_ballot": 2711,
+          "exiles": {
+            "mafia": 1957,
+            "civilian": 605,
+            "police": 149
+          },
+          "town_end_if_night_reached": {
+            "police": 2.2186578171091447,
+            "mafia": 2.217551622418879,
+            "civilian": 5.571165191740413
+          },
+          "cumulative_mafia_exiles_per_opening": 1.7824483775811208
+        },
+        "4": {
+          "night_reached": 2709,
+          "first_ballot": 2383,
+          "exiles": {
+            "mafia": 1696,
+            "police": 187,
+            "civilian": 500
+          },
+          "town_end_if_night_reached": {
+            "police": 1.1945367294204503,
+            "mafia": 1.5902547065337762,
+            "civilian": 5.342561830933924
+          },
+          "cumulative_mafia_exiles_per_opening": 2.407817109144543
+        },
+        "5": {
+          "night_reached": 2225,
+          "first_ballot": 995,
+          "exiles": {
+            "mafia": 677,
+            "civilian": 198,
+            "police": 120
+          },
+          "town_end_if_night_reached": {
+            "police": 0.39325842696629215,
+            "mafia": 1.2076404494382023,
+            "civilian": 4.959550561797752
+          },
+          "cumulative_mafia_exiles_per_opening": 2.657448377581121
+        },
+        "6": {
+          "night_reached": 495,
+          "first_ballot": 0,
+          "exiles": {},
+          "town_end_if_night_reached": {
+            "police": 0,
+            "mafia": 1.098989898989899,
+            "civilian": 3.9171717171717173
+          },
+          "cumulative_mafia_exiles_per_opening": 2.657448377581121
+        }
+      },
+      "town_wins_by_police_left": {
+        "1": 418,
+        "2": 30
+      },
+      "mafia_wins_by_mafia_left": {
+        "2": 965,
+        "1": 1094,
+        "3": 203,
+        "4": 2
+      }
+    }
+  },
+  "pairs": {
+    "original": {
+      "both_town_losses_terminal_mafia_ballot_minus_bundled": {
+        "0": 1895,
+        "-1": 191,
+        "-2": 44,
+        "1": 2
+      },
+      "day_2_police_to_mafia_exile_both_town_losses": {
+        "n": 315,
+        "spared_officer_killed_night_3": 315,
+        "spared_officer_is_original_claimant": 315,
+        "day_3_end_police_ballot_minus_bundled": {
+          "0": 251,
+          "1": 64
+        },
+        "day_3_reached_in_both": 315,
+        "terminal_mafia_ballot_minus_bundled": {
+          "0": 78,
+          "-1": 191,
+          "-2": 44,
+          "1": 2
+        },
+        "next_night_kill_role_bundled": {
+          "civilian": 251,
+          "police": 64
+        }
+      }
+    },
+    "always": {
+      "both_town_losses_terminal_mafia_ballot_minus_bundled": {
+        "0": 2027,
+        "-1": 191,
+        "-2": 44,
+        "1": 2
+      },
+      "day_2_police_to_mafia_exile_both_town_losses": {
+        "n": 315,
+        "spared_officer_killed_night_3": 315,
+        "spared_officer_is_original_claimant": 315,
+        "day_3_end_police_ballot_minus_bundled": {
+          "0": 251,
+          "1": 64
+        },
+        "day_3_reached_in_both": 315,
+        "terminal_mafia_ballot_minus_bundled": {
+          "0": 78,
+          "-1": 191,
+          "-2": 44,
+          "1": 2
+        },
+        "next_night_kill_role_bundled": {
+          "civilian": 251,
+          "police": 64
+        }
+      }
+    }
+  }
+}
