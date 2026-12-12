@@ -1,0 +1,206 @@
+{
+  "natural": {
+    "position": {
+      "stages": {
+        "original": {
+          "ballot_only": [
+            8192,
+            1963,
+            1804,
+            1280,
+            201
+          ],
+          "challenge": [
+            8192,
+            1963,
+            1804,
+            876,
+            205
+          ]
+        },
+        "always": {
+          "ballot_only": [
+            8192,
+            1962,
+            1803,
+            759,
+            21
+          ],
+          "challenge": [
+            8192,
+            1962,
+            1803,
+            359,
+            21
+          ]
+        }
+      },
+      "changed": 1011,
+      "common_return": 1962,
+      "changed_and_returned": 852,
+      "neutral_loss_to_win": 0,
+      "neutral_win_to_loss": 2
+    },
+    "influence": {
+      "stages": {
+        "original": {
+          "ballot_only": [
+            8192,
+            547,
+            492,
+            457,
+            28
+          ],
+          "challenge": [
+            8192,
+            547,
+            492,
+            136,
+            28
+          ]
+        },
+        "always": {
+          "ballot_only": [
+            8192,
+            547,
+            492,
+            457,
+            28
+          ],
+          "challenge": [
+            8192,
+            547,
+            492,
+            136,
+            28
+          ]
+        }
+      },
+      "changed": 1011,
+      "common_return": 547,
+      "changed_and_returned": 0,
+      "neutral_loss_to_win": 0,
+      "neutral_win_to_loss": 0
+    },
+    "default": {
+      "stages": {
+        "original": {
+          "ballot_only": [
+            8192,
+            0,
+            0,
+            0,
+            0
+          ],
+          "challenge": [
+            8192,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "always": {
+          "ballot_only": [
+            8192,
+            0,
+            0,
+            0,
+            0
+          ],
+          "challenge": [
+            8192,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "changed": 1011,
+      "common_return": 0,
+      "changed_and_returned": 0,
+      "neutral_loss_to_win": 0,
+      "neutral_win_to_loss": 0
+    }
+  },
+  "protected": {
+    "original": {
+      "exile_differs": 317,
+      "winners_differ": 2,
+      "police_to_mafia_both_lose": 315
+    },
+    "always": {
+      "exile_differs": 315,
+      "winners_differ": 0,
+      "police_to_mafia_both_lose": 315
+    }
+  },
+  "factorial": {
+    "delta": {
+      "n": 8192,
+      "mean": 0.0235595703125,
+      "signed_sum": 193,
+      "histogram": {
+        "-2": 0,
+        "-1": 0,
+        "0": 7999,
+        "1": 193,
+        "2": 0
+      },
+      "ci_simultaneous": [
+        0.016371197926951093,
+        0.03071885224017394
+      ],
+      "thresholds": {
+        "1": {
+          "positive": 193,
+          "negative": 0,
+          "positive_ci": [
+            0.01830102485340992,
+            0.029753938776944527
+          ],
+          "negative_ci": [
+            0.0,
+            0.0009649134632294142
+          ]
+        },
+        "2": {
+          "positive": 0,
+          "negative": 0,
+          "positive_ci": [
+            0.0,
+            0.0009649134632294142
+          ],
+          "negative_ci": [
+            0.0,
+            0.0009649134632294142
+          ]
+        }
+      }
+    },
+    "expanded_family_tail_probabilities": 68
+  },
+  "position_challenges_on_N": {
+    "original": {
+      "ballot_only_only_mafia": 7935,
+      "challenge_only_mafia": 5182,
+      "ballot_only_only_police": 198,
+      "challenge_only_police": 171,
+      "challenge_none": 3524,
+      "ballot_only_none": 744,
+      "ballot_only_both": 622,
+      "challenge_both": 622
+    },
+    "always": {
+      "ballot_only_only_mafia": 4545,
+      "challenge_only_mafia": 1792,
+      "ballot_only_only_police": 887,
+      "challenge_only_police": 887,
+      "challenge_none": 2808,
+      "ballot_only_both": 4007,
+      "challenge_both": 4007,
+      "ballot_only_none": 55
+    }
+  }
+}

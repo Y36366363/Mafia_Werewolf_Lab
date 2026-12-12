@@ -2,7 +2,7 @@
 
 [中文文档与实验记录](README.zh.md)
 
-For the countervote study, see the [game rules and replication materials](workshop/countervotes/README.md) and the [experiment on natural Night 2 survival](workshop/countervotes/protocol_v54.md). The main result below covers a separate study of execution recommendations.
+The [public countervote study](workshop/countervotes/REPRODUCE.md) provides rules, protocols, and archived outcomes for the nomination and ballot experiments. The main result below covers a separate study of execution recommendations.
 
 ## Research question
 

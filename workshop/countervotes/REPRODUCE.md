@@ -1,0 +1,44 @@
+# Strategic Imitation of Public Votes in a Hidden-Role Game
+
+This guide indexes the simulator, frozen protocols, and data for the 16-player countervote study. The [game rules and information model](README.md) describe the 4-police, 4-mafia, 8-civilian setting and its scripted agents. The study asks when an accused player's first ballot against an accuser remains useful once the mafia can imitate the same public response.
+
+A Day 2 civilian uses **N** as the baseline, **B** to read a qualifying Day 1 countervote, or **M** to require a matching public nomination as well. B and M act on the ordinary first ballot when two returning claimants have distinct admissible recommendations and exactly one has a qualifying challenge. The payoff is the town's final win indicator. The unit of paired inference is the opening seed.
+
+## Experiments and data
+
+| Comparison | Opening seeds | Protocol | Summary and per-opening data |
+|---|---|---|---|
+| Protected claimant returns (v51) | 244000000–244008191, with 2,712 matched openings retained | [Protocol and design](protocol_v51.md) | [Summary](results/v51/summary.json), [screen](results/v51/screen.json.gz), [paired outcomes](results/v51/pairs.json.gz) |
+| Default night-kill coverage (v52) | 246000000–246008191, with 2,720 matched openings retained | [Coverage audit](protocol_v52.md) | [Summary](results/v52/summary.json), [screen](results/v52/screen.json.gz) |
+| Daily eliminations and final survivors (v53) | The same 2,712 protected openings as v51 | [Replay protocol](protocol_v53.md) | [Summary](results/v53/summary.json), [paths](results/v53/paths.json.gz) |
+| Unredirected Night 2 priorities (v54) | 248000000–248008191, all openings | [Night-policy comparison](protocol_v54.md) | [Summary](results/v54/summary.json), [paired outcomes](results/v54/openings.json.gz), [case replays](results/v54/cases.json.gz) |
+| Separate nomination and ballot responses (v55) | 250000000–250008191, all openings | [Factorial design](protocol_v55.md) | [Summary](results/v55/summary.json), [paired outcomes](results/v55/openings.json.gz), [case replays](results/v55/cases.json.gz) |
+
+Seed ranges are inclusive. Each archive contains a manifest, its frozen settings, and a source snapshot. The unredirected experiments let the chosen Night 2 victim stand. Both original sources give scripted reports if they survive. The v55 factorial fixes the Position policy and independently turns on the mafia's nomination and first-ballot responses.
+
+## Check the reference archives
+
+Run from the repository root with Python 3.12.3 and SciPy 1.16.3. From a fresh Python environment, install SciPy with `python -m pip install scipy==1.16.3`.
+
+```sh
+PYTHONPATH=. python scripts/verify_countervote_components_v51.py
+PYTHONPATH=. python scripts/run_natural_countervotes_v52.py --verify
+PYTHONPATH=. python scripts/audit_countervote_paths_v53.py --verify
+PYTHONPATH=. python scripts/run_natural_countervotes_v54.py --verify
+PYTHONPATH=. python scripts/run_countervote_factorial_v55.py --verify
+```
+
+Verification checks archived outcomes, input hashes, and the comparisons described in the protocols. For a fresh simulation, follow the linked protocol and pass a new output directory. Replaying v53 uses the archived v51 openings.
+
+## Reproduce the additional manuscript calculations
+
+```sh
+PYTHONPATH=. python workshop/countervotes/audit_manuscript_results.py --replay-position > /tmp/countervote-manuscript-results.json
+diff -u workshop/countervotes/results/manuscript_checks.json /tmp/countervote-manuscript-results.json
+```
+
+The [audit script](audit_manuscript_results.py) uses the same frozen seeds. It verifies exactly which openings kept the same two claimants across opponents, counts terminal winner changes, and replays eligible Position paths to recover challenge counts. The [reference output](results/manuscript_checks.json) records each four-stage decomposition row as total openings, returns, eligible openings, openings with at least one changed civilian ballot, and net additional town wins. The Position challenge totals count civilian decisions within games. The factorial output includes the post hoc difference between M's advantage over B under ballot-only imitation and under joint imitation, with its expanded simultaneous interval. The original v55 summary retains the primary factorial intervals.
+
+## Interpreting the results
+
+The protected comparison measures what the response does when both claimants can return. The night-policy comparison includes all openings, including those where the countervote cue never becomes usable. The factorial findings apply to the Position policy and the observed speaking order. The simulator estimates performance of the specified policies in this setting.
