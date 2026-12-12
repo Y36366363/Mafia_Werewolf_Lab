@@ -1,0 +1,9 @@
+{
+  "version": "v55-factorial-countervote-imitation",
+  "parent_freeze": "workshop/countervotes/results/v54/freeze.json",
+  "study_freeze": "workshop/countervotes/results/v51/freeze.json",
+  "night_two": "position",
+  "holdout": {"seed_start": 250000000, "n": 8192},
+  "smoke": {"seed_start": 251000000, "n": 96},
+  "practical_margin_pp": 0.5
+}
