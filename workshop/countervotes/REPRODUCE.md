@@ -13,6 +13,8 @@ A Day 2 civilian uses **N** as the baseline, **B** to read a qualifying Day 1 co
 | Daily eliminations and final survivors (v53) | The same 2,712 protected openings as v51 | [Replay protocol](protocol_v53.md) | [Summary](results/v53/summary.json), [paths](results/v53/paths.json.gz) |
 | Unredirected Night 2 priorities (v54) | 248000000–248008191, all openings | [Night-policy comparison](protocol_v54.md) | [Summary](results/v54/summary.json), [paired outcomes](results/v54/openings.json.gz), [case replays](results/v54/cases.json.gz) |
 | Separate nomination and ballot responses (v55) | 250000000–250008191, all openings | [Factorial design](protocol_v55.md) | [Summary](results/v55/summary.json), [paired outcomes](results/v55/openings.json.gz), [case replays](results/v55/cases.json.gz) |
+| Nomination-only civilian receiver (v56) | 252000000–252008191, all openings | [Receiver factorial](protocol_v56.md) | [Summary](results/v56/summary.json), [paired outcomes](results/v56/openings.json.gz), [case replays](results/v56/cases.json.gz) |
+| Uniform Night 2 kills (v57) | 254000000–254008191, all openings | [Night-policy robustness](protocol_v57.md) | [Summary](results/v57/summary.json), [paired outcomes](results/v57/openings.json.gz), [case replays](results/v57/cases.json.gz) |
 
 Seed ranges are inclusive. Each archive contains a manifest, its frozen settings, and a source snapshot. The unredirected experiments let the chosen Night 2 victim stand. Both original sources give scripted reports if they survive. The v55 factorial fixes the Position policy and independently turns on the mafia's nomination and first-ballot responses.
 
@@ -26,6 +28,8 @@ PYTHONPATH=. python scripts/run_natural_countervotes_v52.py --verify
 PYTHONPATH=. python scripts/audit_countervote_paths_v53.py --verify
 PYTHONPATH=. python scripts/run_natural_countervotes_v54.py --verify
 PYTHONPATH=. python scripts/run_countervote_factorial_v55.py --verify
+PYTHONPATH=. python scripts/run_nomination_receiver_v56.py --verify
+PYTHONPATH=. python scripts/run_uniform_countervotes_v57.py --verify
 ```
 
 Verification checks archived outcomes, input hashes, and the comparisons described in the protocols. For a fresh simulation, follow the linked protocol and pass a new output directory. Replaying v53 uses the archived v51 openings.
@@ -41,4 +45,4 @@ The [audit script](audit_manuscript_results.py) uses the same frozen seeds. It v
 
 ## Interpreting the results
 
-The protected comparison measures what the response does when both claimants can return. The night-policy comparison includes all openings, including those where the countervote cue never becomes usable. The factorial findings apply to the Position policy and the observed speaking order. The simulator estimates performance of the specified policies in this setting.
+The protected comparison measures what the response does when both claimants can return. The night-policy comparison includes all openings, including those where the countervote cue never becomes usable. The v56 factorial adds P, a civilian rule that reads the public nomination alone. The v57 factorial repeats both v56 primary contrasts under a uniform legal Night 2 kill, with an independent seed batch and the same reporting scripts. The simulator estimates performance of these policies under the specified speaking and voting rules.
