@@ -46,3 +46,26 @@ The [audit script](audit_manuscript_results.py) uses the same frozen seeds. It v
 ## Interpreting the results
 
 The protected comparison measures what the response does when both claimants can return. The night-policy comparison includes all openings, including those where the countervote cue never becomes usable. The v56 factorial adds P, a civilian rule that reads the public nomination alone. The v57 factorial repeats both v56 primary contrasts under a uniform legal Night 2 kill, with an independent seed batch and the same reporting scripts. The simulator estimates performance of these policies under the specified speaking and voting rules.
+
+## Figures, tables and paired transitions
+
+The [display PDF](figures_and_tables.pdf) and [standalone LaTeX source](figures_and_tables.tex) contain the four figures and six tables from the preprint. Compile the source twice with pdfLaTeX. The source contains the plotted values and table entries. The scripts below verify the underlying results.
+
+| Displays | Evidence |
+|---|---|
+| Figures 1–2 | Public timing and civilian decision rules in the [study description](README.md) |
+| Figure 3 and Tables 1–3 | Protected and unredirected gains, coverage, and the four-stage decomposition in the [manuscript checks](results/manuscript_checks.json) and the v51, v52 and v54 archives above |
+| Figure 4 and Table 4 | [Factorial gains and simultaneous intervals](results/v55/summary.json) |
+| Table 5 | [Paired transition audit](audit_v55_transitions.py) and [expected output](results/v55_transitions.json) |
+| Table 6 | [Daily outcomes in the protected cohort](results/v53/summary.json) |
+
+Table 5 is an exploratory reanalysis of the same 8,192 factorial openings. Compare Ballot with Combined, keeping the forced ballot on. Classify each opening once by the challenges M recognizes on the N path in each arm. Compare actual Day 2 exile seats and terminal winners under M. The groups use both arms and describe paired outcomes without identifying a mediation effect.
+
+From the repository root, run the following commands. Omit `--replay` for a standard-library-only check of the archived records.
+
+```sh
+PYTHONPATH=. python workshop/countervotes/audit_v55_transitions.py --replay > /tmp/v55_transitions.json
+diff -u workshop/countervotes/results/v55_transitions.json /tmp/v55_transitions.json
+```
+
+The optional replay compares both M transcripts against the archive for every opening with a different winner. It also compares M with N event by event in the arm where neither or both claimants face challenges. Of 193 wins that became losses, 183 changed from a challenge to the false claimant alone to challenges to both. The other ten changed from neither to the genuine claimant alone. No losses became wins.

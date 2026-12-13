@@ -1,0 +1,311 @@
+% Standalone displays from Strategic Imitation of Public Votes in a Hidden-Role Game.
+% Compile twice with pdfLaTeX. See REPRODUCE.md for the underlying results.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,margin=0.8in]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{tikz}
+\usepackage[hidelinks]{hyperref}
+\providecommand{\Description}[1]{}
+\definecolor{OriginalBlue}{HTML}{155F83}
+\definecolor{ImitationRed}{HTML}{9B402B}
+\definecolor{OrdBlue}{HTML}{115978}
+\definecolor{ForceRed}{HTML}{A3391F}
+\begin{document}
+\begin{figure}[tbp]
+\centering\footnotesize
+\begin{tabular}{@{}ll@{}}
+\toprule
+Stage & Public action and response opportunity\\
+\midrule
+Day 1, report & $A$ reports that $X$ is mafia.\\
+Day 1, $X$'s turn & $X$ has heard $A$ and may nominate $A$.\\
+Day 1, first ballot & $X$ may cast an irrevocable ballot for $A$.\\
+Night 2 & The mafia selects a victim.\\
+Day 2 & If both claimants return, civilians may\\
+ & consult the Day 1 record.\\
+\bottomrule
+\end{tabular}
+\caption{Timing for one eligible challenge. Either action open to $X$ may be used by a civilian or an eligible mafia imitator.}
+\Description{Five rows show the sequence from the accusation to the reply at the accused player's turn, the first ballot, the Night 2 victim choice, and the Day 2 decision if both claimants return.}
+\label{fig:timing}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering\footnotesize
+\begin{tabular}{@{}p{0.83\columnwidth}@{}}
+\toprule
+\textbf{Civilian vote rule (abridged)}\\
+Build the legal living pool excluding the voter. Apply any runoff restriction, private refutation, and accepted clear protection. Extract admissible public recommendations.\\[2pt]
+Compute N using the inherited source and target rules and shared guilty-report priority. Within a remaining tied candidate set, the Day~2 civilian ranking favors the earlier speaker.\\[2pt]
+On the first Day~2 ballot, check the Day~1 record if the two returning claimants are the two admissible sources of distinct formal calls in an unresolved comparison. B counts timely countervotes. M also requires a matching nomination.\\[2pt]
+If exactly one source qualifies as challenged, vote for the other source's legal call. Otherwise use N.\\
+\bottomrule
+\end{tabular}
+\caption{The cue changes only an unresolved Day~2 civilian vote.}
+\Description{Four steps specify the legal vote pool, the baseline target, the conditions for reading the cue, and the decision when exactly one source has been challenged.}
+\label{fig:rule}
+\end{figure}
+
+\begin{table}[tbp]
+\caption{Town wins under Night 2 protection. Each arm has 2,712 openings. Entries after the win counts are paired differences in percentage points with simultaneous 95\% intervals. The final row subtracts the imitation contrast from the original contrast.}
+\label{tab:wins}
+\centering
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrccc@{}}
+\toprule
+Mafia policy & N wins & B wins & M wins & B minus N & M minus N & M minus B\\
+\midrule
+Original &416&578&580&$5.973\ [4.173,7.732]$&$6.047\ [4.289,7.761]$&$0.074\ [-0.251,0.412]$\\
+Imitation &418&448&448&$1.106\ [0.003,2.197]$&$1.106\ [0.003,2.197]$&$0.000\ [-0.253,0.253]$\\
+\midrule
+\shortstack[l]{Original minus\\imitation} & & & &$4.867\ [3.022,6.674]$&$4.941\ [3.087,6.756]$&$0.074\ [-0.504,0.664]$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[tbp]
+\caption{Unredirected Night 2 choices. Each row includes all 8,192 seeds. Return counts both claimants reporting again. Eligible counts openings with at least one qualifying civilian decision. Gains are percentage points with simultaneous 95\% intervals.}
+\label{tab:natural}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrcc@{}}
+\toprule
+Night priority & Day 1 policy & Return & Eligible & Town wins N / B / M & B minus N & M minus N\\
+\midrule
+Default & Original &0&0&1015 / 1015 / 1015&$0.00\ [-0.11,0.11]$&$0.00\ [-0.11,0.11]$\\
+ & Imitation &0&0&1015 / 1015 / 1015&$0.00\ [-0.11,0.11]$&$0.00\ [-0.11,0.11]$\\
+Position & Original &1963&1804&1884 / 2085 / 2089&$2.45\ [1.69,3.21]$&$2.50\ [1.78,3.22]$\\
+ & Imitation &1962&1803&1882 / 1903 / 1903&$0.26\ [-0.22,0.73]$&$0.26\ [-0.22,0.73]$\\
+Influence & Original &547&492&1441 / 1469 / 1469&$0.34\ [0.05,0.64]$&$0.34\ [0.05,0.64]$\\
+ & Imitation &547&492&1441 / 1469 / 1469&$0.34\ [0.05,0.64]$&$0.34\ [0.05,0.64]$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[x=0.61in,y=0.42cm,font=\small]
+\draw[gray!70,thin] (0,0.38) -- (0,9.2);
+\draw[gray!45,thin] (-0.65,6.95) -- (8.15,6.95);
+\draw[black!65,thin] (-0.65,0.38) -- (8.15,0.38);
+\foreach \x in {0,2,4,6,8} {
+  \draw[black!65] (\x,0.38) -- (\x,0.20) node[below,font=\footnotesize] {\x};
+}
+\node[below,align=center] at (3.75,-0.67) {Town win gain over N (percentage points)};
+\node[anchor=east,font=\footnotesize] at (-0.78,8.500) {Protected~B};
+\draw[OriginalBlue,line width=.65pt] (4.17292,8.670) -- (7.73213,8.670);
+\draw[OriginalBlue,line width=.65pt] (4.17292,8.590) -- (4.17292,8.750);
+\draw[OriginalBlue,line width=.65pt] (7.73213,8.590) -- (7.73213,8.750);
+\fill[OriginalBlue] (5.97345,8.670) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (0.00318,8.330) -- (2.19687,8.330);
+\draw[ImitationRed,line width=.65pt] (0.00318,8.250) -- (0.00318,8.410);
+\draw[ImitationRed,line width=.65pt] (2.19687,8.250) -- (2.19687,8.410);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (1.10619,8.330) {};
+\node[anchor=east,font=\footnotesize] at (-0.78,7.690) {Protected~M};
+\draw[OriginalBlue,line width=.65pt] (4.28930,7.860) -- (7.76111,7.860);
+\draw[OriginalBlue,line width=.65pt] (4.28930,7.780) -- (4.28930,7.940);
+\draw[OriginalBlue,line width=.65pt] (7.76111,7.780) -- (7.76111,7.940);
+\fill[OriginalBlue] (6.04720,7.860) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (0.00318,7.520) -- (2.19687,7.520);
+\draw[ImitationRed,line width=.65pt] (0.00318,7.440) -- (0.00318,7.600);
+\draw[ImitationRed,line width=.65pt] (2.19687,7.440) -- (2.19687,7.600);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (1.10619,7.520) {};
+\node[anchor=east,font=\footnotesize] at (-0.78,6.250) {Default~B};
+\draw[OriginalBlue,line width=.65pt] (-0.10564,6.420) -- (0.10564,6.420);
+\draw[OriginalBlue,line width=.65pt] (-0.10564,6.340) -- (-0.10564,6.500);
+\draw[OriginalBlue,line width=.65pt] (0.10564,6.340) -- (0.10564,6.500);
+\fill[OriginalBlue] (0.00000,6.420) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (-0.10564,6.080) -- (0.10564,6.080);
+\draw[ImitationRed,line width=.65pt] (-0.10564,6.000) -- (-0.10564,6.160);
+\draw[ImitationRed,line width=.65pt] (0.10564,6.000) -- (0.10564,6.160);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (0.00000,6.080) {};
+\node[anchor=east,font=\footnotesize] at (-0.78,5.440) {Default~M};
+\draw[OriginalBlue,line width=.65pt] (-0.10564,5.610) -- (0.10564,5.610);
+\draw[OriginalBlue,line width=.65pt] (-0.10564,5.530) -- (-0.10564,5.690);
+\draw[OriginalBlue,line width=.65pt] (0.10564,5.530) -- (0.10564,5.690);
+\fill[OriginalBlue] (0.00000,5.610) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (-0.10564,5.270) -- (0.10564,5.270);
+\draw[ImitationRed,line width=.65pt] (-0.10564,5.190) -- (-0.10564,5.350);
+\draw[ImitationRed,line width=.65pt] (0.10564,5.190) -- (0.10564,5.350);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (0.00000,5.270) {};
+\node[anchor=east,font=\footnotesize] at (-0.78,4.000) {Position~B};
+\draw[OriginalBlue,line width=.65pt] (1.69185,4.170) -- (3.20601,4.170);
+\draw[OriginalBlue,line width=.65pt] (1.69185,4.090) -- (1.69185,4.250);
+\draw[OriginalBlue,line width=.65pt] (3.20601,4.090) -- (3.20601,4.250);
+\fill[OriginalBlue] (2.45361,4.170) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (-0.22063,3.830) -- (0.73169,3.830);
+\draw[ImitationRed,line width=.65pt] (-0.22063,3.750) -- (-0.22063,3.910);
+\draw[ImitationRed,line width=.65pt] (0.73169,3.750) -- (0.73169,3.910);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (0.25635,3.830) {};
+\node[anchor=east,font=\footnotesize] at (-0.78,3.190) {Position~M};
+\draw[OriginalBlue,line width=.65pt] (1.77646,3.360) -- (3.21852,3.360);
+\draw[OriginalBlue,line width=.65pt] (1.77646,3.280) -- (1.77646,3.440);
+\draw[OriginalBlue,line width=.65pt] (3.21852,3.280) -- (3.21852,3.440);
+\fill[OriginalBlue] (2.50244,3.360) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (-0.22063,3.020) -- (0.73169,3.020);
+\draw[ImitationRed,line width=.65pt] (-0.22063,2.940) -- (-0.22063,3.100);
+\draw[ImitationRed,line width=.65pt] (0.73169,2.940) -- (0.73169,3.100);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (0.25635,3.020) {};
+\node[anchor=east,font=\footnotesize] at (-0.78,1.750) {Influence~B};
+\draw[OriginalBlue,line width=.65pt] (0.05156,1.920) -- (0.63726,1.920);
+\draw[OriginalBlue,line width=.65pt] (0.05156,1.840) -- (0.05156,2.000);
+\draw[OriginalBlue,line width=.65pt] (0.63726,1.840) -- (0.63726,2.000);
+\fill[OriginalBlue] (0.34180,1.920) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (0.05156,1.580) -- (0.63726,1.580);
+\draw[ImitationRed,line width=.65pt] (0.05156,1.500) -- (0.05156,1.660);
+\draw[ImitationRed,line width=.65pt] (0.63726,1.500) -- (0.63726,1.660);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (0.34180,1.580) {};
+\node[anchor=east,font=\footnotesize] at (-0.78,0.940) {Influence~M};
+\draw[OriginalBlue,line width=.65pt] (0.05156,1.110) -- (0.63726,1.110);
+\draw[OriginalBlue,line width=.65pt] (0.05156,1.030) -- (0.05156,1.190);
+\draw[OriginalBlue,line width=.65pt] (0.63726,1.030) -- (0.63726,1.190);
+\fill[OriginalBlue] (0.34180,1.110) circle[radius=1.65pt];
+\draw[ImitationRed,line width=.65pt] (0.05156,0.770) -- (0.63726,0.770);
+\draw[ImitationRed,line width=.65pt] (0.05156,0.690) -- (0.05156,0.850);
+\draw[ImitationRed,line width=.65pt] (0.63726,0.690) -- (0.63726,0.850);
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (0.34180,0.770) {};
+\fill[OriginalBlue] (5.5,2.1) circle[radius=1.65pt];
+\node[anchor=west,font=\footnotesize] at (5.65,2.1) {Original};
+\node[fill=ImitationRed,minimum size=3pt,inner sep=0pt] at (5.5,1.5) {};
+\node[anchor=west,font=\footnotesize] at (5.65,1.5) {Joint imitation};
+\end{tikzpicture}
+\caption{Town win gains under the original opponent and joint imitation. The protected comparison uses 2,712 screened seeds. The other comparisons use the same 8,192 unscreened seeds in each arm of a separate experiment. Bars show simultaneous 95\% intervals within each experiment.}
+\Description{Horizontal intervals show the gains from B and M under two opponents in the protected experiment and three unredirected night-policies. Joint imitation reduces both gains under protection and Position. The two estimates coincide under Default and Influence.}
+\label{fig:gains}
+\end{figure}
+
+\begin{table}[tbp]
+\caption{Stages of countervote value under the two unredirected night policies with returns. Entries are percentages, with net effects expressed in percentage points. Each row starts with 8,192 openings.}
+\label{tab:stages}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllrrrrr@{}}
+\toprule
+Night policy & \shortstack[l]{Day 1\\opponent} & Rule & Return & \shortstack[c]{Eligible\\if returned} & \shortstack[c]{Changed\\if eligible} & \shortstack[c]{Net effect\\if changed} & \shortstack[c]{Net effect\\overall}\\
+\midrule
+Position & Original & B & 23.96 & 91.90 & 70.95 & 15.70 & 2.45\\
+Position & Original & M & 23.96 & 91.90 & 48.56 & 23.40 & 2.50\\
+Position & Imitation & B & 23.95 & 91.90 & 42.10 & 2.77 & 0.26\\
+Position & Imitation & M & 23.95 & 91.90 & 19.91 & 5.85 & 0.26\\
+Influence & Original & B & 6.68 & 89.95 & 92.89 & 6.13 & 0.34\\
+Influence & Original & M & 6.68 & 89.95 & 27.64 & 20.59 & 0.34\\
+Influence & Imitation & B & 6.68 & 89.95 & 92.89 & 6.13 & 0.34\\
+Influence & Imitation & M & 6.68 & 89.95 & 27.64 & 20.59 & 0.34\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[tbp]
+\caption{The mafia's forced-response actions under Position. Each row has all 8,192 openings. Gains are paired town win differences relative to N in percentage points with simultaneous 95\% intervals.}
+\label{tab:factorial}
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccrcc@{}}
+\toprule
+Day 1 policy & \shortstack[c]{Force\\nomination} & \shortstack[c]{Force\\ballot} & \shortstack[c]{Town wins\\N / B / M} & B minus N & M minus N\\
+\midrule
+Original     & No  & No  & 1936 / 2157 / 2159 & $2.698\ [1.995,3.391]$  & $2.722\ [2.043,3.392]$\\
+Nomination   & Yes & No  & 1936 / 2157 / 2157 & $2.698\ [1.995,3.391]$  & $2.698\ [1.995,3.391]$\\
+Ballot       & No  & Yes & 1933 / 1966 / 2159 & $0.403\ [-0.025,0.827]$ & $2.759\ [2.076,3.433]$\\
+Combined     & Yes & Yes & 1933 / 1966 / 1966 & $0.403\ [-0.025,0.827]$ & $0.403\ [-0.025,0.827]$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[x=1cm,y=0.83cm,font=\small\sffamily,
+   ordinary/.style={draw=OrdBlue,line width=1.6pt},
+   forced/.style={draw=ForceRed,line width=1.1pt,dash pattern=on 4pt off 2pt}]
+\node[rotate=90] at (-1.05,1.5) {Gain over N (pp)};
+\begin{scope}[xshift=0.0cm]
+\node[font=\small\sffamily\bfseries] at (2.7,3.76) {B: Ballot only};
+\foreach \tick in {0,1,2,3}{
+ \draw[black!17] (0,\tick) -- (5.4,\tick);
+ \node[left,text=black!75] at (0,\tick) {\tick};
+}
+\draw[black!65] (0,3.1) -- (0,0) -- (5.4,0);
+\node[below] at (0.85,0) {Off};
+\node[below] at (4.55,0) {On};
+\node at (2.7,-0.87) {Forced ballot};
+\draw[ordinary] (0.85,2.6977539) -- (4.55,0.4028320);
+\draw[forced] (0.85,2.6977539) -- (4.55,0.4028320);
+\foreach \xx/\yy in {0.85/2.6977539,4.55/0.4028320}
+ \draw[draw=OrdBlue,fill=white,line width=1pt] (\xx,\yy) circle[radius=3.5pt];
+\foreach \xx/\yy in {0.85/2.6977539,4.55/0.4028320}
+ \fill[ForceRed] (\xx,\yy) ++(-1.8pt,-1.8pt) rectangle ++(3.6pt,3.6pt);
+\node[above=4pt] at (0.85,2.6977539) {2.698};
+\node[above=4pt] at (4.55,0.4028320) {0.403};
+\end{scope}
+\begin{scope}[xshift=6.55cm]
+\node[font=\small\sffamily\bfseries] at (2.7,3.76) {M: Nomination and ballot};
+\foreach \tick in {0,1,2,3}{
+ \draw[black!17] (0,\tick) -- (5.4,\tick);
+ \node[left,text=black!75] at (0,\tick) {\tick};
+}
+\draw[black!65] (0,3.1) -- (0,0) -- (5.4,0);
+\node[below] at (0.85,0) {Off};
+\node[below] at (4.55,0) {On};
+\node at (2.7,-0.87) {Forced ballot};
+\draw[ordinary] (0.85,2.7221680) -- (4.55,2.7587891);
+\draw[forced] (0.85,2.6977539) -- (4.55,0.4028320);
+\foreach \xx/\yy in {0.85/2.7221680,4.55/2.7587891}
+ \draw[draw=OrdBlue,fill=white,line width=1pt] (\xx,\yy) circle[radius=3.5pt];
+\foreach \xx/\yy in {0.85/2.6977539,4.55/0.4028320}
+ \fill[ForceRed] (\xx,\yy) ++(-1.8pt,-1.8pt) rectangle ++(3.6pt,3.6pt);
+\node[above=4pt,text=OrdBlue] at (0.85,2.7221680) {2.722};
+\node[below=4pt,text=ForceRed] at (0.85,2.6977539) {2.698};
+\node[above=4pt,text=OrdBlue] at (4.55,2.7587891) {2.759};
+\node[above=4pt,text=ForceRed] at (4.55,0.4028320) {0.403};
+\end{scope}
+\draw[ordinary] (1,-1.65) -- (1.9,-1.65);
+\draw[draw=OrdBlue,fill=white,line width=1pt] (1.45,-1.65) circle[radius=3.5pt];
+\node[right] at (2,-1.65) {Nomination not forced};
+\draw[forced] (6.9,-1.65) -- (7.8,-1.65);
+\fill[ForceRed] (7.35,-1.65) ++(-1.8pt,-1.8pt) rectangle ++(3.6pt,3.6pt);
+\node[right] at (7.9,-1.65) {Nomination forced};
+\end{tikzpicture}
+\caption{Interaction between forced mafia actions under Position. Each point is the gain in town win rate over the corresponding baseline across 8,192 openings. The lines coincide for B. For M, forcing the ballot reduces the gain only when the nomination is also forced. Table~\ref{tab:factorial} gives simultaneous intervals.}
+\Description{For B both lines fall from 2.698 to 0.403 points. For M the unforced nomination line rises from 2.722 to 2.759 and the forced line falls from 2.698 to 0.403.}
+\label{fig:interaction}
+\end{figure}
+
+\begin{table}[htbp]
+\caption{Day 2 and terminal outcomes under M when the mafia adds a nomination to a forced ballot. Each opening counts once. No town loss became a win.}
+\label{tab:transitions}
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Claimants challenged & Openings & Different Day 2 exile & Town win to loss\\
+\midrule
+False only $\to$ both & 701 & 380 & 183\\
+Neither $\to$ genuine only & 111 & 42 & 10\\
+Unchanged, eligible & 1,042 & 0 & 0\\
+Ineligible in both & 6,338 & 0 & 0\\
+\midrule
+All openings & 8,192 & 422 & 193\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Mafia eliminations divided by games reaching the first ballot that day. The last column gives cumulative mafia eliminations per original opening through that day, in B and M order.}
+\label{tab:days}
+\centering\small
+\begin{tabular}{@{}lcrrc@{}}
+\toprule
+Opponent & Day & B & M & Mean B / M\\
+\midrule
+Original & 2 &2469/2712&2156/2712&1.286 / 1.171\\
+ &3&1832/2712&1885/2711&1.962 / 1.866\\
+ &4&1704/2453&1690/2390&2.590 / 2.489\\
+\midrule
+Imitation &2&2182/2712&1867/2712&1.177 / 1.061\\
+ &3&1904/2712&1957/2711&1.879 / 1.782\\
+ &4&1710/2446&1696/2383&2.510 / 2.408\\
+\bottomrule
+\end{tabular}
+\end{table}
+\end{document}
