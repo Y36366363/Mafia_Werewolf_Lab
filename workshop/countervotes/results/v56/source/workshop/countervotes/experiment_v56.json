@@ -1,0 +1,14 @@
+{
+  "version": "v56-nomination-only-civilian-cue",
+  "parent_freeze": "workshop/countervotes/results/v55/freeze.json",
+  "study_freeze": "workshop/countervotes/results/v51/freeze.json",
+  "night_two": "position",
+  "holdout": {"seed_start": 252000000, "n": 8192},
+  "smoke": {"seed_start": 253000000, "n": 96},
+  "confidence": 0.95,
+  "primary": {
+    "delta_B": {"comparison": "ballot_only", "first": "ballot", "second": "combined", "direction": "positive"},
+    "delta_P": {"comparison": "nomination_only", "first": "nomination", "second": "original", "direction": "positive"}
+  },
+  "secondary_equivalence_margin_pp": 0.5
+}
