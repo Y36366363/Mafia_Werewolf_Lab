@@ -1,0 +1,133 @@
+{
+  "v56": {
+    "M_reversals": {
+      "loss_to_win": {
+        "fake_only -> both": 2,
+        "neither -> real_only": 2
+      },
+      "win_to_loss": {
+        "fake_only -> both": 191,
+        "neither -> real_only": 14
+      }
+    },
+    "arms": {
+      "ballot": {
+        "differing_M_B_winners": 209,
+        "differing_M_P_traces": 0,
+        "wins": {
+          "ballot_only": 1876,
+          "challenge": 2077,
+          "neutral": 1844,
+          "nomination_only": 2077
+        }
+      },
+      "combined": {
+        "differing_M_B_winners": 0,
+        "differing_M_P_traces": 0,
+        "wins": {
+          "ballot_only": 1876,
+          "challenge": 1876,
+          "neutral": 1844,
+          "nomination_only": 1876
+        }
+      },
+      "nomination": {
+        "differing_M_B_winners": 0,
+        "differing_M_P_traces": 656,
+        "wins": {
+          "ballot_only": 2076,
+          "challenge": 2076,
+          "neutral": 1846,
+          "nomination_only": 1878
+        }
+      },
+      "original": {
+        "differing_M_B_winners": 2,
+        "differing_M_P_traces": 0,
+        "wins": {
+          "ballot_only": 2076,
+          "challenge": 2078,
+          "neutral": 1846,
+          "nomination_only": 2078
+        }
+      }
+    },
+    "primary_histograms": {
+      "delta_B": {
+        "-1": 4,
+        "0": 7983,
+        "1": 205
+      },
+      "delta_P": {
+        "-1": 4,
+        "0": 7986,
+        "1": 202
+      }
+    }
+  },
+  "v57": {
+    "M_reversals": {
+      "loss_to_win": {
+        "fake_only -> both": 4
+      },
+      "win_to_loss": {
+        "fake_only -> both": 114,
+        "neither -> real_only": 18
+      }
+    },
+    "arms": {
+      "ballot": {
+        "differing_M_B_winners": 136,
+        "differing_M_P_traces": 0,
+        "wins": {
+          "ballot_only": 2366,
+          "challenge": 2494,
+          "neutral": 2367,
+          "nomination_only": 2494
+        }
+      },
+      "combined": {
+        "differing_M_B_winners": 0,
+        "differing_M_P_traces": 0,
+        "wins": {
+          "ballot_only": 2366,
+          "challenge": 2366,
+          "neutral": 2367,
+          "nomination_only": 2366
+        }
+      },
+      "nomination": {
+        "differing_M_B_winners": 0,
+        "differing_M_P_traces": 387,
+        "wins": {
+          "ballot_only": 2495,
+          "challenge": 2495,
+          "neutral": 2369,
+          "nomination_only": 2368
+        }
+      },
+      "original": {
+        "differing_M_B_winners": 0,
+        "differing_M_P_traces": 0,
+        "wins": {
+          "ballot_only": 2495,
+          "challenge": 2495,
+          "neutral": 2369,
+          "nomination_only": 2495
+        }
+      }
+    },
+    "primary_histograms": {
+      "delta_B": {
+        "-1": 4,
+        "0": 8056,
+        "1": 132
+      },
+      "delta_P": {
+        "-1": 4,
+        "0": 8057,
+        "1": 131
+      }
+    }
+  }
+}

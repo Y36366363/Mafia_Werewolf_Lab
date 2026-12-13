@@ -2,7 +2,7 @@
 
 This guide indexes the simulator, frozen protocols, and data for the 16-player countervote study. The [game rules and information model](README.md) describe the 4-police, 4-mafia, 8-civilian setting and its scripted agents. The study asks when an accused player's first ballot against an accuser remains useful once the mafia can imitate the same public response.
 
-A Day 2 civilian uses **N** as the baseline, **B** to read a qualifying Day 1 countervote, or **M** to require a matching public nomination as well. B and M act on the ordinary first ballot when two returning claimants have distinct admissible recommendations and exactly one has a qualifying challenge. The payoff is the town's final win indicator. The unit of paired inference is the opening seed.
+A Day 2 civilian uses **N** as the baseline, **B** to read a qualifying Day 1 countervote, **P** to read a timely nomination alone, or **M** to require both actions from the same player. The evidence rules act on the ordinary first ballot when two returning claimants have distinct admissible recommendations and exactly one has a qualifying challenge. The payoff is the town's final win indicator. The unit of paired inference is the opening seed.
 
 ## Experiments and data
 
@@ -49,7 +49,7 @@ The protected comparison measures what the response does when both claimants can
 
 ## Figures, tables and paired transitions
 
-The [display PDF](figures_and_tables.pdf) and [standalone LaTeX source](figures_and_tables.tex) contain the four figures and six tables from the preprint. Compile the source twice with pdfLaTeX. The source contains the plotted values and table entries. The scripts below verify the underlying results.
+The [display PDF](figures_and_tables.pdf) and [standalone LaTeX source](figures_and_tables.tex) contain the five figures and seven tables from the preprint. Compile the source twice with pdfLaTeX. The source contains the plotted values and table entries. The scripts below verify the underlying results.
 
 | Displays | Evidence |
 |---|---|
@@ -57,7 +57,8 @@ The [display PDF](figures_and_tables.pdf) and [standalone LaTeX source](figures_
 | Figure 3 and Tables 1–3 | Protected and unredirected gains, coverage, and the four-stage decomposition in the [manuscript checks](results/manuscript_checks.json) and the v51, v52 and v54 archives above |
 | Figure 4 and Table 4 | [Factorial gains and simultaneous intervals](results/v55/summary.json) |
 | Table 5 | [Paired transition audit](audit_v55_transitions.py) and [expected output](results/v55_transitions.json) |
-| Table 6 | [Daily outcomes in the protected cohort](results/v53/summary.json) |
+| Figure 5 and Table 6 | [Position replication](results/v56/summary.json), [Uniform replication](results/v57/summary.json), and [paired checks](results/holdout_checks.json) |
+| Table 7 | [Daily outcomes in the protected cohort](results/v53/summary.json) |
 
 Table 5 is an exploratory reanalysis of the same 8,192 factorial openings. Compare Ballot with Combined, keeping the forced ballot on. Classify each opening once by the challenges M recognizes on the N path in each arm. Compare actual Day 2 exile seats and terminal winners under M. The groups use both arms and describe paired outcomes without identifying a mediation effect.
 
@@ -69,3 +70,21 @@ diff -u workshop/countervotes/results/v55_transitions.json /tmp/v55_transitions.
 ```
 
 The optional replay compares both M transcripts against the archive for every opening with a different winner. It also compares M with N event by event in the arm where neither or both claimants face challenges. Of 193 wins that became losses, 183 changed from a challenge to the false claimant alone to challenges to both. The other ten changed from neither to the genuine claimant alone. No losses became wins.
+
+## Confirmatory contrasts and the two new holdouts
+
+The [holdout audit](audit_holdouts.py) independently rebuilds the two primary contrast histograms and the descriptive changes in winners under M from the per-opening archives. It checks the archived win totals and gain estimates for Figure 5. The two archive verifiers above also recompute the intervals. Run the following commands from the repository root.
+
+~~~sh
+python workshop/countervotes/audit_holdouts.py > /tmp/countervote-holdouts.json
+diff -u workshop/countervotes/results/holdout_checks.json /tmp/countervote-holdouts.json
+~~~
+
+Use all 8,192 seeds separately in each block. Delta B subtracts M minus B under Combined from M minus B under Ballot. Delta P subtracts M minus P under Original from M minus P under Nomination. Each block uses a joint 95% family for these two prespecified contrasts. The 16 secondary intervals per block and six Uniform attenuation intervals have separate coverage. Differences across independent night-policy blocks are descriptive.
+
+| Block | Delta B (pp) | Delta P (pp) | Wins becoming losses under M | Losses becoming wins under M |
+|---|---:|---:|---:|---:|
+| Position replication | 2.454 [1.823, 3.075] | 2.417 [1.790, 3.035] | 205 | 4 |
+| Uniform replication | 1.563 [1.024, 2.094] | 1.550 [1.013, 2.080] | 132 | 4 |
+
+The last two columns refer to the exploratory change from Ballot to Combined. In 191 of the 205 and 114 of the 132 adverse reversals, the false claimant alone was challenged under Ballot and both were challenged under Combined. These two new blocks are separate from Table 5.

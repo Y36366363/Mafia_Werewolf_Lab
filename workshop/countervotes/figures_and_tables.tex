@@ -1,5 +1,5 @@
-% Standalone displays from Strategic Imitation of Public Votes in a Hidden-Role Game.
-% Compile twice with pdfLaTeX. See REPRODUCE.md for the underlying results.
+% Strategic Imitation of Public Votes in a Hidden-Role Game
+% Compile twice with pdfLaTeX. See REPRODUCE.md for underlying data.
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
@@ -41,7 +41,7 @@ Day 2 & If both claimants return, civilians may\\
 \textbf{Civilian vote rule (abridged)}\\
 Build the legal living pool excluding the voter. Apply any runoff restriction, private refutation, and accepted clear protection. Extract admissible public recommendations.\\[2pt]
 Compute N using the inherited source and target rules and shared guilty-report priority. Within a remaining tied candidate set, the Day~2 civilian ranking favors the earlier speaker.\\[2pt]
-On the first Day~2 ballot, check the Day~1 record if the two returning claimants are the two admissible sources of distinct formal calls in an unresolved comparison. B counts timely countervotes. M also requires a matching nomination.\\[2pt]
+On the first Day~2 ballot, check the Day~1 record if the two returning claimants are the two admissible sources of distinct formal calls in an unresolved comparison. B counts countervotes, P counts timely nominations, and M requires both from the same player.\\[2pt]
 If exactly one source qualifies as challenged, vote for the other source's legal call. Otherwise use N.\\
 \bottomrule
 \end{tabular}
@@ -289,6 +289,84 @@ All openings & 8,192 & 422 & 193\\
 \bottomrule
 \end{tabular*}
 \end{table}
+
+\begin{table}[htbp]
+\caption{Prespecified contrasts in percentage points. Each row uses a separate family of simultaneous 95\% intervals for two paired contrasts on 8,192 openings.}
+\label{tab:holdouts}
+\centering
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}
+\toprule
+Night 2 & $\Delta_B$ & $\Delta_P$\\
+\midrule
+Position & $2.454\ [1.823,3.075]$ & $2.417\ [1.790,3.035]$\\
+Uniform & $1.563\ [1.024,2.094]$ & $1.550\ [1.013,2.080]$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.24cm,y=0.5cm,font=\small\sffamily]
+\definecolor{Nom}{HTML}{A44913}
+\definecolor{Both}{HTML}{126B52}
+\definecolor{Vote}{HTML}{205884}
+\foreach \y/\name in {10/Original,7/Nomination,4/Ballot,1/Combined}{
+\node[anchor=east] at (-0.87,\y) {\name};
+}
+\foreach \y in {8.5,5.5,2.5} {\draw[black!18] (-.75,\y)--(10.65,\y);}
+
+\begin{scope}[xshift=0cm]
+\node[font=\small\sffamily\bfseries] at (1.9,12.15) {Position};
+\draw[black!50] (0,-0.3)--(0,11.3);
+\foreach \x in {0,1,2,3} {
+\node at (\x,-.85) {\x};
+\ifnum\x>0 \draw[black!18,densely dotted] (\x,-0.3)--(\x,11.3);\fi
+}
+\node[font=\footnotesize\sffamily] at (4.25,-.85) {pp};
+\draw[Vote,line width=.9pt] (2.1146,10.82)--(3.4909,10.82);\fill[Vote] (2.8076,10.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,10.82) {$2.81$};
+\draw[Nom,line width=.9pt] (2.1564,10)--(3.4973,10);\fill[Nom] (2.8320,10) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,10) {$2.83$};
+\draw[Both,line width=.9pt] (2.1564,9.18)--(3.4973,9.18);\fill[Both] (2.8320,9.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,9.18) {$2.83$};
+\draw[Vote,line width=.9pt] (2.1146,7.82)--(3.4909,7.82);\fill[Vote] (2.8076,7.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,7.82) {$2.81$};
+\draw[Nom,line width=.9pt] (-0.0410,7)--(0.8200,7);\fill[Nom] (0.3906,7) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,7) {$0.39$};
+\draw[Both,line width=.9pt] (2.1146,6.18)--(3.4909,6.18);\fill[Both] (2.8076,6.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,6.18) {$2.81$};
+\draw[Vote,line width=.9pt] (-0.0410,4.82)--(0.8200,4.82);\fill[Vote] (0.3906,4.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,4.82) {$0.39$};
+\draw[Nom,line width=.9pt] (2.1674,4)--(3.5107,4);\fill[Nom] (2.8442,4) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,4) {$2.84$};
+\draw[Both,line width=.9pt] (2.1674,3.18)--(3.5107,3.18);\fill[Both] (2.8442,3.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,3.18) {$2.84$};
+\draw[Vote,line width=.9pt] (-0.0410,1.82)--(0.8200,1.82);\fill[Vote] (0.3906,1.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,1.82) {$0.39$};
+\draw[Nom,line width=.9pt] (-0.0410,1)--(0.8200,1);\fill[Nom] (0.3906,1) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,1) {$0.39$};
+\draw[Both,line width=.9pt] (-0.0410,0.18)--(0.8200,0.18);\fill[Both] (0.3906,0.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,0.18) {$0.39$};
+\end{scope}
+\begin{scope}[xshift=7cm]
+\node[font=\small\sffamily\bfseries] at (1.9,12.15) {Uniform};
+\draw[black!50] (0,-0.3)--(0,11.3);
+\foreach \x in {0,1,2,3} {
+\node at (\x,-.85) {\x};
+\ifnum\x>0 \draw[black!18,densely dotted] (\x,-0.3)--(\x,11.3);\fi
+}
+\node[font=\footnotesize\sffamily] at (4.25,-.85) {pp};
+\draw[Vote,line width=.9pt] (0.8908,10.82)--(2.1804,10.82);\fill[Vote] (1.5381,10.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,10.82) {$1.54$};
+\draw[Nom,line width=.9pt] (0.8908,10)--(2.1804,10);\fill[Nom] (1.5381,10) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,10) {$1.54$};
+\draw[Both,line width=.9pt] (0.8908,9.18)--(2.1804,9.18);\fill[Both] (1.5381,9.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,9.18) {$1.54$};
+\draw[Vote,line width=.9pt] (0.8908,7.82)--(2.1804,7.82);\fill[Vote] (1.5381,7.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,7.82) {$1.54$};
+\draw[Nom,line width=.9pt] (-0.4680,7)--(0.4436,7);\fill[Nom] (-0.0122,7) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,7) {$-0.01$};
+\draw[Both,line width=.9pt] (0.8908,6.18)--(2.1804,6.18);\fill[Both] (1.5381,6.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,6.18) {$1.54$};
+\draw[Vote,line width=.9pt] (-0.4680,4.82)--(0.4436,4.82);\fill[Vote] (-0.0122,4.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,4.82) {$-0.01$};
+\draw[Nom,line width=.9pt] (0.9015,4)--(2.1942,4);\fill[Nom] (1.5503,4) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,4) {$1.55$};
+\draw[Both,line width=.9pt] (0.9015,3.18)--(2.1942,3.18);\fill[Both] (1.5503,3.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,3.18) {$1.55$};
+\draw[Vote,line width=.9pt] (-0.4680,1.82)--(0.4436,1.82);\fill[Vote] (-0.0122,1.82) circle[radius=2.35pt];\node[anchor=west,text=Vote,font=\footnotesize\sffamily] at (3.73,1.82) {$-0.01$};
+\draw[Nom,line width=.9pt] (-0.4680,1)--(0.4436,1);\fill[Nom] (-0.0122,1) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[anchor=west,text=Nom,font=\footnotesize\sffamily] at (3.73,1) {$-0.01$};
+\draw[Both,line width=.9pt] (-0.4680,0.18)--(0.4436,0.18);\fill[Both] (-0.0122,0.18) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[anchor=west,text=Both,font=\footnotesize\sffamily] at (3.73,0.18) {$-0.01$};
+\end{scope}
+\fill[Vote] (0,-2.1) circle[radius=2.35pt];\node[right] at (.1,-2.1) {B: ballot};
+\fill[Nom] (3.4,-2.1) ++(-2.1pt,-2.1pt) rectangle ++(4.2pt,4.2pt);\node[right] at (3.5,-2.1) {P: nomination};
+\fill[Both] (7.33,-2.1) ++(0,3pt)--++(2.7pt,-5pt)--++(-5.4pt,0)--cycle;\node[right] at (7.43,-2.1) {M: both};
+\end{tikzpicture}
+\caption{Town win gains over N by forced mafia action and civilian rule. Each panel uses 8,192 fresh openings. Bars show simultaneous 95\% intervals within each panel's secondary family. Matching retains its gain when either action alone is forced. All three estimates coincide under Combined.}
+\Description{The civilian rule reading only the forced action loses most of its gain. Matching has the same estimated gain as the other single-action rule.}
+\label{fig:holdouts}
+\end{figure}
 
 \begin{table}[htbp]
 \caption{Mafia eliminations divided by games reaching the first ballot that day. The last column gives cumulative mafia eliminations per original opening through that day, in B and M order.}
