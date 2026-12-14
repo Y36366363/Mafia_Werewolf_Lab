@@ -1,43 +1,31 @@
 # Mafia / Werewolf Lab
 
-[中文文档与实验记录](README.zh.md)
-
-The [public countervote study](workshop/countervotes/REPRODUCE.md) provides rules, protocols, and archived outcomes for the nomination and ballot experiments. The main result below covers a separate study of execution recommendations.
+[Replication guide](workshop/countervotes/REPRODUCE.md) · [Figures and tables](workshop/countervotes/figures_and_tables.pdf) · [中文文档与实验记录](README.zh.md)
 
 ## Research question
 
-How do public coordination protocols and adversarial responses change team outcomes in a hidden-role game, and how can those effects be evaluated without giving agents information they should not have?
+Can requiring an accused player’s public nomination and actual ballot to agree preserve the value of a countervote when the opposing team can imitate it?
 
-The current model is a 16-player police–mafia game: **4 police, 4 mafia, and 8 civilians**. Police recognize their teammates and share one private investigation per night; mafia recognize their own team. Mafia win when all police are eliminated; the police–civilian team wins when all mafia are eliminated. Deaths do not reveal roles. Werewolf-specific roles are not implemented.
+The simulator models a 16-player hidden-role game with **4 police officers, 4 mafia members, and 8 civilians**. Police know their teammates and share one private investigation per night. Mafia know their own teammates. Roles stay hidden at death. The mafia win when the last officer is eliminated, even if civilians remain. The town wins when the last mafia member is eliminated. This asymmetry helps explain why a numerical majority can still have a low baseline win rate.
 
 ## Agents and evaluation
 
-Agents use **hand-written policies with controlled randomization**, not LLMs or unrestricted natural-language reasoning. Each policy receives only its player's permitted observations. Public actions use structured declarations, suspect lists, execution recommendations, and votes. The implemented voting variant publishes ballots sequentially and allows one tied-candidate speech and revote round.
+Agents use hand-written policies with controlled randomization and act on their role’s private observations and the public history. Speeches are structured messages, and ballots become public as they are cast. Each holdout evaluates frozen strategies on matched role deals and decision-keyed random streams. The archives include per-opening outcomes and replay examples.
 
-Experiments compare frozen policies on matched deals and decision-keyed random streams, with separate development and held-out seeds. Source snapshots, configurations, per-game measurements, and replay checks are archived. Small restricted games and selected empirical payoff matrices also have exact rational equilibrium checks; those certificates do not certify the full game.
+## Main result
 
-## Main result: explicit execution recommendations
+A **countervote** is a ballot cast by an accused player against their accuser. On Day 2, when two returning police claimants recommend different targets and the baseline leaves the choice unresolved, the matching rule looks for a player who heard the accusation, nominated the accuser during their turn, and voted for the accuser on the first ballot. If the Day 1 record challenges exactly one claimant, the civilian follows the other claimant’s recommendation.
 
-A police officer may know several mafia players but publicly report only one investigation. We compare the existing protocol with one that **retains the investigation and suspect list, adds an explicit “eliminate X today” recommendation at the same speaking turn, and aligns police votes with that recommendation when legally and privately justified**.
+The table reports the matching rule’s gain in **final town win rate** over the baseline under the same opponent, in percentage points. The imitation scripts force the indicated actions when legally available. Each row uses all **8,192 held-out openings** from an independent batch. The second-night kill stands even when it removes a claimant.
 
-The table reports held-out police–civilian team win rates, **before → after** the intervention. Each rate uses 2,048 simulations, with a fixed 50% local police response probability in a predefined first-day counterclaim window. The false-accusation target is the nearest or farthest eligible non-teammate later in the public speaking order. The two kill policies are frozen positional heuristics, not optimized best responses.
+| Night 2 policy | Original opponent | Imitates nomination only | Imitates ballot only | Imitates both |
+| --- | ---: | ---: | ---: | ---: |
+| [Position-based kill](workshop/countervotes/results/v56/summary.json) | +2.83 | +2.81 | +2.84 | +0.39 |
+| [Uniform kill among living non-mafia](workshop/countervotes/results/v57/summary.json) | +1.54 | +1.54 | +1.55 | −0.01 |
 
-Mafia can win without eliminating civilians and, under the fixed continuation policies, prioritize publicly exposed police for night kills. These asymmetric objectives and restricted policies provide context for the low baseline rates; the experiments do not establish the full game’s equilibrium balance.
-
-| Mafia kill policy | False-accusation target | Original liar repeats its claim | Teammate takes over after the liar dies |
-| --- | --- | ---: | ---: |
-| Late-position heuristic (`safe_late`) | Near | 7.86% → 8.15% | 7.86% → 25.15% |
-| Late-position heuristic (`safe_late`) | Far | 8.54% → 8.74% | 8.54% → 27.20% |
-| Positional decoy (`posterior_decoy`) | Near | 5.42% → 5.76% | 5.42% → 19.53% |
-| Positional decoy (`posterior_decoy`) | Far | 5.66% → 6.01% | 5.66% → 22.12% |
-
-All four takeover-condition improvements have simultaneous 95% paired binomial bounds above zero across the eight comparisons; the repeat-only differences remain inconclusive. The adversary can choose not to take over, so the 19–27% rates are **conditional results, not an overall robust win rate**. The lowest observed win rate across these eight conditions after the intervention is 5.76%.
-
-See the [detailed methods and results (Chinese)](docs/police_execution_results_v26.md), [frozen configuration](results/v26/source/configs/police_execution_v26.json), and [held-out results](results/v26/holdout.json).
+Matching retained a gain when the opponent imitated one action. Both prespecified comparisons against the corresponding single-action rule had simultaneous 95% intervals above zero in each holdout. When the opponent imitated both actions, the gain shrank and both intervals for the remaining gain included zero. [Contrast definitions and paired checks](workshop/countervotes/REPRODUCE.md#confirmatory-contrasts-and-the-two-new-holdouts)
 
 ## Limitations
 
-- These are fixed-policy simulations in an explicitly restricted ruleset, not estimates of human play or a solution to the full game. The coordination intervention adds public statement content and changes team vote-following together; their separate contributions have not been isolated.
-- Both teams have limited candidate policies. Opponents have not been optimized against every new protocol. Information-source handling, vote-history heuristics, and timing remain incomplete; apparent gains can depend strongly on the receiving policy.
-- An exact equilibrium certificate for a finite empirical matrix establishes correctness for that matrix. It does not remove Monte Carlo uncertainty, establish population exploitability, or imply full-game GTO. Earlier held-out results inspected during development are no longer untouched final validation data.
-- Werewolf mechanics, LLM agents, human teaching outcomes, and transfer to poker have not been validated.
+- The results apply to these scripted opponents, the public speaking and voting order, and the rules for follow-up reports. The rule needs both claimants to survive and report again. Opportunities to use it depend on the night-kill policy.
+- The 16-player results are fixed-policy estimates. Exact certificates elsewhere in the repository apply to finite restricted strategy matrices. Full-game equilibrium, human play, and Werewolf-specific roles are outside the scope of this study.
