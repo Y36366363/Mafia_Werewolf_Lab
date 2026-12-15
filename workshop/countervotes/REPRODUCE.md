@@ -88,3 +88,26 @@ Use all 8,192 seeds separately in each block. Delta B subtracts M minus B under 
 | Uniform replication | 1.563 [1.024, 2.094] | 1.550 [1.013, 2.080] | 132 | 4 |
 
 The last two columns refer to the exploratory change from Ballot to Combined. In 191 of the 205 and 114 of the 132 adverse reversals, the false claimant alone was challenged under Ballot and both were challenged under Combined. These two new blocks are separate from Table 5.
+
+## Exploratory fixed-rule regret
+
+The [v58 analysis](protocol_v58.md) uses the two existing factorial archives
+to compare four fixed rules against a benchmark that knows the mafia script.
+The [audit](audit_regret_v58.py) checks input hashes, seed sequences and all
+32 win totals. It reconstructs 48 paired comparisons with one simultaneous
+95% family across the two night policies. The [reference JSON](results/regret_v58.json)
+gives wins, discordant outcomes, script-specific regret and maximum regret.
+Each pair key gives the direction of subtraction. For example, B-M records
+town wins unique to B under left_only and wins unique to M under right_only.
+
+Run from the repository root in the reference environment above.
+
+~~~sh
+PYTHONPATH=. python workshop/countervotes/audit_regret_v58.py > /tmp/countervote-regret.json
+diff -u workshop/countervotes/results/regret_v58.json /tmp/countervote-regret.json
+~~~
+
+To regenerate the [interval plot](results/regret_v58.pdf) from the reference
+JSON, use Matplotlib 3.9.2 and run
+`python workshop/countervotes/plot_regret_v58.py`. The points show empirical
+maximum regret. The horizontal bars show the simultaneous bounds.
