@@ -1,0 +1,378 @@
+{
+  "n": 8192,
+  "logical_outcomes": 65536,
+  "tail_probabilities": 16,
+  "confidence": 0.95,
+  "blocks": {
+    "position": {
+      "process": {
+        "ballot": {
+          "returned": 1984,
+          "comparable": 1826,
+          "double": 137,
+          "changed_openings": 134,
+          "changed_ballots": 445,
+          "eligibility_changes": 0,
+          "changed_exits": 63,
+          "M0": {
+            "wins": 2090,
+            "affected_wins": 61,
+            "voters": 674,
+            "multiple": 137,
+            "splits": 0,
+            "all_civilian_splits": 41,
+            "pk": 23,
+            "exits": {
+              "police": 64,
+              "mafia": 73
+            }
+          },
+          "M1": {
+            "wins": 2110,
+            "affected_wins": 81,
+            "voters": 674,
+            "multiple": 137,
+            "splits": 127,
+            "all_civilian_splits": 132,
+            "pk": 4,
+            "exits": {
+              "mafia": 102,
+              "police": 25,
+              "civilian": 10
+            }
+          },
+          "split_transitions": {
+            "0->1": 127,
+            "0->0": 10
+          }
+        },
+        "combined": {
+          "returned": 1984,
+          "comparable": 1826,
+          "double": 789,
+          "changed_openings": 775,
+          "changed_ballots": 2650,
+          "eligibility_changes": 0,
+          "changed_exits": 379,
+          "M0": {
+            "wins": 1910,
+            "affected_wins": 385,
+            "voters": 3921,
+            "multiple": 789,
+            "splits": 0,
+            "all_civilian_splits": 260,
+            "pk": 143,
+            "exits": {
+              "police": 411,
+              "mafia": 378
+            }
+          },
+          "M1": {
+            "wins": 2027,
+            "affected_wins": 502,
+            "voters": 3921,
+            "multiple": 789,
+            "splits": 733,
+            "all_civilian_splits": 762,
+            "pk": 9,
+            "exits": {
+              "mafia": 594,
+              "police": 156,
+              "civilian": 39
+            }
+          },
+          "split_transitions": {
+            "0->1": 733,
+            "0->0": 56
+          }
+        }
+      },
+      "effects": {
+        "g_ballot": {
+          "n": 8192,
+          "mean": 0.00244140625,
+          "signed_sum": 20,
+          "histogram": {
+            "-1": 7,
+            "0": 8158,
+            "1": 27
+          },
+          "ci_simultaneous": [
+            -0.0005793961914171573,
+            0.005435904059561636
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 27,
+              "negative": 7,
+              "positive_ci": [
+                0.0017323063181725925,
+                0.00563679894706081
+              ],
+              "negative_ci": [
+                0.0002008948874991738,
+                0.00231170250958975
+              ]
+            }
+          }
+        },
+        "g_combined": {
+          "n": 8192,
+          "mean": 0.0142822265625,
+          "signed_sum": 117,
+          "histogram": {
+            "-1": 38,
+            "0": 7999,
+            "1": 155
+          },
+          "ci_simultaneous": [
+            0.007452660309897065,
+            0.021077189417515726
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 155,
+              "negative": 38,
+              "positive_ci": [
+                0.01477281281434978,
+                0.023805215235650882
+              ],
+              "negative_ci": [
+                0.0027280258181351545,
+                0.007320152504452715
+              ]
+            }
+          }
+        },
+        "D": {
+          "n": 8192,
+          "mean": 0.0118408203125,
+          "signed_sum": 97,
+          "histogram": {
+            "-2": 0,
+            "-1": 31,
+            "0": 8033,
+            "1": 128,
+            "2": 0
+          },
+          "ci_simultaneous": [
+            0.004834101647151245,
+            0.018815386382093926
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 128,
+              "negative": 31,
+              "positive_ci": [
+                0.011878226648684174,
+                0.020114327272905186
+              ],
+              "negative_ci": [
+                0.002087383346082069,
+                0.00625568254626212
+              ]
+            },
+            "2": {
+              "positive": 0,
+              "negative": 0,
+              "positive_ci": [
+                0.0,
+                0.0007884424552708095
+              ],
+              "negative_ci": [
+                0.0,
+                0.0007884424552708095
+              ]
+            }
+          }
+        }
+      },
+      "improved": true
+    },
+    "uniform": {
+      "process": {
+        "ballot": {
+          "returned": 2475,
+          "comparable": 2034,
+          "double": 303,
+          "changed_openings": 294,
+          "changed_ballots": 914,
+          "eligibility_changes": 0,
+          "changed_exits": 138,
+          "M0": {
+            "wins": 2504,
+            "affected_wins": 161,
+            "voters": 1473,
+            "multiple": 303,
+            "splits": 0,
+            "all_civilian_splits": 52,
+            "pk": 38,
+            "exits": {
+              "mafia": 176,
+              "police": 127
+            }
+          },
+          "M1": {
+            "wins": 2516,
+            "affected_wins": 173,
+            "voters": 1473,
+            "multiple": 303,
+            "splits": 280,
+            "all_civilian_splits": 287,
+            "pk": 12,
+            "exits": {
+              "police": 77,
+              "mafia": 207,
+              "civilian": 19
+            }
+          },
+          "split_transitions": {
+            "0->1": 280,
+            "0->0": 23
+          }
+        },
+        "combined": {
+          "returned": 2475,
+          "comparable": 2034,
+          "double": 866,
+          "changed_openings": 842,
+          "changed_ballots": 2622,
+          "eligibility_changes": 0,
+          "changed_exits": 363,
+          "M0": {
+            "wins": 2370,
+            "affected_wins": 490,
+            "voters": 4274,
+            "multiple": 866,
+            "splits": 0,
+            "all_civilian_splits": 185,
+            "pk": 88,
+            "exits": {
+              "mafia": 540,
+              "police": 326
+            }
+          },
+          "M1": {
+            "wins": 2418,
+            "affected_wins": 538,
+            "voters": 4274,
+            "multiple": 866,
+            "splits": 803,
+            "all_civilian_splits": 831,
+            "pk": 17,
+            "exits": {
+              "police": 186,
+              "mafia": 640,
+              "civilian": 40
+            }
+          },
+          "split_transitions": {
+            "0->1": 803,
+            "0->0": 63
+          }
+        }
+      },
+      "effects": {
+        "g_ballot": {
+          "n": 8192,
+          "mean": 0.00146484375,
+          "signed_sum": 12,
+          "histogram": {
+            "-1": 38,
+            "0": 8104,
+            "1": 50
+          },
+          "ci_simultaneous": [
+            -0.003452034411544313,
+            0.006376334164276259
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 50,
+              "negative": 38,
+              "positive_ci": [
+                0.0038681180929084017,
+                0.009104359982411414
+              ],
+              "negative_ci": [
+                0.0027280258181351545,
+                0.007320152504452715
+              ]
+            }
+          }
+        },
+        "g_combined": {
+          "n": 8192,
+          "mean": 0.005859375,
+          "signed_sum": 48,
+          "histogram": {
+            "-1": 81,
+            "0": 7982,
+            "1": 129
+          },
+          "ci_simultaneous": [
+            -0.00158259555738058,
+            0.013288719914305407
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 129,
+              "negative": 81,
+              "positive_ci": [
+                0.011984685107612969,
+                0.020251768096376008
+              ],
+              "negative_ci": [
+                0.006963048182070601,
+                0.013567280664993549
+              ]
+            }
+          }
+        },
+        "D": {
+          "n": 8192,
+          "mean": 0.00439453125,
+          "signed_sum": 36,
+          "histogram": {
+            "-2": 0,
+            "-1": 43,
+            "0": 8070,
+            "1": 79,
+            "2": 0
+          },
+          "ci_simultaneous": [
+            -0.0020985931959961305,
+            0.010874747828436953
+          ],
+          "thresholds": {
+            "1": {
+              "positive": 79,
+              "negative": 43,
+              "positive_ci": [
+                0.006758776826606869,
+                0.013283864799079588
+              ],
+              "negative_ci": [
+                0.0031975594259134434,
+                0.00806892756733219
+              ]
+            },
+            "2": {
+              "positive": 0,
+              "negative": 0,
+              "positive_ci": [
+                0.0,
+                0.0007884424552708095
+              ],
+              "negative_ci": [
+                0.0,
+                0.0007884424552708095
+              ]
+            }
+          }
+        }
+      },
+      "improved": false
+    }
+  }
+}

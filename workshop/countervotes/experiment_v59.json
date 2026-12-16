@@ -1,0 +1,14 @@
+{
+  "version": "v59-independent-double-challenge-fallback",
+  "parent_freeze": "workshop/countervotes/results/v57/freeze.json",
+  "position_freeze": "workshop/countervotes/results/v56/freeze.json",
+  "study_freeze": "workshop/countervotes/results/v51/freeze.json",
+  "holdout": {"seed_start": 256000000, "n": 8192},
+  "smoke": {"seed_start": 257000000, "n": 128},
+  "night_policies": ["position", "uniform"],
+  "opponents": ["ballot", "combined"],
+  "rules": ["M0", "M1"],
+  "confidence": 0.95,
+  "primary": ["g_combined", "D"],
+  "supporting": ["g_ballot"]
+}

@@ -1,0 +1,141 @@
+{
+  "position": {
+    "ballot": {
+      "within_calls": {
+        "openings": 84,
+        "unanimous_M0": 84,
+        "affected_votes": 441,
+        "other_targets": 0,
+        "abstentions": 0,
+        "win_to_loss": 2,
+        "loss_to_win": 25,
+        "net_wins": 23,
+        "net_mafia_exits": 35,
+        "police_to_mafia": 41,
+        "police_to_police": 18,
+        "mafia_to_police": 5,
+        "mafia_to_mafia": 19,
+        "mafia_to_civilian": 1
+      },
+      "outside_or_abstain": {
+        "openings": 53,
+        "unanimous_M0": 53,
+        "affected_votes": 233,
+        "other_targets": 233,
+        "abstentions": 0,
+        "win_to_loss": 5,
+        "loss_to_win": 2,
+        "net_wins": -3,
+        "net_mafia_exits": -6,
+        "mafia_to_mafia": 37,
+        "mafia_to_civilian": 9,
+        "police_to_mafia": 5,
+        "mafia_to_police": 2
+      }
+    },
+    "combined": {
+      "within_calls": {
+        "openings": 479,
+        "unanimous_M0": 479,
+        "affected_votes": 2508,
+        "other_targets": 0,
+        "abstentions": 0,
+        "win_to_loss": 15,
+        "loss_to_win": 146,
+        "net_wins": 131,
+        "net_mafia_exits": 239,
+        "police_to_mafia": 271,
+        "mafia_to_police": 25,
+        "police_to_police": 108,
+        "mafia_to_mafia": 68,
+        "mafia_to_civilian": 7
+      },
+      "outside_or_abstain": {
+        "openings": 310,
+        "unanimous_M0": 310,
+        "affected_votes": 1413,
+        "other_targets": 1413,
+        "abstentions": 0,
+        "win_to_loss": 23,
+        "loss_to_win": 9,
+        "net_wins": -14,
+        "net_mafia_exits": -23,
+        "mafia_to_mafia": 234,
+        "police_to_police": 11,
+        "mafia_to_police": 12,
+        "mafia_to_civilian": 32,
+        "police_to_mafia": 21
+      }
+    }
+  },
+  "uniform": {
+    "ballot": {
+      "within_calls": {
+        "openings": 220,
+        "unanimous_M0": 220,
+        "affected_votes": 1099,
+        "other_targets": 0,
+        "abstentions": 0,
+        "win_to_loss": 26,
+        "loss_to_win": 43,
+        "net_wins": 17,
+        "net_mafia_exits": 33,
+        "mafia_to_police": 27,
+        "police_to_mafia": 67,
+        "mafia_to_mafia": 80,
+        "police_to_police": 39,
+        "mafia_to_civilian": 7
+      },
+      "outside_or_abstain": {
+        "openings": 83,
+        "unanimous_M0": 83,
+        "affected_votes": 374,
+        "other_targets": 374,
+        "abstentions": 0,
+        "win_to_loss": 12,
+        "loss_to_win": 7,
+        "net_wins": -5,
+        "net_mafia_exits": -2,
+        "mafia_to_civilian": 12,
+        "mafia_to_mafia": 46,
+        "mafia_to_police": 4,
+        "police_to_police": 7,
+        "police_to_mafia": 14
+      }
+    },
+    "combined": {
+      "within_calls": {
+        "openings": 655,
+        "unanimous_M0": 655,
+        "affected_votes": 3314,
+        "other_targets": 0,
+        "abstentions": 0,
+        "win_to_loss": 59,
+        "loss_to_win": 122,
+        "net_wins": 63,
+        "net_mafia_exits": 106,
+        "mafia_to_police": 73,
+        "police_to_mafia": 198,
+        "mafia_to_mafia": 277,
+        "mafia_to_civilian": 19,
+        "police_to_police": 88
+      },
+      "outside_or_abstain": {
+        "openings": 211,
+        "unanimous_M0": 211,
+        "affected_votes": 960,
+        "other_targets": 960,
+        "abstentions": 0,
+        "win_to_loss": 22,
+        "loss_to_win": 7,
+        "net_wins": -15,
+        "net_mafia_exits": -6,
+        "mafia_to_mafia": 138,
+        "police_to_police": 13,
+        "police_to_mafia": 27,
+        "mafia_to_civilian": 21,
+        "mafia_to_police": 12
+      }
+    }
+  }
+}

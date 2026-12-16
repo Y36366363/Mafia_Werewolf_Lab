@@ -111,3 +111,55 @@ To regenerate the [interval plot](results/regret_v58.pdf) from the reference
 JSON, use Matplotlib 3.9.2 and run
 `python workshop/countervotes/plot_regret_v58.py`. The points show empirical
 maximum regret. The horizontal bars show the simultaneous bounds.
+
+## Independent votes under conflicting evidence
+
+The [v59 protocol](protocol_v59.md) compares the inherited matching rule
+(M0) with an independent fair draw between the two admissible calls (M1)
+only when both claimants face matching challenges. Both night policies
+use the same 8,192 opening seeds, 256000000 through 256008191. The
+[summary](results/v59/summary.json), [paired rows](results/v59/openings.json.gz),
+[replays](results/v59/cases.json.gz) and [frozen inputs](results/v59/freeze.json)
+cover the Ballot and Combined scripts. Each effect is a proportion in the
+JSON. Multiply it by 100 to report percentage points.
+
+Run the [verifier and simulator](../../scripts/run_fallback_v59.py) from
+the repository root. The first command checks the archived results. Use
+a fresh path for the second and third commands to reproduce the experiment.
+
+~~~sh
+PYTHONPATH=. python scripts/run_fallback_v59.py --verify
+PYTHONPATH=. python scripts/run_fallback_v59.py --output /tmp/fallback-v59 --freeze-only
+PYTHONPATH=. python scripts/run_fallback_v59.py --output /tmp/fallback-v59 --workers 6
+~~~
+
+The per-opening data retain actual civilian first ballots and eligible
+seats for triggered pairs. Calls are ordered by claimant seat, with
+zero-based seat numbers throughout. A split means each call received at
+least one vote in the specified group. The additional [vote audit](audit_fallback_votes.py)
+groups openings by whether any eligible M0 voter went outside the two
+calls or abstained. This is exploratory because M1 changes both the
+decision method and, in some openings, the set of targets receiving votes.
+
+~~~sh
+python workshop/countervotes/audit_fallback_votes.py > /tmp/fallback-votes.json
+diff -u workshop/countervotes/results/v59_votes.json /tmp/fallback-votes.json
+~~~
+
+The two primary effects use all 8,192 paired openings per night policy.
+The table reports percentage points and simultaneous 95% intervals from
+the six-effect family in the protocol. A positive D means that moving
+from Ballot to Combined costs the town less under M1 than under M0.
+
+| Night 2 | M1 minus M0 under Combined | Reduction in the Ballot-to-Combined loss (D) |
+|---|---:|---:|
+| Position | +1.428 [0.745, 2.108] | +1.184 [0.483, 1.882] |
+| Uniform | +0.586 [-0.158, 1.329] | +0.439 [-0.210, 1.087] |
+
+Only Position met both improvement criteria. Under Combined, eligible
+civilians split between the two calls in 733 of 789 affected Position
+openings and 803 of 866 Uniform openings under M1. M0 had no such splits.
+In the [exploratory audit](results/v59_votes.json), the net gains under
+Combined came from openings where the M0 voters already chose within the
+two calls. This comparison leaves the separate effects of randomization
+and restricting the choice set unresolved.
