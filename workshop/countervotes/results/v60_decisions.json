@@ -1,0 +1,78 @@
+{
+  "position": {
+    "ballot": {
+      "checked_decisions": 1263,
+      "baseline_targets_claimant": 1263,
+      "saw_changed_civilian_vote": 564,
+      "different_local_baseline": 0,
+      "randomized": 898,
+      "same_trace_M0": 85,
+      "same_trace_M1": 172,
+      "neither_trace": 0,
+      "kept_outside": 365,
+      "outside_targets_claimant": 365,
+      "gain_vs_M1": 9,
+      "gain_with_M2_runoff": 9,
+      "gain_new_runoff": 7,
+      "loss_vs_M1": 3,
+      "loss_with_M2_runoff": 0,
+      "loss_new_runoff": 0
+    },
+    "combined": {
+      "checked_decisions": 8178,
+      "baseline_targets_claimant": 8178,
+      "saw_changed_civilian_vote": 3440,
+      "different_local_baseline": 0,
+      "randomized": 5418,
+      "same_trace_M0": 631,
+      "same_trace_M1": 1032,
+      "neither_trace": 0,
+      "kept_outside": 2760,
+      "outside_targets_claimant": 2760,
+      "gain_vs_M1": 56,
+      "gain_with_M2_runoff": 52,
+      "gain_new_runoff": 43,
+      "loss_vs_M1": 7,
+      "loss_with_M2_runoff": 0,
+      "loss_new_runoff": 0
+    }
+  },
+  "uniform": {
+    "ballot": {
+      "checked_decisions": 2773,
+      "baseline_targets_claimant": 2773,
+      "saw_changed_civilian_vote": 1356,
+      "different_local_baseline": 0,
+      "randomized": 2140,
+      "same_trace_M0": 150,
+      "same_trace_M1": 420,
+      "neither_trace": 0,
+      "kept_outside": 633,
+      "outside_targets_claimant": 633,
+      "gain_vs_M1": 18,
+      "gain_with_M2_runoff": 17,
+      "gain_new_runoff": 13,
+      "loss_vs_M1": 9,
+      "loss_with_M2_runoff": 0,
+      "loss_new_runoff": 0
+    },
+    "combined": {
+      "checked_decisions": 8525,
+      "baseline_targets_claimant": 8525,
+      "saw_changed_civilian_vote": 4111,
+      "different_local_baseline": 0,
+      "randomized": 6557,
+      "same_trace_M0": 461,
+      "same_trace_M1": 1279,
+      "neither_trace": 0,
+      "kept_outside": 1968,
+      "outside_targets_claimant": 1968,
+      "gain_vs_M1": 35,
+      "gain_with_M2_runoff": 31,
+      "gain_new_runoff": 27,
+      "loss_vs_M1": 19,
+      "loss_with_M2_runoff": 0,
+      "loss_new_runoff": 0
+    }
+  }
+}

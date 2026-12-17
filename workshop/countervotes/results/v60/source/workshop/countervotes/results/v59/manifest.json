@@ -1,0 +1,10 @@
+{
+  "files": {
+    "freeze.json": "17366b44be024ef85e3002dd76dc8de04a99905b2e668878c8bd95ddc6b78443",
+    "summary.json": "30f47c890582fae05a88b311e66e3bc1acedbad2aa48d5e7ac3982970ff09d89",
+    "openings.json.gz": "703a05b5fa00122f40ab6dad3e65899b312e3e2429e2637b0c4e59d9580ae53e",
+    "cases.json.gz": "9f7f47e3f0c7db91360cb3789d49716ef761e71dea4ebd0d7fe8a404e6283447"
+  },
+  "openings": 8192,
+  "cases": 8
+}

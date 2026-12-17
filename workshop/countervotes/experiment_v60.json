@@ -1,0 +1,15 @@
+{
+  "version": "v60-selective-randomization",
+  "parent_freeze": "workshop/countervotes/results/v59/freeze.json",
+  "study_freeze": "workshop/countervotes/results/v51/freeze.json",
+  "holdout": {"seed_start": 258000000, "n": 16384},
+  "smoke": {"seed_start": 259000000, "n": 128},
+  "night_policies": ["position", "uniform"],
+  "opponents": ["ballot", "combined"],
+  "rules": ["M0", "M1", "M2"],
+  "confidence": 0.95,
+  "primary_script": "combined",
+  "comparators": ["M0", "M1"],
+  "conditional_error_share": 0.8,
+  "planning_sizes": [8192, 12288, 15360, 15872, 16384]
+}
