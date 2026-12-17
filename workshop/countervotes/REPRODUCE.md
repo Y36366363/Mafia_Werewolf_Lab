@@ -15,8 +15,11 @@ A Day 2 civilian uses **N** as the baseline, **B** to read a qualifying Day 1 co
 | Separate nomination and ballot responses (v55) | 250000000–250008191, all openings | [Factorial design](protocol_v55.md) | [Summary](results/v55/summary.json), [paired outcomes](results/v55/openings.json.gz), [case replays](results/v55/cases.json.gz) |
 | Nomination-only civilian receiver (v56) | 252000000–252008191, all openings | [Receiver factorial](protocol_v56.md) | [Summary](results/v56/summary.json), [paired outcomes](results/v56/openings.json.gz), [case replays](results/v56/cases.json.gz) |
 | Uniform Night 2 kills (v57) | 254000000–254008191, all openings | [Night-policy robustness](protocol_v57.md) | [Summary](results/v57/summary.json), [paired outcomes](results/v57/openings.json.gz), [case replays](results/v57/cases.json.gz) |
+| Exploratory maximum regret (v58) | Reuses v56 and v57 separately | [Decision and benchmark](protocol_v58.md) | [Paired comparisons](results/regret_v58.json), [interval plot](results/regret_v58.pdf) |
+| Independent fallback under two challenges (v59) | 256000000–256008191, shared across both night policies | [Fallback intervention](protocol_v59.md) | [Summary](results/v59/summary.json), [paired outcomes](results/v59/openings.json.gz), [case replays](results/v59/cases.json.gz), [vote audit](results/v59_votes.json) |
+| Selective fallback under two challenges (v60) | 258000000–258016383, shared across both night policies | [Selective intervention](protocol_v60.md) | [Summary](results/v60/summary.json), [paired outcomes](results/v60/openings.json.gz), [case replays](results/v60/cases.json.gz), [decision audit](results/v60_decisions.json) |
 
-Seed ranges are inclusive. Each archive contains a manifest, its frozen settings, and a source snapshot. The unredirected experiments let the chosen Night 2 victim stand. Both original sources give scripted reports if they survive. The v55 factorial fixes the Position policy and independently turns on the mafia's nomination and first-ballot responses.
+Seed ranges are inclusive. Each simulation archive contains a manifest, its frozen settings, and a source snapshot. The regret analysis checks its two input archives and creates no new openings. The unredirected experiments let the chosen Night 2 victim stand. Both original sources give scripted reports if they survive. The v55 factorial fixes the Position policy and independently turns on the mafia's nomination and first-ballot responses.
 
 ## Check the reference archives
 
@@ -30,6 +33,8 @@ PYTHONPATH=. python scripts/run_natural_countervotes_v54.py --verify
 PYTHONPATH=. python scripts/run_countervote_factorial_v55.py --verify
 PYTHONPATH=. python scripts/run_nomination_receiver_v56.py --verify
 PYTHONPATH=. python scripts/run_uniform_countervotes_v57.py --verify
+PYTHONPATH=. python scripts/run_fallback_v59.py --verify
+PYTHONPATH=. python scripts/run_selective_v60.py --verify
 ```
 
 Verification checks archived outcomes, input hashes, and the comparisons described in the protocols. For a fresh simulation, follow the linked protocol and pass a new output directory. Replaying v53 uses the archived v51 openings.
@@ -112,6 +117,14 @@ JSON, use Matplotlib 3.9.2 and run
 `python workshop/countervotes/plot_regret_v58.py`. The points show empirical
 maximum regret. The horizontal bars show the simultaneous bounds.
 
+For the distinction between regret and worst absolute payoff, read
+`blocks.uniform.scripts` in the reference JSON. Take the minimum of each
+rule's win counts over the four scripts. These minima are 2,367 for N
+and 2,366 for B, P and M. By contrast, the largest gap from the best
+fixed rule for each script is 127 wins for N and one for M. This is a
+descriptive comparison of objectives on the same data. M1 below faced
+only two scripts and has no four-script regret estimate.
+
 ## Independent votes under conflicting evidence
 
 The [v59 protocol](protocol_v59.md) compares the inherited matching rule
@@ -163,3 +176,66 @@ In the [exploratory audit](results/v59_votes.json), the net gains under
 Combined came from openings where the M0 voters already chose within the
 two calls. This comparison leaves the separate effects of randomization
 and restricting the choice set unresolved.
+
+To check the illustrative reversal, select `position_gain` in the case
+archive (seed 256000006). Add one to the stored seats for display.
+Count all targets in the Day 2 `votes` event, including non-civilians.
+Officer 13 and mafia member 14 received 8 and 5 votes under M0 and
+6 and 7 under M1, respectively. This is one of the 155 gains under
+Combined and Position. There were also 38 losses. The case is not an
+additional observation.
+
+## Selective votes under conflicting evidence
+
+The [protocol](protocol_v60.md) specifies M2 and the four primary comparisons.
+The same 16,384 openings supply twelve outcomes each. The first fallback
+experiment informed planning and is excluded from these estimates. To check
+the archived inputs, planning scenarios and action records, run from the
+repository root with Python 3.12.3 and SciPy 1.16.3.
+
+~~~sh
+export PYTHONPATH=.
+ref=workshop/countervotes/results
+out=$(mktemp -d)
+python scripts/run_selective_v60.py --verify
+python workshop/countervotes/power_v60.py > "$out/power.json"
+diff -u "$ref/power_v60.json" "$out/power.json"
+python workshop/countervotes/audit_selective_v60.py > "$out/decisions.json"
+diff -u "$ref/v60_decisions.json" "$out/decisions.json"
+python workshop/countervotes/audit_evidence.py > "$out/evidence.json"
+diff -u "$ref/evidence_checks.json" "$out/evidence.json"
+~~~
+
+The [cross-study checks](audit_evidence.py) verify nine file manifests,
+seed ranges, protected replay identities and archived signed-tail intervals.
+Use the [separate regret audit](audit_regret_v58.py) for the reused holdouts.
+The [additional results](results/evidence_checks.json) reconstruct the four
+primary rectangles from paired winners. Signed-tail sensitivity intervals
+are exploratory. The exact paired p-values are unadjusted and are not the
+decision rule. Minor numerical differences in the last digits can depend
+on the SciPy build.
+
+For a complete regeneration of the selective experiment in a new directory,
+use the following after setting the variables above. Keep the source and
+the archived reference files unchanged. Compressed file bytes can depend
+on the compression library. Compare decoded JSON if needed.
+
+~~~sh
+python scripts/run_selective_v60.py --freeze-only --output "$out/replay"
+python scripts/run_selective_v60.py --workers 5 --output "$out/replay"
+for name in freeze.json summary.json cases.json.gz openings.json.gz manifest.json
+do
+  cmp "$ref/v60/$name" "$out/replay/$name"
+done
+~~~
+
+The main protected table uses v51, the two receiver contrasts and their
+gain plot use v56 and v57, and the regret plot uses v58. The selective
+table is in blocks / night / effects / comparator / combined in the v60
+summary. The supplemental tables use v54, v59 and v60 (ballot and D),
+respectively. The individual votes and runoff counts use v60 decisions
+and the cross-study checks. In the case archive select Position and
+Combined, seed 258000187, and add one to each stored seat. On Day 2 M1
+eliminates seat 7 by 7 to 6. M2 retains five votes on seat 4. Seats 4
+and 12 tie before the runoff eliminates 12 by 10 to 3. Seed 258002653
+illustrates a loss from preserving votes. These cases are already counted.

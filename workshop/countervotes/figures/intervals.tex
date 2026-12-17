@@ -1,0 +1,30 @@
+% Named keys keep the panel order independent of the order of the data file.
+\newcommand{\intervaldata}[6]{%
+  \expandafter\def\csname cell-#1-#2-#3\endcsname{\estimate{#1}{#4}{#5}{#6}}}
+\input{estimates.tex}
+\newcommand{\positionmark}[1]{\filldraw[draw=white,line width=.35pt,fill=position] (#1,0) circle (2.45pt);}
+\newcommand{\uniformmark}[1]{\draw[uniform,fill=white,line width=1.05pt] (#1,0) ++(-1.88pt,-1.88pt) rectangle ++(3.76pt,3.76pt);}
+\newcommand{\estimate}[4]{%
+  \draw[#1,line width=.95pt] (#3,0)--(#4,0);
+  \foreach \endpt in {#3,#4} \draw[#1,line width=.75pt] (\endpt,-2.2)--(\endpt,2.2);
+  \csname #1mark\endcsname{#2}}
+\newcommand{\pairplot}[3]{%
+  \begin{scope}[yshift=#3pt]
+    \begin{scope}[yshift=4pt]\csname cell-position-#1-#2\endcsname\end{scope}
+    \begin{scope}[yshift=-4pt]\csname cell-uniform-#1-#2\endcsname\end{scope}
+  \end{scope}}
+\newcommand{\legendpair}[2]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \draw[position,line width=.95pt] (-51,0)--(-37,0);\positionmark{-44}
+    \node[right] at (-33,0) {Position};
+    \draw[uniform,line width=.95pt] (5,0)--(19,0);\uniformmark{12}
+    \node[right] at (23,0) {Uniform};
+  \end{scope}}
+\newcommand{\plotaxis}[1]{%
+  \foreach \tick in {0,1,2,3,4} {
+    \draw[guide,line width=.42pt] (\tick,0)--(\tick,84);
+    \draw[axis,line width=.5pt] (\tick,0)--(\tick,-2.5);
+    \node at (\tick,-9) {\tick};
+  }
+  \draw[axis,line width=.6pt] (0,0)--(0,84);
+  \draw[axis,line width=.5pt] (#1,0)--(4,0);}

@@ -1,0 +1,18 @@
+\documentclass[tikz,border=1pt]{standalone}
+\input{style.tex}
+\input{intervals.tex}
+\begin{document}
+\begin{tikzpicture}[paper]
+  \foreach \y/\rule in {73/{Baseline (N)},52/{Ballot only (B)},31/{Nomination only (P)},10/{Matching (M)}}
+    \node[left] at (74,\y) {\rule};
+  \begin{scope}[xshift=84pt,x=38.5pt]
+    \plotaxis{0}
+    \pairplot{regret}{N}{73}
+    \pairplot{regret}{B}{52}
+    \pairplot{regret}{P}{31}
+    \pairplot{regret}{M}{10}
+  \end{scope}
+  \legendpair{159}{95}
+  \node at (156,-24) {Maximum regret (percentage points)};
+\end{tikzpicture}
+\end{document}

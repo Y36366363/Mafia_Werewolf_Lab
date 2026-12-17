@@ -1,0 +1,22 @@
+\documentclass[tikz,border=1pt]{standalone}
+\input{style.tex}
+\input{intervals.tex}
+\begin{document}
+\begin{tikzpicture}[paper]
+  \node[left] at (53,96) {\textbf{Mafia script}};
+  \foreach \y/\script in {73/Original,52/Nomination,31/Ballot,10/Combined}
+    \node[left] at (53,\y) {\script};
+  \foreach \origin/\rule/\titletext in {84/B/{(a) Ballot only (B)},235/P/{(b) Nomination only (P)},386/M/{(c) Matching (M)}}{
+    \begin{scope}[xshift=\origin pt,x=28pt]
+      \node at (1.7,96) {\textbf{\titletext}};
+      \plotaxis{-.6}
+      \pairplot{original}{\rule}{73}
+      \pairplot{nomination}{\rule}{52}
+      \pairplot{ballot}{\rule}{31}
+      \pairplot{combined}{\rule}{10}
+    \end{scope}
+  }
+  \node at (182,-26) {Change in town win rate relative to N (percentage points)};
+  \legendpair{380}{-26}
+\end{tikzpicture}
+\end{document}

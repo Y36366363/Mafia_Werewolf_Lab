@@ -1,0 +1,155 @@
+{
+  "archives": {
+    "51": {
+      "signed_intervals": 9,
+      "openings": 8192
+    },
+    "52": {
+      "signed_intervals": 0,
+      "openings": 8192
+    },
+    "53": {
+      "signed_intervals": 0,
+      "reused_v51": 2712
+    },
+    "54": {
+      "signed_intervals": 50,
+      "openings": 8192
+    },
+    "55": {
+      "signed_intervals": 18,
+      "openings": 8192
+    },
+    "56": {
+      "signed_intervals": 18,
+      "openings": 8192
+    },
+    "57": {
+      "signed_intervals": 24,
+      "openings": 8192
+    },
+    "59": {
+      "signed_intervals": 6,
+      "openings": 8192
+    },
+    "60": {
+      "signed_intervals": 8,
+      "openings": 16384
+    }
+  },
+  "selective": {
+    "position_ballot": {
+      "matched_openings": 16384,
+      "triggered_process": {
+        "all_draw": 172,
+        "new_runoff": 34,
+        "removed_runoff": 0,
+        "all_keep": 82,
+        "gain": 9,
+        "gain_new_runoff": 7,
+        "loss": 3,
+        "loss_new_runoff": 0
+      }
+    },
+    "position_combined": {
+      "matched_openings": 16384,
+      "triggered_process": {
+        "all_draw": 1032,
+        "new_runoff": 267,
+        "removed_runoff": 0,
+        "all_keep": 612,
+        "gain": 56,
+        "gain_new_runoff": 43,
+        "loss": 7,
+        "loss_new_runoff": 0
+      },
+      "M2_minus_M0": {
+        "gains": 326,
+        "losses": 20,
+        "pp": 1.86767578125,
+        "primary_pp": [
+          1.4372484038346878,
+          2.3237821212164533
+        ],
+        "signed_sensitivity_pp": [
+          1.4862784495114927,
+          2.246613765052009
+        ],
+        "unadjusted_paired_exact_p": 2.1099164929134266e-72
+      },
+      "M2_minus_M1": {
+        "gains": 56,
+        "losses": 7,
+        "pp": 0.299072265625,
+        "primary_pp": [
+          0.12695596386216704,
+          0.5173963509026415
+        ],
+        "signed_sensitivity_pp": [
+          0.12105447236567844,
+          0.4753387675124116
+        ],
+        "unadjusted_paired_exact_p": 1.363671398024735e-10
+      }
+    },
+    "uniform_ballot": {
+      "matched_openings": 16384,
+      "triggered_process": {
+        "all_draw": 420,
+        "new_runoff": 52,
+        "removed_runoff": 3,
+        "all_keep": 139,
+        "gain": 18,
+        "gain_new_runoff": 13,
+        "loss": 9,
+        "loss_new_runoff": 0
+      }
+    },
+    "uniform_combined": {
+      "matched_openings": 16384,
+      "triggered_process": {
+        "all_draw": 1279,
+        "new_runoff": 163,
+        "removed_runoff": 7,
+        "all_keep": 432,
+        "gain": 35,
+        "gain_new_runoff": 27,
+        "loss": 19,
+        "loss_new_runoff": 0
+      },
+      "M2_minus_M0": {
+        "gains": 227,
+        "losses": 113,
+        "pp": 0.69580078125,
+        "primary_pp": [
+          0.345013014923325,
+          1.130239707229602
+        ],
+        "signed_sensitivity_pp": [
+          0.26224052799032405,
+          1.1286896987593238
+        ],
+        "unadjusted_paired_exact_p": 6.190026494893884e-10
+      },
+      "M2_minus_M1": {
+        "gains": 35,
+        "losses": 19,
+        "pp": 0.09765625,
+        "primary_pp": [
+          -0.03484587681857061,
+          0.2983311547967258
+        ],
+        "signed_sensitivity_pp": [
+          -0.08173628993992761,
+          0.276569040905922
+        ],
+        "unadjusted_paired_exact_p": 0.04022356409571669
+      }
+    },
+    "totals": {
+      "decisions": 20739,
+      "outside_calls": 5726,
+      "changed_prefix": 9471
+    }
+  }
+}

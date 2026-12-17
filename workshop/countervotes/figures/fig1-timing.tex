@@ -1,0 +1,19 @@
+\documentclass[tikz,border=1pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}[paper]
+  \draw[axis,->,>=stealth,line width=.65pt] (38,2)--(38,-83);
+  \foreach \y/\phase in {0/Day 1,-53/Night 2,-74/Day 2}{
+    \node[left] at (30,\y) {\textbf{\phase}};
+    \fill[black] (38,\y) circle (1.8pt);
+  }
+  \node[right] at (46,0) {$A$ publicly accuses $X$ of being mafia.};
+  \foreach \y in {-16,-32} \draw[position,fill=white,line width=1pt] (38,\y) circle (2.25pt);
+  \node[right] at (46,-16) {$X$ may nominate $A$ on $X$'s turn.};
+  \node[right] at (46,-32) {$X$ may vote for $A$ on the first ballot.};
+  \draw[position,line width=.75pt] (179,-16)--(184,-16)--(184,-32)--(179,-32);
+  \node[right,align=left,text=position] at (189,-24) {M requires\\both acts};
+  \node[right] at (46,-53) {The mafia selects a victim.};
+  \node[right,align=left] at (46,-78) {If both claimants report again, eligible civilians\\can use the Day 1 record to choose a target.};
+\end{tikzpicture}
+\end{document}
