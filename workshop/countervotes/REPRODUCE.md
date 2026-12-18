@@ -1,5 +1,13 @@
 # Strategic Imitation of Public Votes in a Hidden-Role Game
 
+From the repository root, run
+`python workshop/countervotes/build_replication.py replication.zip`
+to create a portable public copy with the original license. Use a new
+filename. Extract it, enter the replication directory, and follow the
+[installation and replay guide](replication/README.md).
+The [six-table result map](replication/RESULTS.md) indexes the current
+analysis. Earlier table numbers below refer to the original study reports.
+
 This guide indexes the simulator, frozen protocols, and data for the 16-player countervote study. The [game rules and information model](README.md) describe the 4-police, 4-mafia, 8-civilian setting and its scripted agents. The study asks when an accused player's first ballot against an accuser remains useful once the mafia can imitate the same public response.
 
 A Day 2 civilian uses **N** as the baseline, **B** to read a qualifying Day 1 countervote, **P** to read a timely nomination alone, or **M** to require both actions from the same player. The evidence rules act on the ordinary first ballot when two returning claimants have distinct admissible recommendations and exactly one has a qualifying challenge. The payoff is the town's final win indicator. The unit of paired inference is the opening seed.
