@@ -1,5 +1,7 @@
 # Mafia / Werewolf Lab
 
+**arXiv preprint** · [Strategic Imitation of Public Votes in a Hidden-Role Game](https://arxiv.org/abs/2612.20800) · [PDF](https://arxiv.org/pdf/2612.20800)
+
 [Replication guide](workshop/countervotes/REPRODUCE.md) · [Figures and tables](workshop/countervotes/figures_and_tables.pdf) · [中文文档与实验记录](README.zh.md)
 
 ## Research question
