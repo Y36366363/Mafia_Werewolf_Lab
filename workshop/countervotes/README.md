@@ -47,7 +47,3 @@ python ../../scripts/verify_countervote_components_v51.py /tmp/mafia-v51-reprodu
 ```
 
 The [reference manifest](results/v51/manifest.json) indexes the frozen inputs, paired outcomes, and replay records.
-
-## Recompute the published figures and tables
-
-The [base R workflow](artwork_r/README.md) checks six tables and the plotted estimates against the frozen results. From `artwork_r`, run `python3 extract.py` followed by `Rscript --vanilla reproduce.R`. Add `--tex` to the R command for the typeset figures and two-page collection.
