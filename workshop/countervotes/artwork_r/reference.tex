@@ -1,0 +1,139 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[tt=false,type1=true]{libertine}
+\usepackage[libertine]{newtxmath}
+\usepackage{booktabs,graphicx,caption}
+\captionsetup{font=small,labelfont=bf,skip=5pt,singlelinecheck=false}
+\newcommand{\Description}[1]{}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{document}
+\begin{center}\Large\bfseries Strategic Imitation of Public Votes in a Hidden-Role Game\end{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.52\linewidth]{figures/fig1-timing.pdf}
+\captionof{figure}{Timing of a challenge. A civilian or an eligible mafia member can satisfy M by nominating and then voting against the same accuser.}
+\Description{After A accuses X, X may nominate A and then cast a first ballot for A. The mafia chooses a victim on Night 2. Day 2 use of the record requires both claimants to report again.}
+\label{fig:timing}
+\end{minipage}
+\par\vfill
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.99\linewidth]{figures/fig2-gains.pdf}
+\captionof{figure}{Matching retains its gain over N when the mafia forces either action alone. Under Combined, all three estimates coincide within each night policy. Bars show simultaneous 95\% intervals for the secondary comparisons within each policy (8,192 openings per policy).}
+\Description{Columns show civilian rules and rows show mafia scripts. Both night policies show the same pattern. Forcing only the nomination reduces the gain for P, forcing only the ballot reduces it for B, and forcing both reduces it for all three rules.}
+\label{fig:holdouts}
+\end{minipage}
+\par\vfill
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.52\linewidth]{figures/fig3-regret.pdf}
+\captionof{figure}{Maximum regret across four mafia scripts. Lower is better. Bars give simultaneous 95\% bounds for all four rules under both night policies.}
+\Description{Matching has upper bounds of 0.101 and 0.512 percentage points. Every other rule has a lower bound above these values within its sample.}
+\label{fig:regret}
+\end{minipage}
+\par\vfill
+\small
+\textbf{Reading the figures.} N uses the baseline ranking. B checks the first ballot, P checks a timely nomination, and M requires both actions by the same player. The four rows in Figure~2 indicate which actions the mafia forces. Under Original, neither action is forced. Position and Uniform refer to how the mafia selects its Night~2 victim. The two policies use separate samples. Figure~3 reuses them.
+\newpage
+\begin{minipage}{\linewidth}
+\captionof{table}{Town wins under Night 2 protection. Each arm has 2,712 openings. Entries after the win counts are paired differences in percentage points with simultaneous 95\% intervals. The final row subtracts the imitation contrast from the original contrast.}
+\label{tab:wins}
+\centering
+\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrccc@{}}
+\toprule
+Mafia policy & N wins & B wins & M wins & B minus N & M minus N & M minus B\\
+\midrule
+Original &416&578&580&$5.973\ [4.173,7.732]$&$6.047\ [4.289,7.761]$&$0.074\ [-0.251,0.412]$\\
+Imitation &418&448&448&$1.106\ [0.003,2.197]$&$1.106\ [0.003,2.197]$&$0.000\ [-0.253,0.253]$\\
+\midrule
+Original minus imitation & & & &$4.867\ [3.022,6.674]$&$4.941\ [3.087,6.756]$&$0.074\ [-0.504,0.664]$\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par\vfill
+\begin{minipage}{\linewidth}
+\captionof{table}{Prespecified contrasts in percentage points. Each row uses a separate family of simultaneous 95\% intervals for two paired contrasts on 8,192 openings.}
+\label{tab:holdouts}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}
+\toprule
+Night 2 & $\Delta_B$ & $\Delta_P$\\
+\midrule
+Position & $2.454\ [1.823,3.075]$ & $2.417\ [1.790,3.035]$\\
+Uniform & $1.563\ [1.024,2.094]$ & $1.550\ [1.013,2.080]$\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par\vfill
+\begin{minipage}{\linewidth}
+\captionof{table}{Resolving two challenges under joint imitation. All rows use the same 16,384 fresh openings. Gains and losses count paired reversals in favor of and against M$_2$. Differences in town win rates are in percentage points with simultaneous 95\% intervals for all four comparisons.}
+\label{tab:select}
+\centering\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrcccc@{}}
+\toprule
+Night 2 & M$_0$ wins & M$_1$ wins & M$_2$ wins & Gains / losses vs.\ M$_0$ & M$_2$ minus M$_0$ & Gains / losses vs.\ M$_1$ & M$_2$ minus M$_1$\\
+\midrule
+Position & 3,820 & 4,077 & 4,126 & 326 / 20 & $1.868\ [1.437,2.324]$ & 56 / 7 & $0.299\ [0.127,0.517]$\\
+Uniform & 4,760 & 4,858 & 4,874 & 227 / 113 & $0.696\ [0.345,1.130]$ & 35 / 19 & $0.098\ [-0.035,0.298]$\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par\vfill
+\textbf{Supplementary tables}\par\medskip
+\begin{minipage}{\linewidth}
+\captionof{table}{Unredirected choices on 8,192 seeds. Counts of returning pairs, openings with eligible voters and town wins. All tables below give differences in percentage points with simultaneous 95\% intervals within each family.}
+\label{tab:natural}
+\centering\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrcc@{}}
+\toprule
+Night priority & Day 1 policy & Return & Eligible & Town wins N / B / M & B minus N & M minus N\\
+\midrule
+Default & Original &0&0&1015 / 1015 / 1015&$0.00\ [-0.11,0.11]$&$0.00\ [-0.11,0.11]$\\
+ & Imitation &0&0&1015 / 1015 / 1015&$0.00\ [-0.11,0.11]$&$0.00\ [-0.11,0.11]$\\
+Position & Original &1963&1804&1884 / 2085 / 2089&$2.45\ [1.69,3.21]$&$2.50\ [1.78,3.22]$\\
+ & Imitation &1962&1803&1882 / 1903 / 1903&$0.26\ [-0.22,0.73]$&$0.26\ [-0.22,0.73]$\\
+Influence & Original &547&492&1441 / 1469 / 1469&$0.34\ [0.05,0.64]$&$0.34\ [0.05,0.64]$\\
+ & Imitation &547&492&1441 / 1469 / 1469&$0.34\ [0.05,0.64]$&$0.34\ [0.05,0.64]$\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par\vfill
+\begin{minipage}{\linewidth}
+\captionof{table}{First intervention on 8,192 openings. Gains and losses count town win reversals from M$_0$ to M$_1$.}
+\label{tab:fallback}
+\centering\footnotesize
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llrrrrcc@{}}
+\toprule
+Night 2 & Script & M$_0$ wins & M$_1$ wins & Gains & Losses & $g(a)$ & $D$\\
+\midrule
+Position & Ballot   & 2,090 & 2,110 & 27 & 7 & $0.244\ [-0.058,0.544]$ & \\
+         & Combined & 1,910 & 2,027 & 155 & 38 & $1.428\ [0.745,2.108]$ & $1.184\ [0.483,1.882]$\\
+\midrule
+Uniform  & Ballot   & 2,504 & 2,516 & 50 & 38 & $0.146\ [-0.345,0.638]$ & \\
+         & Combined & 2,370 & 2,418 & 129 & 81 & $0.586\ [-0.158,1.329]$ & $0.439\ [-0.210,1.087]$\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par\vfill
+\begin{minipage}{\linewidth}
+\captionof{table}{Secondary estimates. The last column separately checks the four primary results with signed tails (exploratory, eight probabilities at two-sided error $0.05/8$).}
+\centering\footnotesize
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llccc@{}}
+\toprule
+Night 2 & Comparator & $g_j(\mathrm{Ballot})$ & $D_j$ & Sensitivity interval for $g_j(\mathrm{Combined})$\\
+\midrule
+Position & M$_0$ & $0.439\ [0.246,0.630]$ & $1.428\ [0.999,1.855]$ & $[1.486,2.247]$\\
+ & M$_1$ & $0.037\ [-0.064,0.137]$ & $0.262\ [0.043,0.479]$ & $[0.121,0.475]$\\
+Uniform & M$_0$ & $0.299\ [-0.012,0.609]$ & $0.397\ [-0.027,0.820]$ & $[0.262,1.129]$\\
+ & M$_1$ & $0.055\ [-0.091,0.200]$ & $0.043\ [-0.146,0.231]$ & $[-0.082,0.277]$\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\par\vfill
+\end{document}
