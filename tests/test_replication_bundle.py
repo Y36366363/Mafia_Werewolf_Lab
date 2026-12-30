@@ -12,6 +12,9 @@ from workshop.countervotes.build_replication import inputs, write_archive
 
 def test_standalone_payload_and_tamper_detection(tmp_path):
     paths = inputs()
+    for module in ("engine", "simulation"):
+        key = f"mafia_lab/{module}.py"
+        assert paths[key].as_posix().endswith("results/v41/source/" + key)
     assert set(k.split("/")[3] for k in paths if k.endswith("/manifest.json")) == {
         "v51",
         "v52",

@@ -1,0 +1,630 @@
+{
+  "112": {
+    "n": 108,
+    "arms": {
+      "hidden_independent": {
+        "wins": 26,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 8,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      },
+      "hidden_shared": {
+        "wins": 26,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 8,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      },
+      "hidden_anchor": {
+        "wins": 23,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 12,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      },
+      "hidden_ego": {
+        "wins": 23,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 14,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      },
+      "open_independent": {
+        "wins": 26,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 8,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      },
+      "open_shared": {
+        "wins": 26,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 8,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      },
+      "open_anchor": {
+        "wins": 23,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 12,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      },
+      "open_ego": {
+        "wins": 23,
+        "day1_multi": 0,
+        "day1_split": 0,
+        "day2_civilian": 0,
+        "night2_reached": 14,
+        "night2_eligible": 0,
+        "night2_pair_disagreement": {
+          "independent": null,
+          "anchor": null,
+          "ego": null
+        },
+        "night2_independent_expectation": null
+      }
+    },
+    "paired": {
+      "hidden_shared_minus_hidden_independent": {
+        "delta": 0.0,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 108
+      },
+      "open_shared_minus_open_independent": {
+        "delta": 0.0,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 108
+      },
+      "open_independent_minus_hidden_independent": {
+        "delta": 0.0,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 108
+      },
+      "open_shared_minus_hidden_shared": {
+        "delta": 0.0,
+        "improved": 0,
+        "worsened": 0,
+        "unchanged": 108
+      }
+    },
+    "interaction": {
+      "delta": 0
+    },
+    "raw_sha256": "253c14f673d1300f922c99c987e15d6b37eb6b834ec487f2293cabd82d53bd3a"
+  },
+  "224": {
+    "n": 420,
+    "arms": {
+      "hidden_independent": {
+        "wins": 44,
+        "day1_multi": 420,
+        "day1_split": 223,
+        "day2_civilian": 306,
+        "night2_reached": 394,
+        "night2_eligible": 287,
+        "night2_pair_disagreement": {
+          "independent": 0.7630662020905923,
+          "anchor": 0.0,
+          "ego": 0.6062717770034843
+        },
+        "night2_independent_expectation": 0.7508710801393729
+      },
+      "hidden_shared": {
+        "wins": 43,
+        "day1_multi": 420,
+        "day1_split": 0,
+        "day2_civilian": 309,
+        "night2_reached": 394,
+        "night2_eligible": 288,
+        "night2_pair_disagreement": {
+          "independent": 0.7638888888888888,
+          "anchor": 0.0,
+          "ego": 0.6076388888888888
+        },
+        "night2_independent_expectation": 0.7510416666666667
+      },
+      "hidden_anchor": {
+        "wins": 44,
+        "day1_multi": 420,
+        "day1_split": 0,
+        "day2_civilian": 307,
+        "night2_reached": 394,
+        "night2_eligible": 288,
+        "night2_pair_disagreement": {
+          "independent": 0.7638888888888888,
+          "anchor": 0.0,
+          "ego": 0.5868055555555556
+        },
+        "night2_independent_expectation": 0.7505208333333333
+      },
+      "hidden_ego": {
+        "wins": 40,
+        "day1_multi": 420,
+        "day1_split": 194,
+        "day2_civilian": 304,
+        "night2_reached": 394,
+        "night2_eligible": 288,
+        "night2_pair_disagreement": {
+          "independent": 0.7604166666666666,
+          "anchor": 0.0,
+          "ego": 0.5972222222222222
+        },
+        "night2_independent_expectation": 0.7506944444444444
+      },
+      "open_independent": {
+        "wins": 46,
+        "day1_multi": 420,
+        "day1_split": 223,
+        "day2_civilian": 306,
+        "night2_reached": 394,
+        "night2_eligible": 287,
+        "night2_pair_disagreement": {
+          "independent": 0.7630662020905923,
+          "anchor": 0.0,
+          "ego": 0.6062717770034843
+        },
+        "night2_independent_expectation": 0.7508710801393729
+      },
+      "open_shared": {
+        "wins": 45,
+        "day1_multi": 420,
+        "day1_split": 0,
+        "day2_civilian": 309,
+        "night2_reached": 394,
+        "night2_eligible": 288,
+        "night2_pair_disagreement": {
+          "independent": 0.7638888888888888,
+          "anchor": 0.0,
+          "ego": 0.6076388888888888
+        },
+        "night2_independent_expectation": 0.7510416666666667
+      },
+      "open_anchor": {
+        "wins": 45,
+        "day1_multi": 420,
+        "day1_split": 0,
+        "day2_civilian": 307,
+        "night2_reached": 394,
+        "night2_eligible": 288,
+        "night2_pair_disagreement": {
+          "independent": 0.7638888888888888,
+          "anchor": 0.0,
+          "ego": 0.5868055555555556
+        },
+        "night2_independent_expectation": 0.7505208333333333
+      },
+      "open_ego": {
+        "wins": 40,
+        "day1_multi": 420,
+        "day1_split": 194,
+        "day2_civilian": 304,
+        "night2_reached": 394,
+        "night2_eligible": 288,
+        "night2_pair_disagreement": {
+          "independent": 0.7604166666666666,
+          "anchor": 0.0,
+          "ego": 0.5972222222222222
+        },
+        "night2_independent_expectation": 0.7506944444444444
+      }
+    },
+    "paired": {
+      "hidden_shared_minus_hidden_independent": {
+        "delta": -0.002380952380952381,
+        "improved": 5,
+        "worsened": 6,
+        "unchanged": 409
+      },
+      "open_shared_minus_open_independent": {
+        "delta": -0.002380952380952381,
+        "improved": 6,
+        "worsened": 7,
+        "unchanged": 407
+      },
+      "open_independent_minus_hidden_independent": {
+        "delta": 0.004761904761904762,
+        "improved": 4,
+        "worsened": 2,
+        "unchanged": 414
+      },
+      "open_shared_minus_hidden_shared": {
+        "delta": 0.004761904761904762,
+        "improved": 3,
+        "worsened": 1,
+        "unchanged": 416
+      }
+    },
+    "interaction": {
+      "delta": 0
+    },
+    "raw_sha256": "6ca43b4e5cbf3cb3c641f440fb3e8abd8fc1b85401e6e901f5284c73d6c8310d"
+  },
+  "336": {
+    "n": 1024,
+    "arms": {
+      "hidden_independent": {
+        "wins": 28,
+        "day1_multi": 1024,
+        "day1_split": 680,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.8641160949868074,
+          "anchor": 0.0,
+          "ego": 0.7423043095866315
+        },
+        "night2_independent_expectation": 0.8571428571428572
+      },
+      "hidden_shared": {
+        "wins": 28,
+        "day1_multi": 1024,
+        "day1_split": 0,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.8641160949868074,
+          "anchor": 0.0,
+          "ego": 0.7423043095866315
+        },
+        "night2_independent_expectation": 0.8571428571428572
+      },
+      "hidden_anchor": {
+        "wins": 25,
+        "day1_multi": 1024,
+        "day1_split": 0,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.864995602462621,
+          "anchor": 0.0,
+          "ego": 0.741424802110818
+        },
+        "night2_independent_expectation": 0.8571899736147758
+      },
+      "hidden_ego": {
+        "wins": 27,
+        "day1_multi": 1024,
+        "day1_split": 643,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.8641160949868074,
+          "anchor": 0.0,
+          "ego": 0.7423043095866315
+        },
+        "night2_independent_expectation": 0.8571428571428572
+      },
+      "open_independent": {
+        "wins": 29,
+        "day1_multi": 1024,
+        "day1_split": 680,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.8641160949868074,
+          "anchor": 0.0,
+          "ego": 0.7423043095866315
+        },
+        "night2_independent_expectation": 0.8571428571428572
+      },
+      "open_shared": {
+        "wins": 30,
+        "day1_multi": 1024,
+        "day1_split": 0,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.8641160949868074,
+          "anchor": 0.0,
+          "ego": 0.7423043095866315
+        },
+        "night2_independent_expectation": 0.8571428571428572
+      },
+      "open_anchor": {
+        "wins": 23,
+        "day1_multi": 1024,
+        "day1_split": 0,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.864995602462621,
+          "anchor": 0.0,
+          "ego": 0.741424802110818
+        },
+        "night2_independent_expectation": 0.8571899736147758
+      },
+      "open_ego": {
+        "wins": 30,
+        "day1_multi": 1024,
+        "day1_split": 643,
+        "day2_civilian": 1015,
+        "night2_reached": 1024,
+        "night2_eligible": 758,
+        "night2_pair_disagreement": {
+          "independent": 0.8641160949868074,
+          "anchor": 0.0,
+          "ego": 0.7423043095866315
+        },
+        "night2_independent_expectation": 0.8571428571428572
+      }
+    },
+    "paired": {
+      "hidden_shared_minus_hidden_independent": {
+        "delta": 0.0,
+        "improved": 4,
+        "worsened": 4,
+        "unchanged": 1016,
+        "ci95_normal": [
+          -0.005416332153292726,
+          0.005416332153292726
+        ]
+      },
+      "open_shared_minus_open_independent": {
+        "delta": 0.0009765625,
+        "improved": 4,
+        "worsened": 3,
+        "unchanged": 1017,
+        "ci95_normal": [
+          -0.004089598878294487,
+          0.006042723878294487
+        ]
+      },
+      "open_independent_minus_hidden_independent": {
+        "delta": 0.0009765625,
+        "improved": 7,
+        "worsened": 6,
+        "unchanged": 1011,
+        "ci95_normal": [
+          -0.005927673997036958,
+          0.007880798997036958
+        ]
+      },
+      "open_shared_minus_hidden_shared": {
+        "delta": 0.001953125,
+        "improved": 8,
+        "worsened": 6,
+        "unchanged": 1010,
+        "ci95_normal": [
+          -0.005211009277971323,
+          0.009117259277971322
+        ]
+      }
+    },
+    "interaction": {
+      "delta": 0.0009765625,
+      "ci95_normal": [
+        -0.0023397101235226466,
+        0.004292835123522647
+      ]
+    },
+    "raw_sha256": "681d8432f9e8e66892b79777b50b62b28fa38896c361f8603fc02091ccf3bb9c"
+  },
+  "448": {
+    "n": 2048,
+    "arms": {
+      "hidden_independent": {
+        "wins": 28,
+        "day1_multi": 2048,
+        "day1_split": 1382,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.820958751393534
+        },
+        "night2_independent_expectation": 0.9
+      },
+      "hidden_shared": {
+        "wins": 29,
+        "day1_multi": 2048,
+        "day1_split": 0,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.820958751393534
+        },
+        "night2_independent_expectation": 0.9
+      },
+      "hidden_anchor": {
+        "wins": 27,
+        "day1_multi": 2048,
+        "day1_split": 0,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.8208472686733557
+        },
+        "night2_independent_expectation": 0.9
+      },
+      "hidden_ego": {
+        "wins": 27,
+        "day1_multi": 2048,
+        "day1_split": 1367,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.820958751393534
+        },
+        "night2_independent_expectation": 0.9
+      },
+      "open_independent": {
+        "wins": 29,
+        "day1_multi": 2048,
+        "day1_split": 1382,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.820958751393534
+        },
+        "night2_independent_expectation": 0.9
+      },
+      "open_shared": {
+        "wins": 32,
+        "day1_multi": 2048,
+        "day1_split": 0,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.820958751393534
+        },
+        "night2_independent_expectation": 0.9
+      },
+      "open_anchor": {
+        "wins": 29,
+        "day1_multi": 2048,
+        "day1_split": 0,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.8208472686733557
+        },
+        "night2_independent_expectation": 0.9
+      },
+      "open_ego": {
+        "wins": 29,
+        "day1_multi": 2048,
+        "day1_split": 1367,
+        "day2_civilian": 2048,
+        "night2_reached": 2048,
+        "night2_eligible": 1495,
+        "night2_pair_disagreement": {
+          "independent": 0.9011148272017837,
+          "anchor": 0.0,
+          "ego": 0.820958751393534
+        },
+        "night2_independent_expectation": 0.9
+      }
+    },
+    "paired": {
+      "hidden_shared_minus_hidden_independent": {
+        "delta": 0.00048828125,
+        "improved": 6,
+        "worsened": 5,
+        "unchanged": 2037,
+        "ci95_normal": [
+          -0.0026864787286613565,
+          0.0036630412286613565
+        ]
+      },
+      "open_shared_minus_open_independent": {
+        "delta": 0.00146484375,
+        "improved": 8,
+        "worsened": 5,
+        "unchanged": 2035,
+        "ci95_normal": [
+          -0.0019859774117997006,
+          0.0049156649117997
+        ]
+      },
+      "open_independent_minus_hidden_independent": {
+        "delta": 0.00048828125,
+        "improved": 7,
+        "worsened": 6,
+        "unchanged": 2035,
+        "ci95_normal": [
+          -0.0029630585008489974,
+          0.003939621000848997
+        ]
+      },
+      "open_shared_minus_hidden_shared": {
+        "delta": 0.00146484375,
+        "improved": 7,
+        "worsened": 4,
+        "unchanged": 2037,
+        "ci95_normal": [
+          -0.0017093524532999908,
+          0.00463903995329999
+        ]
+      }
+    },
+    "interaction": {
+      "delta": 0.0009765625,
+      "ci95_normal": [
+        -0.001367823510986349,
+        0.003320948510986349
+      ]
+    },
+    "raw_sha256": "2d41f64c3443370cd74eba233d556433ab75717ff01045e58d573130c635d814"
+  }
+}

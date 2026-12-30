@@ -1,10 +1,10 @@
 """Complete-game runner with reproducible, decision-keyed randomness."""
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from hashlib import sha256
 from random import Random
 from . import policies as default_decisions
 
-from .engine import (add_last_words_component, Role, Rules, State, add_message, deal, last_words_eligible,
+from .engine import (add_last_words_component, PublicEvent, Role, Rules, State, add_message, deal, last_words_eligible,
                      observe, publish_live_ballot, resolve_night, resolve_votes,
                      speech_order, winner)
 from .policies import GoodPolicy, MafiaPolicy
@@ -47,11 +47,13 @@ def opening(rules: Rules, good: GoodPolicy, mafia: MafiaPolicy, seed: int,
 
 def continue_game(state: State, good: GoodPolicy, mafia: MafiaPolicy, seed: int,
                   first_last_words: str | None = None, trace: bool = False,
-                  decision_api=default_decisions, public_ballots: bool = False) -> Outcome:
+                  decision_api=default_decisions, public_ballots: bool = False,
+                  *, reveal_roles: bool = False) -> Outcome:
     """Resume just after a night; intervention applies ONLY first-night victim.
 
     first_last_words is pass/water/report, not a referee role or branch label.
-    Experiment selection happens before this call and never enters policies.
+    With reveal_roles the referee publishes each nonterminal victim's role
+    after the entire last-words window, even if there is no speech allowance.
     """
     if not state.deaths or state.day < 1:
         raise ValueError("Continuation must start after a night")
@@ -88,6 +90,11 @@ def continue_game(state: State, good: GoodPolicy, mafia: MafiaPolicy, seed: int,
                     if extension is not None:
                         state = add_last_words_component(state, extension)
                         record("last_words_extension", asdict(extension))
+        if reveal_roles:
+            event = PublicEvent("role_reveal", state.day, victim, outcome=state.roles[victim].value)
+            state = replace(state, public_events=state.public_events + (event,))
+            if trace:
+                record("role_reveal", asdict(event))
 
     while winner(state) is None:
         if state.day > len(state.roles):
@@ -192,6 +199,7 @@ def continue_game(state: State, good: GoodPolicy, mafia: MafiaPolicy, seed: int,
 
 def play(rules: Rules, good: GoodPolicy, mafia: MafiaPolicy, seed: int,
          trace: bool = False, decision_api=default_decisions,
-         public_ballots: bool = False) -> Outcome:
+         public_ballots: bool = False, *, reveal_roles: bool = False) -> Outcome:
     return continue_game(opening(rules, good, mafia, seed, decision_api), good, mafia, seed,
-                         trace=trace, decision_api=decision_api, public_ballots=public_ballots)
+                         trace=trace, decision_api=decision_api, public_ballots=public_ballots,
+                         reveal_roles=reveal_roles)

@@ -165,7 +165,8 @@ def observe(state: State, player: int) -> Observation:
 
     Police know police, mafia know mafia.  A dead police member retains the
     investigation completed on their death night, but receives no later ones.
-    Public records never contain hidden roles or inspection targets/results.
+    Only an explicit public role_reveal event can disclose a victim's role.
+    Private investigations never enter the referee's public events.
     """
     _seat(state, player)
     role = state.roles[player]

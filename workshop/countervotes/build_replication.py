@@ -19,6 +19,10 @@ def inputs():
         paths[str(freeze.relative_to(ROOT))] = freeze
         for name, h in json.loads(freeze.read_text())["assets"].items():
             paths[name] = ROOT / name
+            # The live referee supports later rule variants. Package the
+            # archived referee used by this release, retaining the hash check.
+            if name in {"mafia_lab/engine.py", "mafia_lab/simulation.py"}:
+                paths[name] = directory / "source" / name
             if directory in studies:
                 source = directory / "source" / name
                 paths[str(source.relative_to(ROOT))] = source

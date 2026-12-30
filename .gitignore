@@ -1,6 +1,9 @@
 __pycache__/
 *.pyc
 .venv/
+.env
+.env.*
+!.env.example
 *.egg-info/
 
 # File-manager metadata, including .DS_Store case variants.

@@ -1,0 +1,20 @@
+{
+  "version": "v61",
+  "purpose": "mechanism pilot only, no training or final acceptance",
+  "base_commit": "bd8fd37eafc625805ae215514f2099c29de3f78f",
+  "boards": {
+    "112": {"start": 261000000, "n": 108, "design": "enumerate_deals_and_first_night"},
+    "224": {"start": 262000000, "n": 420, "design": "enumerate_deals"},
+    "336": {"start": 263000000, "n": 1024, "design": "sample"},
+    "448": {"start": 264000000, "n": 2048, "design": "sample"}
+  },
+  "modes": ["independent", "shared", "anchor", "ego"],
+  "reveal": [false, true],
+  "rules": {"tie_rule":"pk","last_words_limit":3,"direction":1,"allow_self_kill":true},
+  "public_ballots": true,
+  "good": {"name":"hit_trust","reveal":"hit","trust":"all"},
+  "mafia": {"name":"fake_hunt","bluff":"always","kill":"claims","first_self_kill":0},
+  "outcome": "final town win",
+  "main": "shared minus independent, by disclosure, and revealed minus hidden difference of differences",
+  "diagnostics": "first ordinary ballot and second night proposals, including singleton and forced counts"
+}

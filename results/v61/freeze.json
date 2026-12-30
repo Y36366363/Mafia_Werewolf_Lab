@@ -1,0 +1,11 @@
+{
+  "configs/coordination_v61.json": "c47905479a80582929f4821265a67daf63b1ffa270544e50bdc518c7e93ac094",
+  "scripts/run_coordination_v61.py": "c5fe7740c724838678734ebe7485faf62362c5320bb3ceb65a63bd869086603e",
+  "mafia_lab/__init__.py": "163e9f77922cd89a4f1ec0d1adfd8df0798fe36b8ebfc68f90d58110443aa7e7",
+  "mafia_lab/engine.py": "f57f94626ea6022adb027652b1a45dc535a74f5b99aaaa868199990f26d4c269",
+  "mafia_lab/policies.py": "8e72e63b0578730de46840e1f2da2d0e4278cc6eb1ed6f026de5172c0923037c",
+  "mafia_lab/simulation.py": "65dc789d910fa8435de9868984054fb0209009f830d7b625a9c1320bad1f3cea",
+  "mafia_lab/statistics.py": "c215b025b8a16ed214608c70a1cb48c2a5b8d6665f909f7b32a0e8c36d0b460a",
+  "mafia_lab/tiny.py": "8990b6867ebcacba58ddf24b2747a1e4e4f45955b1f45abbd7b4515ca30c432d",
+  "mafia_lab/coordination_v61.py": "5d51874c4e95712f976081d3ce2ce918520219adc170d67af3edb9ec468c3271"
+}
