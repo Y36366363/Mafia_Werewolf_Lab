@@ -1,0 +1,13 @@
+{
+ "version":"v64","parent":"b1020ca6c25ad54dd2bac751a769da110b76de3f",
+ "boards":{"224":281000000,"336":282000000,"448":283000000},
+ "n":2048,"smoke":280000000,"confidence":0.95,
+ "nights":["position","uniform"],
+ "opponents":["combined","original","selective"],
+ "receivers":["M2","N","skip","reverse","context"],
+ "openings":["random_kill","lottery","both"],
+ "disclosures":["good","mafia","both"],
+ "team":["captain","independent","shared","talk"],
+ "probability_later":0.75,
+ "primary":["448-position-skip-M2","448-position-reverse-M2","448-position-context-M2","448-uniform-skip-M2","448-uniform-reverse-M2","448-uniform-context-M2","448-position-good-M2","448-position-mafia-M2","448-position-both-M2","448-uniform-good-M2","448-uniform-mafia-M2","448-uniform-both-M2","448-team-shared-independent","448-team-talk-independent","448-team-independent-captain"]
+}

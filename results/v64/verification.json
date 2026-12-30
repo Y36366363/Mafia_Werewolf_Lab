@@ -1,0 +1,32 @@
+{
+  "historical": 36,
+  "unaliased": 352,
+  "team_assignments": 24576,
+  "seeds": {
+    "224": [
+      281000000,
+      281001024,
+      281002047
+    ],
+    "336": [
+      282000000,
+      282001024,
+      282002047
+    ],
+    "448": [
+      283000000,
+      283001024,
+      283002047
+    ]
+  },
+  "checksums": {
+    "scripts/analyze_mechanisms_v64.py": "0b11259318964e0bdabf8040cba0e88e76cae9db484b8f503d221080dddf6297",
+    "scripts/analyze_coordination_v63.py": "a65d6f0d1f891d7ee10725226b61e6be441ebd55a57145f8d57eba77d407a564",
+    "tests/test_mechanisms_v64.py": "0d98fbec7f38d33159a9e63a977ee911082ebcc8168bb83c95ecac43cda2d9fb",
+    "scripts/verify_mechanisms_v64.py": "b310f14ce975481e94b63ce0fe323079086e2fa881de4790a2fa304c875ee32f",
+    "scripts/diagnostics_v64.py": "240651b753b6dcbde8a8b1ecc9f7aed17a3af0a224764112852750ab8bd7674b",
+    "results/v64/diagnostics.json": "f1c011085585f131435105617a5d816876ef7e7d5597527e86e263034411adc8",
+    "results/v64/summary.json": "e8dda3e9e0c88307aacdefcf9cb3a98ae5de06ba77c0fdcdf96a27c58fd9023e",
+    "results/v64/manifest.json": "c7b50675e0190101673d7ad06023ecefe0924e866ee07dc0a95597b8b96f747e"
+  }
+}

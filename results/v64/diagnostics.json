@@ -1,0 +1,255 @@
+{
+  "224": {
+    "clear_match": {
+      "same": {
+        "n": 201,
+        "both_survive": 0,
+        "exile_mafia": 201,
+        "exile_police": 0,
+        "exile_target": 0,
+        "target_in_pool": 0,
+        "target_ranked_first": 0,
+        "lottery_survive": 0,
+        "other_civilians": 402,
+        "others_vote_hit": 0
+      },
+      "different": {
+        "n": 264,
+        "both_survive": 0,
+        "exile_mafia": 230,
+        "exile_police": 34,
+        "exile_target": 0,
+        "target_in_pool": 264,
+        "target_ranked_first": 41,
+        "lottery_survive": 8,
+        "other_civilians": 641,
+        "others_vote_hit": 41
+      }
+    },
+    "threshold": {
+      "n": 144,
+      "all_bystanders": 0,
+      "above": 0,
+      "tied": 0,
+      "exile_target": 0,
+      "exile_target_from_tie": 0
+    },
+    "always_reporter_wins": 1141,
+    "reporter_differences": {
+      "position-combined-M2": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ]
+      },
+      "team-talk": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ]
+      },
+      "team-shared": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ]
+      },
+      "team-independent": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ]
+      }
+    },
+    "examples": {
+      "no_reply": 281000015,
+      "clear_match_rescued": 281000878
+    }
+  },
+  "336": {
+    "clear_match": {
+      "different": {
+        "n": 253,
+        "both_survive": 6,
+        "exile_mafia": 227,
+        "exile_police": 20,
+        "exile_target": 6,
+        "target_in_pool": 253,
+        "target_ranked_first": 114,
+        "lottery_survive": 10,
+        "other_civilians": 1025,
+        "others_vote_hit": 166
+      },
+      "same": {
+        "n": 221,
+        "both_survive": 0,
+        "exile_mafia": 221,
+        "exile_police": 0,
+        "exile_target": 0,
+        "target_in_pool": 0,
+        "target_ranked_first": 0,
+        "lottery_survive": 0,
+        "other_civilians": 884,
+        "others_vote_hit": 0
+      }
+    },
+    "threshold": {
+      "n": 211,
+      "all_bystanders": 1,
+      "above": 0,
+      "tied": 1,
+      "exile_target": 1,
+      "exile_target_from_tie": 1
+    },
+    "always_reporter_wins": 515,
+    "reporter_differences": {
+      "position-combined-M2": {
+        "n": 2048,
+        "gain": 15,
+        "loss": 494,
+        "delta": -0.23388671875,
+        "ci95": [
+          -0.2651219721538851,
+          -0.20227958530436393
+        ]
+      },
+      "team-talk": {
+        "n": 2048,
+        "gain": 6,
+        "loss": 249,
+        "delta": -0.11865234375,
+        "ci95": [
+          -0.14204802216169315,
+          -0.09532174959084294
+        ]
+      },
+      "team-shared": {
+        "n": 2048,
+        "gain": 10,
+        "loss": 351,
+        "delta": -0.16650390625,
+        "ci95": [
+          -0.19382987632074541,
+          -0.13912899659055966
+        ]
+      },
+      "team-independent": {
+        "n": 2048,
+        "gain": 10,
+        "loss": 349,
+        "delta": -0.16552734375,
+        "ci95": [
+          -0.19280613137371827,
+          -0.13821010875193365
+        ]
+      }
+    },
+    "examples": {
+      "talk": 282000011,
+      "clear_match_survived": 282000034,
+      "clear_match_rescued": 282000057,
+      "no_reply": 282000146
+    }
+  },
+  "448": {
+    "clear_match": {
+      "different": {
+        "n": 282,
+        "both_survive": 124,
+        "exile_mafia": 143,
+        "exile_police": 15,
+        "exile_target": 115,
+        "target_in_pool": 282,
+        "target_ranked_first": 214,
+        "lottery_survive": 28,
+        "other_civilians": 1707,
+        "others_vote_hit": 948
+      },
+      "same": {
+        "n": 149,
+        "both_survive": 0,
+        "exile_mafia": 139,
+        "exile_police": 10,
+        "exile_target": 0,
+        "target_in_pool": 0,
+        "target_ranked_first": 0,
+        "lottery_survive": 0,
+        "other_civilians": 894,
+        "others_vote_hit": 0
+      }
+    },
+    "threshold": {
+      "n": 204,
+      "all_bystanders": 71,
+      "above": 71,
+      "tied": 13,
+      "exile_target": 84,
+      "exile_target_from_tie": 13
+    },
+    "always_reporter_wins": 261,
+    "reporter_differences": {
+      "position-combined-M2": {
+        "n": 2048,
+        "gain": 10,
+        "loss": 287,
+        "delta": -0.13525390625,
+        "ci95": [
+          -0.16092799125562912,
+          -0.10989295646794345
+        ]
+      },
+      "team-talk": {
+        "n": 2048,
+        "gain": 3,
+        "loss": 81,
+        "delta": -0.0380859375,
+        "ci95": [
+          -0.0529302056607839,
+          -0.02418711038011716
+        ]
+      },
+      "team-shared": {
+        "n": 2048,
+        "gain": 7,
+        "loss": 195,
+        "delta": -0.091796875,
+        "ci95": [
+          -0.11366593528612544,
+          -0.07051807897404101
+        ]
+      },
+      "team-independent": {
+        "n": 2048,
+        "gain": 6,
+        "loss": 208,
+        "delta": -0.0986328125,
+        "ci95": [
+          -0.12065987580809633,
+          -0.07694342676131376
+        ]
+      }
+    },
+    "examples": {
+      "talk": 283000000,
+      "clear_match_rescued": 283000026,
+      "clear_match_survived": 283000083,
+      "no_reply": 283001125
+    }
+  }
+}
