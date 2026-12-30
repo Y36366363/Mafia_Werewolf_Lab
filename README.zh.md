@@ -4,7 +4,7 @@
 
 **项目总览** · [规则、策略机制与主要结果（英文，截至 v50）](docs/rules_and_evidence_v50.md)
 
-**跨版型协调研究** · [v61 共同抽签、分票与死亡翻牌](docs/coordination_results_v61.md) · [实验协议](docs/coordination_protocol_v61.md) · [此前公开反投研究的复现说明](workshop/countervotes/REPRODUCE.md)
+**跨版型协调研究** · [v62 模型提议与 PASS 反制](docs/proposals_v62.md) · [v61 共同抽签、分票与死亡翻牌](docs/coordination_results_v61.md) · [实验协议](docs/coordination_protocol_v61.md) · [此前公开反投研究的复现说明](workshop/countervotes/REPRODUCE.md)
 
 **2026-11-24历史更新：** [v50 反推出票代价与当天支持](docs/response_cost_results_v50.md)。2,743个合格新种子各七组。匪可反推时，新增证据净增胜179→35；保护当前领先只挡住5次。当天支持的第三人改归覆盖531局，未获得平民实票。459项测试通过。
 

@@ -1,0 +1,74 @@
+{
+  "224": {
+    "attempted": 2,
+    "valid": 1,
+    "votes": [
+      [
+        0,
+        null
+      ],
+      [
+        null,
+        null
+      ]
+    ],
+    "within": {
+      "different": 0,
+      "pairs": 0
+    },
+    "between": {
+      "different": 0,
+      "pairs": 0
+    },
+    "representative": {
+      "target": 0,
+      "hit": false,
+      "town_win": 0
+    },
+    "alternatives": {
+      "0": {
+        "target": 0,
+        "hit": false,
+        "town_win": 0
+      }
+    }
+  },
+  "448": {
+    "attempted": 8,
+    "valid": 8,
+    "votes": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "within": {
+      "different": 0,
+      "pairs": 4
+    },
+    "between": {
+      "different": 0,
+      "pairs": 12
+    },
+    "representative": {
+      "target": 0,
+      "hit": false,
+      "town_win": 0
+    },
+    "alternatives": {
+      "0": {
+        "target": 0,
+        "hit": false,
+        "town_win": 0
+      }
+    }
+  }
+}

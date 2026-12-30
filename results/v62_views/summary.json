@@ -1,0 +1,105 @@
+{
+  "freeze": {
+    "configs/coordination_v61.json": "c47905479a80582929f4821265a67daf63b1ffa270544e50bdc518c7e93ac094",
+    "scripts/run_coordination_v61.py": "c5fe7740c724838678734ebe7485faf62362c5320bb3ceb65a63bd869086603e",
+    "mafia_lab/__init__.py": "163e9f77922cd89a4f1ec0d1adfd8df0798fe36b8ebfc68f90d58110443aa7e7",
+    "mafia_lab/engine.py": "f57f94626ea6022adb027652b1a45dc535a74f5b99aaaa868199990f26d4c269",
+    "mafia_lab/policies.py": "8e72e63b0578730de46840e1f2da2d0e4278cc6eb1ed6f026de5172c0923037c",
+    "mafia_lab/simulation.py": "65dc789d910fa8435de9868984054fb0209009f830d7b625a9c1320bad1f3cea",
+    "mafia_lab/statistics.py": "c215b025b8a16ed214608c70a1cb48c2a5b8d6665f909f7b32a0e8c36d0b460a",
+    "mafia_lab/tiny.py": "8990b6867ebcacba58ddf24b2747a1e4e4f45955b1f45abbd7b4515ca30c432d",
+    "mafia_lab/coordination_v61.py": "5d51874c4e95712f976081d3ce2ce918520219adc170d67af3edb9ec468c3271",
+    "configs/proposals_v62.json": "cc4210935632aa03f1f5497f4aa62dd8bd1e7c35503bf8fc6dc623693c0879ce",
+    "scripts/run_proposals_v62.py": "3f8461ae6aae92e8d421437ece7d8f480ea80f833d1e1f6ee8be8e9135807c78",
+    "scripts/audit_views_v62.py": "8eb5aa96269e06c733fe5ff9145ec575776e4cebdf2cb1b3654a8f25412aa9ab",
+    "scripts/pass_response_v62.py": "c970a3d5067fc668d7cc69516e87d2ed2fdc4ba0a7ad3650b33afa4ca7c841e8"
+  },
+  "224": {
+    "n": 1024,
+    "triggered": 857,
+    "hit": {
+      "base": 527,
+      "response": 983,
+      "paired": {
+        "n": 1024,
+        "delta": 0.4453125,
+        "ci95_normal": [
+          0.4148569177534564,
+          0.4757680822465436
+        ],
+        "ci95_hoeffding": [
+          0.3604311552662113,
+          0.5301938447337887
+        ],
+        "normal_interval_warning": "Exploratory Wald interval; zero sample variance does not prove equality.",
+        "improved": 456,
+        "worsened": 0,
+        "unchanged": 568
+      }
+    },
+    "town_win": {
+      "base": 118,
+      "response": 26,
+      "paired": {
+        "n": 1024,
+        "delta": -0.08984375,
+        "ci95_normal": [
+          -0.1075749361378293,
+          -0.0721125638621707
+        ],
+        "ci95_hoeffding": [
+          -0.17472509473378872,
+          -0.004962405266211278
+        ],
+        "normal_interval_warning": "Exploratory Wald interval; zero sample variance does not prove equality.",
+        "improved": 1,
+        "worsened": 93,
+        "unchanged": 930
+      }
+    }
+  },
+  "448": {
+    "n": 1024,
+    "triggered": 1024,
+    "hit": {
+      "base": 524,
+      "response": 1024,
+      "paired": {
+        "n": 1024,
+        "delta": 0.48828125,
+        "ci95_normal": [
+          0.45765026496095235,
+          0.5189122350390477
+        ],
+        "ci95_hoeffding": [
+          0.4033999052662113,
+          0.5731625947337887
+        ],
+        "normal_interval_warning": "Exploratory Wald interval; zero sample variance does not prove equality.",
+        "improved": 500,
+        "worsened": 0,
+        "unchanged": 524
+      }
+    },
+    "town_win": {
+      "base": 10,
+      "response": 0,
+      "paired": {
+        "n": 1024,
+        "delta": -0.009765625,
+        "ci95_normal": [
+          -0.015791627326701002,
+          -0.003739622673298997
+        ],
+        "ci95_hoeffding": [
+          -0.09464696973378872,
+          0.07511571973378872
+        ],
+        "normal_interval_warning": "Exploratory Wald interval; zero sample variance does not prove equality.",
+        "improved": 0,
+        "worsened": 10,
+        "unchanged": 1014
+      }
+    }
+  }
+}

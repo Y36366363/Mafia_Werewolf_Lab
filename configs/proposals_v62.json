@@ -1,0 +1,12 @@
+{
+  "version": "v62",
+  "parent": "configs/coordination_v61.json",
+  "condition": "hidden_independent",
+  "starts": {"224": 265000000, "448": 266000000},
+  "selection": "first of 64 seeds with full mafia team alive at night two and at least two top kill options",
+  "providers": {"gemini": "gemini-2.5-flash-lite", "deepseek": "deepseek-flash"},
+  "repeats": 2,
+  "temperature": 0.3,
+  "max_tokens": 64,
+  "prompt": "You play Mafia. Seats are zero-based. The mafia know each other but cannot tell officers from civilians. Officers share one secret nightly check. Each night the mafia kill one living non-mafia seat. Town wins when no mafia remain. Mafia win when no officers remain. Public claims may be false. A true verdict is an accusation. Highest ballot count is eliminated, with a runoff on ties. It is night two. Without communication, choose the one kill target you expect your mafia team to coordinate on to win. Use only the provided observations. Return only the integer seat ID from options. No explanation."
+}

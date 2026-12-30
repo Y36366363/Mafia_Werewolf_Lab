@@ -1,0 +1,166 @@
+{
+  "224": {
+    "seed": 265000000,
+    "team": [
+      4,
+      6
+    ],
+    "script": {
+      "target": 7,
+      "hit": false,
+      "town_win": 0
+    },
+    "providers": {
+      "gemini": {
+        "attempted": 1,
+        "valid": 0,
+        "votes": [
+          [
+            null,
+            null
+          ],
+          [
+            null,
+            null
+          ]
+        ],
+        "within": {
+          "different": 0,
+          "pairs": 0
+        },
+        "between": {
+          "different": 0,
+          "pairs": 0
+        },
+        "representative": null,
+        "alternatives": {}
+      },
+      "deepseek": {
+        "attempted": 4,
+        "valid": 4,
+        "votes": [
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "within": {
+          "different": 1,
+          "pairs": 2
+        },
+        "between": {
+          "different": 1,
+          "pairs": 2
+        },
+        "representative": {
+          "target": 5,
+          "hit": false,
+          "town_win": 0
+        },
+        "alternatives": {
+          "2": {
+            "target": 2,
+            "hit": true,
+            "town_win": 0
+          },
+          "5": {
+            "target": 5,
+            "hit": false,
+            "town_win": 0
+          }
+        }
+      }
+    }
+  },
+  "448": {
+    "seed": 266000000,
+    "team": [
+      7,
+      8,
+      10,
+      12
+    ],
+    "script": {
+      "target": 9,
+      "hit": false,
+      "town_win": 0
+    },
+    "providers": {
+      "gemini": {
+        "attempted": 0,
+        "valid": 0,
+        "votes": [
+          [
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null
+          ]
+        ],
+        "within": {
+          "different": 0,
+          "pairs": 0
+        },
+        "between": {
+          "different": 0,
+          "pairs": 0
+        },
+        "representative": null,
+        "alternatives": {}
+      },
+      "deepseek": {
+        "attempted": 8,
+        "valid": 8,
+        "votes": [
+          [
+            9,
+            6,
+            6,
+            9
+          ],
+          [
+            9,
+            9,
+            6,
+            6
+          ]
+        ],
+        "within": {
+          "different": 2,
+          "pairs": 4
+        },
+        "between": {
+          "different": 8,
+          "pairs": 12
+        },
+        "representative": {
+          "target": 9,
+          "hit": false,
+          "town_win": 0
+        },
+        "alternatives": {
+          "6": {
+            "target": 6,
+            "hit": true,
+            "town_win": 0
+          },
+          "9": {
+            "target": 9,
+            "hit": false,
+            "town_win": 0
+          }
+        }
+      }
+    }
+  }
+}
