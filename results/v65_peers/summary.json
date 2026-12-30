@@ -1,0 +1,58 @@
+{
+  "seed": 298000000,
+  "team": [
+    6,
+    7,
+    10,
+    15
+  ],
+  "baseline": {
+    "target": 12,
+    "officer": true,
+    "town_win": 0
+  },
+  "models": {
+    "gemini": {
+      "proposals": {
+        "6": 13,
+        "7": 0,
+        "15": 12
+      },
+      "pairs": 6,
+      "correct": 0,
+      "projection": 0,
+      "paths": [
+        {
+          "target": 0,
+          "officer": false,
+          "town_win": 0
+        },
+        {
+          "target": 12,
+          "officer": true,
+          "town_win": 0
+        },
+        {
+          "target": 13,
+          "officer": false,
+          "town_win": 0
+        }
+      ]
+    },
+    "deepseek": {
+      "proposals": {
+        "10": 2
+      },
+      "pairs": 0,
+      "correct": 0,
+      "projection": 0,
+      "paths": [
+        {
+          "target": 2,
+          "officer": true,
+          "town_win": 0
+        }
+      ]
+    }
+  }
+}

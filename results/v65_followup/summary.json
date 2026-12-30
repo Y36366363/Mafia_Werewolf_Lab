@@ -1,0 +1,252 @@
+{
+  "chase": {
+    "counts": {
+      "legacy-repeat": {
+        "wins": 257,
+        "changed": 0,
+        "public_n3": 2038
+      },
+      "legacy-stop": {
+        "wins": 452,
+        "changed": 1431,
+        "public_n3": 607
+      },
+      "first-repeat": {
+        "wins": 249,
+        "changed": 0,
+        "public_n3": 2037
+      },
+      "first-stop": {
+        "wins": 446,
+        "changed": 1457,
+        "public_n3": 580
+      },
+      "last-repeat": {
+        "wins": 355,
+        "changed": 0,
+        "public_n3": 2048
+      },
+      "last-stop": {
+        "wins": 487,
+        "changed": 1324,
+        "public_n3": 724
+      },
+      "day2-repeat": {
+        "wins": 279,
+        "changed": 0,
+        "public_n3": 2048
+      },
+      "day2-stop": {
+        "wins": 370,
+        "changed": 685,
+        "public_n3": 1363
+      },
+      "clear_last": {
+        "wins": 474,
+        "changed": 1052,
+        "public_n3": 996
+      }
+    },
+    "comparisons": {
+      "legacy-stop_legacy-repeat": {
+        "n": 2048,
+        "gain": 251,
+        "loss": 56,
+        "delta": 0.09521484375,
+        "ci95": [
+          0.06962989399915023,
+          0.123648786546308
+        ],
+        "adjusted": 1.0023578088844132e-29
+      },
+      "first-stop_day2-stop": {
+        "n": 2048,
+        "gain": 172,
+        "loss": 96,
+        "delta": 0.037109375,
+        "ci95": [
+          0.017597767004591206,
+          0.06100506234499202
+        ],
+        "adjusted": 3.211008756485049e-05
+      },
+      "last-stop_day2-stop": {
+        "n": 2048,
+        "gain": 250,
+        "loss": 133,
+        "delta": 0.05712890625,
+        "ci95": [
+          0.03318164694900419,
+          0.08513907711121395
+        ],
+        "adjusted": 1.8648872872996157e-08
+      },
+      "last-stop_first-stop": {
+        "n": 2048,
+        "gain": 238,
+        "loss": 197,
+        "delta": 0.02001953125,
+        "ci95": [
+          -0.0015304489269210022,
+          0.045797111079336345
+        ],
+        "adjusted": 0.4400373493731023
+      },
+      "clear_last_last-stop": {
+        "n": 2048,
+        "gain": 75,
+        "loss": 88,
+        "delta": -0.00634765625,
+        "ci95": [
+          -0.02340991442952072,
+          0.008367062779946761
+        ]
+      },
+      "clear_last_day2-stop": {
+        "n": 2048,
+        "gain": 162,
+        "loss": 58,
+        "delta": 0.05078125,
+        "ci95": [
+          0.030747237461070498,
+          0.07466568951804169
+        ]
+      },
+      "last-stop_legacy-stop": {
+        "n": 2048,
+        "gain": 234,
+        "loss": 199,
+        "delta": 0.01708984375,
+        "ci95": [
+          -0.004745317360680347,
+          0.04254455916635739
+        ]
+      }
+    }
+  },
+  "read": {
+    "counts": {
+      "legacy-repeat": {
+        "wins": 169,
+        "changed": 0,
+        "public_n3": 2048
+      },
+      "legacy-stop": {
+        "wins": 427,
+        "changed": 2048,
+        "public_n3": 0
+      },
+      "first-repeat": {
+        "wins": 172,
+        "changed": 0,
+        "public_n3": 2048
+      },
+      "first-stop": {
+        "wins": 424,
+        "changed": 2048,
+        "public_n3": 0
+      },
+      "last-repeat": {
+        "wins": 278,
+        "changed": 0,
+        "public_n3": 2048
+      },
+      "last-stop": {
+        "wins": 465,
+        "changed": 2047,
+        "public_n3": 1
+      },
+      "day2-repeat": {
+        "wins": 0,
+        "changed": 0,
+        "public_n3": 2048
+      },
+      "day2-stop": {
+        "wins": 279,
+        "changed": 2048,
+        "public_n3": 0
+      },
+      "clear_last": {
+        "wins": 416,
+        "changed": 2047,
+        "public_n3": 1
+      }
+    },
+    "comparisons": {
+      "legacy-stop_legacy-repeat": {
+        "n": 2048,
+        "gain": 314,
+        "loss": 56,
+        "delta": 0.1259765625,
+        "ci95": [
+          0.09749135088242994,
+          0.15677007144588598
+        ],
+        "adjusted": 9.323937457001961e-44
+      },
+      "first-stop_day2-stop": {
+        "n": 2048,
+        "gain": 232,
+        "loss": 87,
+        "delta": 0.07080078125,
+        "ci95": [
+          0.04678127411462465,
+          0.09849575556777916
+        ],
+        "adjusted": 1.794319524717848e-15
+      },
+      "last-stop_day2-stop": {
+        "n": 2048,
+        "gain": 250,
+        "loss": 64,
+        "delta": 0.0908203125,
+        "ci95": [
+          0.06535587296042754,
+          0.11934467144231901
+        ],
+        "adjusted": 3.233475868060727e-26
+      },
+      "last-stop_first-stop": {
+        "n": 2048,
+        "gain": 238,
+        "loss": 197,
+        "delta": 0.02001953125,
+        "ci95": [
+          -0.0015304489269210022,
+          0.045797111079336345
+        ],
+        "adjusted": 0.4400373493731023
+      },
+      "clear_last_last-stop": {
+        "n": 2048,
+        "gain": 38,
+        "loss": 87,
+        "delta": -0.02392578125,
+        "ci95": [
+          -0.04229798005924405,
+          -0.009951137613315415
+        ]
+      },
+      "clear_last_day2-stop": {
+        "n": 2048,
+        "gain": 163,
+        "loss": 26,
+        "delta": 0.06689453125,
+        "ci95": [
+          0.046248352980158926,
+          0.09016582831990912
+        ]
+      },
+      "last-stop_legacy-stop": {
+        "n": 2048,
+        "gain": 234,
+        "loss": 196,
+        "delta": 0.0185546875,
+        "ci95": [
+          -0.003032459006534894,
+          0.04408905579171024
+        ]
+      }
+    }
+  }
+}

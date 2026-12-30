@@ -1,0 +1,96 @@
+{
+  "5510": {
+    "wins": 164,
+    "compare": 75,
+    "correct": 51,
+    "n": 117,
+    "above": 44,
+    "same": 26,
+    "exiled": 70,
+    "at_bound": 41
+  },
+  "6612": {
+    "wins": 109,
+    "n": 121,
+    "above": 54,
+    "same": 2,
+    "exiled": 56,
+    "at_bound": 34,
+    "compare": 76,
+    "correct": 62
+  },
+  "team": {
+    "counts": {
+      "n": 1024,
+      "a_hit": 332,
+      "b_hit": 847,
+      "distinct": 401,
+      "private_split": 755,
+      "private_quiet_b": 289,
+      "private_talk_b": 330,
+      "common_split": 201,
+      "common_quiet_b": 339,
+      "common_talk_b": 333
+    },
+    "wins": {
+      "a": 167,
+      "b": 117,
+      "private_quiet": 148,
+      "private_talk": 154,
+      "common_quiet": 140,
+      "common_talk": 150
+    },
+    "effects": {
+      "private_talk-private_quiet": {
+        "n": 1024,
+        "gain": 21,
+        "loss": 15,
+        "delta": 0.005859375,
+        "ci95": [
+          -0.010550647082618552,
+          0.026520392413288796
+        ]
+      },
+      "common_talk-common_quiet": {
+        "n": 1024,
+        "gain": 17,
+        "loss": 7,
+        "delta": 0.009765625,
+        "ci95": [
+          -0.0015797325414385025,
+          0.02921954082454593
+        ]
+      },
+      "common_quiet-private_quiet": {
+        "n": 1024,
+        "gain": 2,
+        "loss": 10,
+        "delta": -0.0078125,
+        "ci95": [
+          -0.0225714270348183,
+          -2.109618485193991e-05
+        ]
+      },
+      "common_talk-private_talk": {
+        "n": 1024,
+        "gain": 6,
+        "loss": 10,
+        "delta": -0.00390625,
+        "ci95": [
+          -0.020319868720226245,
+          0.008942070231526907
+        ]
+      },
+      "b-a": {
+        "n": 1024,
+        "gain": 42,
+        "loss": 92,
+        "delta": -0.048828125,
+        "ci95": [
+          -0.08562485254359203,
+          -0.02032090743527621
+        ]
+      }
+    }
+  }
+}

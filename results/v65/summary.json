@@ -1,0 +1,5973 @@
+{
+  "448": {
+    "openings": 2048,
+    "executions": 60137,
+    "arms": {
+      "chase-day2": {
+        "n": 2048,
+        "wins": 383,
+        "d1_claim": 0,
+        "live": 2040,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 2048,
+        "speech_signal": 689,
+        "vote_signal": 2016,
+        "public_nights": 5640
+      },
+      "chase-day2-full": {
+        "n": 2048,
+        "wins": 383,
+        "d1_claim": 0,
+        "live": 2040,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 1572,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 508,
+        "speech_signal": 0,
+        "vote_signal": 508,
+        "public_nights": 5640
+      },
+      "chase-day2-speech": {
+        "n": 2048,
+        "wins": 383,
+        "d1_claim": 0,
+        "live": 2040,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 2016,
+        "speech_signal": 0,
+        "vote_signal": 2016,
+        "public_nights": 5640
+      },
+      "chase-day3": {
+        "n": 2048,
+        "wins": 301,
+        "d1_claim": 0,
+        "live": 2040,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 2048,
+        "speech_signal": 689,
+        "vote_signal": 2016,
+        "public_nights": 4741
+      },
+      "chase-first": {
+        "n": 2048,
+        "wins": 409,
+        "d1_claim": 1372,
+        "live": 2044,
+        "exile_mafia": 1250,
+        "exile_police": 392,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1453,
+        "public": 1244,
+        "identified": 0,
+        "any_signal": 804,
+        "speech_signal": 323,
+        "vote_signal": 772,
+        "public_nights": 5920
+      },
+      "chase-guard": {
+        "n": 2048,
+        "wins": 350,
+        "d1_claim": 870,
+        "live": 2044,
+        "exile_mafia": 925,
+        "exile_police": 368,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1205,
+        "public": 770,
+        "identified": 0,
+        "any_signal": 1278,
+        "speech_signal": 338,
+        "vote_signal": 1246,
+        "public_nights": 5809
+      },
+      "chase-hit": {
+        "n": 2048,
+        "wins": 382,
+        "d1_claim": 488,
+        "live": 2007,
+        "exile_mafia": 826,
+        "exile_police": 468,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1011,
+        "public": 478,
+        "identified": 0,
+        "any_signal": 1570,
+        "speech_signal": 388,
+        "vote_signal": 1538,
+        "public_nights": 4110
+      },
+      "chase-hit-full": {
+        "n": 2048,
+        "wins": 382,
+        "d1_claim": 488,
+        "live": 2007,
+        "exile_mafia": 813,
+        "exile_police": 469,
+        "compare": 0,
+        "edited": 1319,
+        "n2": 2048,
+        "n2_hit": 1011,
+        "public": 478,
+        "identified": 0,
+        "any_signal": 420,
+        "speech_signal": 0,
+        "vote_signal": 420,
+        "public_nights": 4116
+      },
+      "chase-hit-speech": {
+        "n": 2048,
+        "wins": 382,
+        "d1_claim": 488,
+        "live": 2007,
+        "exile_mafia": 826,
+        "exile_police": 468,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1011,
+        "public": 478,
+        "identified": 0,
+        "any_signal": 1538,
+        "speech_signal": 0,
+        "vote_signal": 1538,
+        "public_nights": 4110
+      },
+      "chase-hit1": {
+        "n": 2048,
+        "wins": 346,
+        "d1_claim": 488,
+        "live": 2040,
+        "exile_mafia": 826,
+        "exile_police": 468,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1011,
+        "public": 478,
+        "identified": 0,
+        "any_signal": 1570,
+        "speech_signal": 388,
+        "vote_signal": 1538,
+        "public_nights": 5805
+      },
+      "chase-last": {
+        "n": 2048,
+        "wins": 437,
+        "d1_claim": 1372,
+        "live": 2044,
+        "exile_mafia": 1170,
+        "exile_police": 381,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1313,
+        "public": 1017,
+        "identified": 0,
+        "any_signal": 1031,
+        "speech_signal": 373,
+        "vote_signal": 999,
+        "public_nights": 5833
+      },
+      "chase-legacy": {
+        "n": 2048,
+        "wins": 239,
+        "d1_claim": 1313,
+        "live": 2048,
+        "exile_mafia": 1207,
+        "exile_police": 374,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1413,
+        "public": 1177,
+        "identified": 0,
+        "any_signal": 871,
+        "speech_signal": 313,
+        "vote_signal": 847,
+        "public_nights": 6564
+      },
+      "chase-never": {
+        "n": 2048,
+        "wins": 50,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 2048,
+        "speech_signal": 689,
+        "vote_signal": 2016,
+        "public_nights": 0
+      },
+      "chase-never-full": {
+        "n": 2048,
+        "wins": 50,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 1572,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 508,
+        "speech_signal": 0,
+        "vote_signal": 508,
+        "public_nights": 0
+      },
+      "chase-never-speech": {
+        "n": 2048,
+        "wins": 50,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 2016,
+        "speech_signal": 0,
+        "vote_signal": 2016,
+        "public_nights": 0
+      },
+      "chase-reply": {
+        "n": 2048,
+        "wins": 62,
+        "d1_claim": 1290,
+        "live": 1309,
+        "exile_mafia": 1089,
+        "exile_police": 441,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1413,
+        "public": 1120,
+        "identified": 0,
+        "any_signal": 928,
+        "speech_signal": 370,
+        "vote_signal": 896,
+        "public_nights": 1183
+      },
+      "chase-urgent": {
+        "n": 2048,
+        "wins": 372,
+        "d1_claim": 870,
+        "live": 2020,
+        "exile_mafia": 925,
+        "exile_police": 368,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1205,
+        "public": 770,
+        "identified": 0,
+        "any_signal": 1278,
+        "speech_signal": 338,
+        "vote_signal": 1246,
+        "public_nights": 4175
+      },
+      "natural-day2": {
+        "n": 2048,
+        "wins": 383,
+        "d1_claim": 0,
+        "live": 2040,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 702,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 2048,
+        "speech_signal": 689,
+        "vote_signal": 2016,
+        "public_nights": 5640
+      },
+      "natural-hit": {
+        "n": 2048,
+        "wins": 382,
+        "d1_claim": 488,
+        "live": 2007,
+        "exile_mafia": 827,
+        "exile_police": 468,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1011,
+        "public": 478,
+        "identified": 0,
+        "any_signal": 1570,
+        "speech_signal": 388,
+        "vote_signal": 1538,
+        "public_nights": 4110
+      },
+      "natural-legacy": {
+        "n": 2048,
+        "wins": 240,
+        "d1_claim": 1313,
+        "live": 2048,
+        "exile_mafia": 1208,
+        "exile_police": 374,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 1413,
+        "public": 1177,
+        "identified": 0,
+        "any_signal": 871,
+        "speech_signal": 313,
+        "vote_signal": 847,
+        "public_nights": 6563
+      },
+      "position": {
+        "n": 2048,
+        "wins": 502,
+        "d1_claim": 1313,
+        "live": 2048,
+        "exile_mafia": 1207,
+        "exile_police": 374,
+        "compare": 467,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 745
+      },
+      "read-day2": {
+        "n": 2048,
+        "wins": 262,
+        "d1_claim": 0,
+        "live": 2036,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 0,
+        "identified": 2048,
+        "any_signal": 2048,
+        "speech_signal": 689,
+        "vote_signal": 2016,
+        "public_nights": 3976
+      },
+      "read-day2-full": {
+        "n": 2048,
+        "wins": 383,
+        "d1_claim": 0,
+        "live": 2038,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 1572,
+        "n2": 2048,
+        "n2_hit": 1061,
+        "public": 0,
+        "identified": 508,
+        "any_signal": 508,
+        "speech_signal": 0,
+        "vote_signal": 508,
+        "public_nights": 5180
+      },
+      "read-day2-speech": {
+        "n": 2048,
+        "wins": 265,
+        "d1_claim": 0,
+        "live": 2036,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2022,
+        "public": 0,
+        "identified": 2016,
+        "any_signal": 2016,
+        "speech_signal": 0,
+        "vote_signal": 2016,
+        "public_nights": 4005
+      },
+      "read-day3": {
+        "n": 2048,
+        "wins": 262,
+        "d1_claim": 0,
+        "live": 2036,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 0,
+        "identified": 2048,
+        "any_signal": 2048,
+        "speech_signal": 689,
+        "vote_signal": 2016,
+        "public_nights": 3976
+      },
+      "read-first": {
+        "n": 2048,
+        "wins": 393,
+        "d1_claim": 1372,
+        "live": 2040,
+        "exile_mafia": 1250,
+        "exile_police": 392,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 1244,
+        "identified": 804,
+        "any_signal": 804,
+        "speech_signal": 323,
+        "vote_signal": 772,
+        "public_nights": 5215
+      },
+      "read-guard": {
+        "n": 2048,
+        "wins": 286,
+        "d1_claim": 870,
+        "live": 2040,
+        "exile_mafia": 925,
+        "exile_police": 368,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 770,
+        "identified": 1278,
+        "any_signal": 1278,
+        "speech_signal": 338,
+        "vote_signal": 1246,
+        "public_nights": 4780
+      },
+      "read-hit": {
+        "n": 2048,
+        "wins": 294,
+        "d1_claim": 488,
+        "live": 1913,
+        "exile_mafia": 826,
+        "exile_police": 468,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 478,
+        "identified": 1570,
+        "any_signal": 1570,
+        "speech_signal": 388,
+        "vote_signal": 1538,
+        "public_nights": 3221
+      },
+      "read-hit-full": {
+        "n": 2048,
+        "wins": 373,
+        "d1_claim": 488,
+        "live": 1978,
+        "exile_mafia": 813,
+        "exile_police": 469,
+        "compare": 0,
+        "edited": 1319,
+        "n2": 2048,
+        "n2_hit": 1302,
+        "public": 478,
+        "identified": 420,
+        "any_signal": 420,
+        "speech_signal": 0,
+        "vote_signal": 420,
+        "public_nights": 3833
+      },
+      "read-hit-speech": {
+        "n": 2048,
+        "wins": 298,
+        "d1_claim": 488,
+        "live": 1915,
+        "exile_mafia": 826,
+        "exile_police": 468,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2022,
+        "public": 478,
+        "identified": 1538,
+        "any_signal": 1538,
+        "speech_signal": 0,
+        "vote_signal": 1538,
+        "public_nights": 3235
+      },
+      "read-hit1": {
+        "n": 2048,
+        "wins": 282,
+        "d1_claim": 488,
+        "live": 2036,
+        "exile_mafia": 826,
+        "exile_police": 468,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 478,
+        "identified": 1570,
+        "any_signal": 1570,
+        "speech_signal": 388,
+        "vote_signal": 1538,
+        "public_nights": 4495
+      },
+      "read-last": {
+        "n": 2048,
+        "wins": 421,
+        "d1_claim": 1372,
+        "live": 2040,
+        "exile_mafia": 1170,
+        "exile_police": 381,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 1017,
+        "identified": 1031,
+        "any_signal": 1031,
+        "speech_signal": 373,
+        "vote_signal": 999,
+        "public_nights": 4913
+      },
+      "read-legacy": {
+        "n": 2048,
+        "wins": 162,
+        "d1_claim": 1313,
+        "live": 2048,
+        "exile_mafia": 1207,
+        "exile_police": 374,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 1177,
+        "identified": 871,
+        "any_signal": 871,
+        "speech_signal": 313,
+        "vote_signal": 847,
+        "public_nights": 6049
+      },
+      "read-never": {
+        "n": 2048,
+        "wins": 30,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 0,
+        "identified": 2048,
+        "any_signal": 2048,
+        "speech_signal": 689,
+        "vote_signal": 2016,
+        "public_nights": 0
+      },
+      "read-never-full": {
+        "n": 2048,
+        "wins": 49,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 1572,
+        "n2": 2048,
+        "n2_hit": 1061,
+        "public": 0,
+        "identified": 508,
+        "any_signal": 508,
+        "speech_signal": 0,
+        "vote_signal": 508,
+        "public_nights": 0
+      },
+      "read-never-speech": {
+        "n": 2048,
+        "wins": 31,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 469,
+        "exile_police": 506,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2022,
+        "public": 0,
+        "identified": 2016,
+        "any_signal": 2016,
+        "speech_signal": 0,
+        "vote_signal": 2016,
+        "public_nights": 0
+      },
+      "read-reply": {
+        "n": 2048,
+        "wins": 56,
+        "d1_claim": 1290,
+        "live": 1290,
+        "exile_mafia": 1089,
+        "exile_police": 441,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 1120,
+        "identified": 928,
+        "any_signal": 928,
+        "speech_signal": 370,
+        "vote_signal": 896,
+        "public_nights": 1155
+      },
+      "read-urgent": {
+        "n": 2048,
+        "wins": 293,
+        "d1_claim": 870,
+        "live": 1950,
+        "exile_mafia": 925,
+        "exile_police": 368,
+        "compare": 0,
+        "edited": 0,
+        "n2": 2048,
+        "n2_hit": 2048,
+        "public": 770,
+        "identified": 1278,
+        "any_signal": 1278,
+        "speech_signal": 338,
+        "vote_signal": 1246,
+        "public_nights": 3497
+      }
+    },
+    "primary": {
+      "chase-first": {
+        "n": 2048,
+        "gain": 238,
+        "loss": 68,
+        "delta": 0.0830078125,
+        "ci95": [
+          0.05825385711499768,
+          0.11102554271812849
+        ],
+        "p": 2.9072970821633375e-23,
+        "bonferroni": 5.814594164326675e-22,
+        "examples": [
+          291000001,
+          291000044
+        ],
+        "exit_changes": 72
+      },
+      "chase-last": {
+        "n": 2048,
+        "gain": 311,
+        "loss": 113,
+        "delta": 0.0966796875,
+        "ci95": [
+          0.06881164692349723,
+          0.12791386979151476
+        ],
+        "p": 1.8033261432802636e-22,
+        "bonferroni": 3.6066522865605275e-21,
+        "examples": [
+          291000001,
+          291000044
+        ],
+        "exit_changes": 292
+      },
+      "chase-day2": {
+        "n": 2048,
+        "gain": 224,
+        "loss": 80,
+        "delta": 0.0703125,
+        "ci95": [
+          0.04662280990329623,
+          0.09763655592796044
+        ],
+        "p": 6.061344712370122e-17,
+        "bonferroni": 1.2122689424740243e-15,
+        "examples": [
+          291000001,
+          291000044
+        ],
+        "exit_changes": 860
+      },
+      "chase-day3": {
+        "n": 2048,
+        "gain": 234,
+        "loss": 172,
+        "delta": 0.0302734375,
+        "ci95": [
+          0.008561727181263926,
+          0.056433067565351075
+        ],
+        "p": 0.002425420439361638,
+        "bonferroni": 0.04850840878723276,
+        "examples": [
+          291000004,
+          291000013
+        ],
+        "exit_changes": 860
+      },
+      "chase-never": {
+        "n": 2048,
+        "gain": 44,
+        "loss": 233,
+        "delta": -0.09228515625,
+        "ci95": [
+          -0.11962900030681432,
+          -0.06759573739998052
+        ],
+        "p": 3.0374931763379036e-32,
+        "bonferroni": 6.074986352675807e-31,
+        "examples": [
+          291000122,
+          291000013
+        ],
+        "exit_changes": 860
+      },
+      "chase-hit": {
+        "n": 2048,
+        "gain": 301,
+        "loss": 158,
+        "delta": 0.06982421875,
+        "ci95": [
+          0.043443406676541084,
+          0.10008014472900419
+        ],
+        "p": 2.364641739050508e-11,
+        "bonferroni": 4.729283478101016e-10,
+        "examples": [
+          291000007,
+          291000020
+        ],
+        "exit_changes": 555
+      },
+      "chase-reply": {
+        "n": 2048,
+        "gain": 47,
+        "loss": 224,
+        "delta": -0.08642578125,
+        "ci95": [
+          -0.11347591059366212,
+          -0.06221970595065081
+        ],
+        "p": 8.295635098078387e-29,
+        "bonferroni": 1.6591270196156772e-27,
+        "examples": [
+          291000046,
+          291000013
+        ],
+        "exit_changes": 335
+      },
+      "chase-urgent": {
+        "n": 2048,
+        "gain": 291,
+        "loss": 158,
+        "delta": 0.06494140625,
+        "ci95": [
+          0.0391365877855772,
+          0.09469432307695264
+        ],
+        "p": 3.505293633628235e-10,
+        "bonferroni": 7.01058726725647e-09,
+        "examples": [
+          291000007,
+          291000020
+        ],
+        "exit_changes": 430
+      },
+      "chase-hit1": {
+        "n": 2048,
+        "gain": 196,
+        "loss": 89,
+        "delta": 0.05224609375,
+        "ci95": [
+          0.030666840364727506,
+          0.07787885584097395
+        ],
+        "p": 2.1083189402436712e-10,
+        "bonferroni": 4.216637880487342e-09,
+        "examples": [
+          291000001,
+          291000044
+        ],
+        "exit_changes": 555
+      },
+      "chase-guard": {
+        "n": 2048,
+        "gain": 200,
+        "loss": 89,
+        "delta": 0.05419921875,
+        "ci95": [
+          0.03233615364634229,
+          0.0800761312186805
+        ],
+        "p": 5.7095900598180203e-11,
+        "bonferroni": 1.141918011963604e-09,
+        "examples": [
+          291000001,
+          291000044
+        ],
+        "exit_changes": 430
+      },
+      "read-first": {
+        "n": 2048,
+        "gain": 290,
+        "loss": 59,
+        "delta": 0.11279296875,
+        "ci95": [
+          0.08533840212198725,
+          0.14283036273711366
+        ],
+        "p": 9.222605159846184e-38,
+        "bonferroni": 1.8445210319692367e-36,
+        "examples": [
+          291000000,
+          291000044
+        ],
+        "exit_changes": 72
+      },
+      "read-last": {
+        "n": 2048,
+        "gain": 364,
+        "loss": 105,
+        "delta": 0.12646484375,
+        "ci95": [
+          0.0960514398845994,
+          0.15973854163335688
+        ],
+        "p": 1.67377477501603e-34,
+        "bonferroni": 3.34754955003206e-33,
+        "examples": [
+          291000000,
+          291000044
+        ],
+        "exit_changes": 292
+      },
+      "read-day2": {
+        "n": 2048,
+        "gain": 213,
+        "loss": 113,
+        "delta": 0.048828125,
+        "ci95": [
+          0.026785273801227968,
+          0.07505621157361388
+        ],
+        "p": 3.2899027614188806e-08,
+        "bonferroni": 6.579805522837761e-07,
+        "examples": [
+          291000000,
+          291000044
+        ],
+        "exit_changes": 860
+      },
+      "read-day3": {
+        "n": 2048,
+        "gain": 213,
+        "loss": 113,
+        "delta": 0.048828125,
+        "ci95": [
+          0.026785273801227968,
+          0.07505621157361388
+        ],
+        "p": 3.2899027614188806e-08,
+        "bonferroni": 6.579805522837761e-07,
+        "examples": [
+          291000000,
+          291000044
+        ],
+        "exit_changes": 860
+      },
+      "read-never": {
+        "n": 2048,
+        "gain": 27,
+        "loss": 159,
+        "delta": -0.064453125,
+        "ci95": [
+          -0.08758156135362545,
+          -0.04405855536788752
+        ],
+        "p": 5.8522530193474736e-24,
+        "bonferroni": 1.1704506038694948e-22,
+        "examples": [
+          291000046,
+          291000044
+        ],
+        "exit_changes": 860
+      },
+      "read-hit": {
+        "n": 2048,
+        "gain": 243,
+        "loss": 111,
+        "delta": 0.064453125,
+        "ci95": [
+          0.04035466059838009,
+          0.0924524508320809
+        ],
+        "p": 1.860974356938213e-12,
+        "bonferroni": 3.7219487138764255e-11,
+        "examples": [
+          291000000,
+          291000051
+        ],
+        "exit_changes": 555
+      },
+      "read-reply": {
+        "n": 2048,
+        "gain": 44,
+        "loss": 150,
+        "delta": -0.0517578125,
+        "ci95": [
+          -0.07488243344668634,
+          -0.032234935813991984
+        ],
+        "p": 9.791212508603908e-15,
+        "bonferroni": 1.9582425017207815e-13,
+        "examples": [
+          291000046,
+          291000044
+        ],
+        "exit_changes": 335
+      },
+      "read-urgent": {
+        "n": 2048,
+        "gain": 242,
+        "loss": 111,
+        "delta": 0.06396484375,
+        "ci95": [
+          0.03992926309837142,
+          0.09190991278132718
+        ],
+        "p": 2.5633484661682297e-12,
+        "bonferroni": 5.1266969323364595e-11,
+        "examples": [
+          291000000,
+          291000051
+        ],
+        "exit_changes": 430
+      },
+      "read-hit1": {
+        "n": 2048,
+        "gain": 215,
+        "loss": 95,
+        "delta": 0.05859375,
+        "ci95": [
+          0.03587524828302179,
+          0.08526564072827013
+        ],
+        "p": 7.669224257648413e-12,
+        "bonferroni": 1.5338448515296825e-10,
+        "examples": [
+          291000000,
+          291000044
+        ],
+        "exit_changes": 555
+      },
+      "read-guard": {
+        "n": 2048,
+        "gain": 219,
+        "loss": 95,
+        "delta": 0.060546875,
+        "ci95": [
+          0.03756181912284707,
+          0.087447724682587
+        ],
+        "p": 2.0151305419378935e-12,
+        "bonferroni": 4.030261083875787e-11,
+        "examples": [
+          291000000,
+          291000044
+        ],
+        "exit_changes": 430
+      }
+    },
+    "secondary": {
+      "chase-first-day2": {
+        "n": 2048,
+        "gain": 140,
+        "loss": 114,
+        "delta": 0.0126953125,
+        "ci95": [
+          -0.004370725368696392,
+          0.03345530946343086
+        ],
+        "examples": [
+          291000012,
+          291000074
+        ],
+        "exit_changes": 920
+      },
+      "chase-day2-speech": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-day2-full": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-hit-speech": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-hit-full": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 13
+      },
+      "chase-never-speech": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-never-full": {
+        "n": 2048,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0025837254475386488,
+          0.0025837254475386488
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-first-day2": {
+        "n": 2048,
+        "gain": 217,
+        "loss": 86,
+        "delta": 0.06396484375,
+        "ci95": [
+          0.04086800770684934,
+          0.09086388590072997
+        ],
+        "examples": [
+          291000004,
+          291000053
+        ],
+        "exit_changes": 920
+      },
+      "read-day2-speech": {
+        "n": 2048,
+        "gain": 3,
+        "loss": 0,
+        "delta": 0.00146484375,
+        "ci95": [
+          -0.002445420936127646,
+          0.005349667012405879
+        ],
+        "examples": [
+          291001105,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-day2-full": {
+        "n": 2048,
+        "gain": 211,
+        "loss": 90,
+        "delta": 0.05908203125,
+        "ci95": [
+          0.03649101409526951,
+          0.08559403199913677
+        ],
+        "examples": [
+          291000004,
+          291000000
+        ],
+        "exit_changes": 0
+      },
+      "read-hit-speech": {
+        "n": 2048,
+        "gain": 4,
+        "loss": 0,
+        "delta": 0.001953125,
+        "ci95": [
+          -0.0015211285667409268,
+          0.006136567544487828
+        ],
+        "examples": [
+          291000556,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-hit-full": {
+        "n": 2048,
+        "gain": 143,
+        "loss": 64,
+        "delta": 0.03857421875,
+        "ci95": [
+          0.020280432640651665,
+          0.06108819419881698
+        ],
+        "examples": [
+          291000007,
+          291000000
+        ],
+        "exit_changes": 13
+      },
+      "read-never-speech": {
+        "n": 2048,
+        "gain": 1,
+        "loss": 0,
+        "delta": 0.00048828125,
+        "ci95": [
+          -0.0034774107149837174,
+          0.003622302828108039
+        ],
+        "examples": [
+          291001010,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-never-full": {
+        "n": 2048,
+        "gain": 39,
+        "loss": 20,
+        "delta": 0.00927734375,
+        "ci95": [
+          0.0008034734588584961,
+          0.02256331057852374
+        ],
+        "examples": [
+          291000060,
+          291000046
+        ],
+        "exit_changes": 0
+      }
+    },
+    "subgroups": {
+      "chase": {
+        "clear-none": {
+          "first": {
+            "n": 638,
+            "wins": 173,
+            "d1_claim": 638,
+            "live": 638,
+            "exile_mafia": 361,
+            "exile_police": 186,
+            "compare": 0,
+            "edited": 0,
+            "n2": 638,
+            "n2_hit": 581,
+            "public": 579,
+            "identified": 0,
+            "any_signal": 59,
+            "speech_signal": 38,
+            "vote_signal": 59,
+            "public_nights": 1927
+          },
+          "delay": {
+            "n": 638,
+            "wins": 108,
+            "d1_claim": 0,
+            "live": 634,
+            "exile_mafia": 0,
+            "exile_police": 254,
+            "compare": 0,
+            "edited": 0,
+            "n2": 638,
+            "n2_hit": 281,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 638,
+            "speech_signal": 93,
+            "vote_signal": 638,
+            "public_nights": 1780
+          },
+          "effect": {
+            "n": 638,
+            "gain": 99,
+            "loss": 34,
+            "delta": 0.10188087774294671,
+            "ci95": [
+              0.05312480584232528,
+              0.16129159063469756
+            ],
+            "examples": [
+              291000012,
+              291000074
+            ],
+            "exit_changes": 420
+          }
+        },
+        "clear-other": {
+          "first": {
+            "n": 118,
+            "wins": 20,
+            "d1_claim": 118,
+            "live": 118,
+            "exile_mafia": 36,
+            "exile_police": 19,
+            "compare": 0,
+            "edited": 0,
+            "n2": 118,
+            "n2_hit": 105,
+            "public": 99,
+            "identified": 0,
+            "any_signal": 19,
+            "speech_signal": 6,
+            "vote_signal": 19,
+            "public_nights": 401
+          },
+          "delay": {
+            "n": 118,
+            "wins": 22,
+            "d1_claim": 0,
+            "live": 118,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 118,
+            "n2_hit": 28,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 118,
+            "speech_signal": 8,
+            "vote_signal": 118,
+            "public_nights": 407
+          },
+          "effect": {
+            "n": 118,
+            "gain": 10,
+            "loss": 12,
+            "delta": -0.01694915254237288,
+            "ci95": [
+              -0.1557751804991263,
+              0.11017898556653007
+            ],
+            "examples": [
+              291000078,
+              291000284
+            ],
+            "exit_changes": 66
+          }
+        },
+        "clear-threat": {
+          "first": {
+            "n": 128,
+            "wins": 0,
+            "d1_claim": 128,
+            "live": 128,
+            "exile_mafia": 27,
+            "exile_police": 101,
+            "compare": 0,
+            "edited": 0,
+            "n2": 128,
+            "n2_hit": 97,
+            "public": 88,
+            "identified": 0,
+            "any_signal": 40,
+            "speech_signal": 40,
+            "vote_signal": 40,
+            "public_nights": 313
+          },
+          "delay": {
+            "n": 128,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 128,
+            "exile_mafia": 0,
+            "exile_police": 128,
+            "compare": 0,
+            "edited": 0,
+            "n2": 128,
+            "n2_hit": 32,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 128,
+            "speech_signal": 48,
+            "vote_signal": 128,
+            "public_nights": 339
+          },
+          "effect": {
+            "n": 128,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.04054810897953358,
+              0.04054810897953358
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 67
+          }
+        },
+        "dead": {
+          "first": {
+            "n": 676,
+            "wins": 71,
+            "d1_claim": 0,
+            "live": 672,
+            "exile_mafia": 469,
+            "exile_police": 26,
+            "compare": 0,
+            "edited": 0,
+            "n2": 676,
+            "n2_hit": 188,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 676,
+            "speech_signal": 229,
+            "vote_signal": 644,
+            "public_nights": 1681
+          },
+          "delay": {
+            "n": 676,
+            "wins": 71,
+            "d1_claim": 0,
+            "live": 672,
+            "exile_mafia": 469,
+            "exile_police": 26,
+            "compare": 0,
+            "edited": 0,
+            "n2": 676,
+            "n2_hit": 188,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 676,
+            "speech_signal": 229,
+            "vote_signal": 644,
+            "public_nights": 1681
+          },
+          "effect": {
+            "n": 676,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.007807112528915397,
+              0.007807112528915397
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 0
+          }
+        },
+        "hit-none": {
+          "first": {
+            "n": 402,
+            "wins": 135,
+            "d1_claim": 402,
+            "live": 402,
+            "exile_mafia": 303,
+            "exile_police": 35,
+            "compare": 0,
+            "edited": 0,
+            "n2": 402,
+            "n2_hit": 398,
+            "public": 398,
+            "identified": 0,
+            "any_signal": 4,
+            "speech_signal": 4,
+            "vote_signal": 4,
+            "public_nights": 1319
+          },
+          "delay": {
+            "n": 402,
+            "wins": 162,
+            "d1_claim": 0,
+            "live": 402,
+            "exile_mafia": 0,
+            "exile_police": 75,
+            "compare": 0,
+            "edited": 0,
+            "n2": 402,
+            "n2_hit": 144,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 402,
+            "speech_signal": 271,
+            "vote_signal": 402,
+            "public_nights": 1175
+          },
+          "effect": {
+            "n": 402,
+            "gain": 31,
+            "loss": 58,
+            "delta": -0.06716417910447761,
+            "ci95": [
+              -0.14167733662719145,
+              -0.013064816411892033
+            ],
+            "examples": [
+              291000153,
+              291000097
+            ],
+            "exit_changes": 307
+          }
+        },
+        "hit-other": {
+          "first": {
+            "n": 63,
+            "wins": 10,
+            "d1_claim": 63,
+            "live": 63,
+            "exile_mafia": 52,
+            "exile_police": 4,
+            "compare": 0,
+            "edited": 0,
+            "n2": 63,
+            "n2_hit": 62,
+            "public": 59,
+            "identified": 0,
+            "any_signal": 4,
+            "speech_signal": 4,
+            "vote_signal": 4,
+            "public_nights": 214
+          },
+          "delay": {
+            "n": 63,
+            "wins": 20,
+            "d1_claim": 0,
+            "live": 63,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 63,
+            "n2_hit": 28,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 63,
+            "speech_signal": 17,
+            "vote_signal": 63,
+            "public_nights": 190
+          },
+          "effect": {
+            "n": 63,
+            "gain": 0,
+            "loss": 10,
+            "delta": -0.15873015873015872,
+            "ci95": [
+              -0.30958626175572534,
+              -0.021733336556885592
+            ],
+            "examples": [
+              null,
+              291000154
+            ],
+            "exit_changes": 56
+          }
+        },
+        "hit-threat": {
+          "first": {
+            "n": 23,
+            "wins": 0,
+            "d1_claim": 23,
+            "live": 23,
+            "exile_mafia": 2,
+            "exile_police": 21,
+            "compare": 0,
+            "edited": 0,
+            "n2": 23,
+            "n2_hit": 22,
+            "public": 21,
+            "identified": 0,
+            "any_signal": 2,
+            "speech_signal": 2,
+            "vote_signal": 2,
+            "public_nights": 65
+          },
+          "delay": {
+            "n": 23,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 23,
+            "exile_mafia": 0,
+            "exile_police": 23,
+            "compare": 0,
+            "edited": 0,
+            "n2": 23,
+            "n2_hit": 1,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 23,
+            "speech_signal": 23,
+            "vote_signal": 23,
+            "public_nights": 68
+          },
+          "effect": {
+            "n": 23,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.20575366847343735,
+              0.20575366847343735
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 4
+          }
+        }
+      },
+      "read": {
+        "clear-none": {
+          "first": {
+            "n": 638,
+            "wins": 173,
+            "d1_claim": 638,
+            "live": 638,
+            "exile_mafia": 361,
+            "exile_police": 186,
+            "compare": 0,
+            "edited": 0,
+            "n2": 638,
+            "n2_hit": 638,
+            "public": 579,
+            "identified": 59,
+            "any_signal": 59,
+            "speech_signal": 38,
+            "vote_signal": 59,
+            "public_nights": 1851
+          },
+          "delay": {
+            "n": 638,
+            "wins": 63,
+            "d1_claim": 0,
+            "live": 634,
+            "exile_mafia": 0,
+            "exile_police": 254,
+            "compare": 0,
+            "edited": 0,
+            "n2": 638,
+            "n2_hit": 638,
+            "public": 0,
+            "identified": 638,
+            "any_signal": 638,
+            "speech_signal": 93,
+            "vote_signal": 638,
+            "public_nights": 1326
+          },
+          "effect": {
+            "n": 638,
+            "gain": 135,
+            "loss": 25,
+            "delta": 0.1724137931034483,
+            "ci95": [
+              0.1142277101637522,
+              0.23706890120723395
+            ],
+            "examples": [
+              291000004,
+              291000074
+            ],
+            "exit_changes": 420
+          }
+        },
+        "clear-other": {
+          "first": {
+            "n": 118,
+            "wins": 20,
+            "d1_claim": 118,
+            "live": 118,
+            "exile_mafia": 36,
+            "exile_police": 19,
+            "compare": 0,
+            "edited": 0,
+            "n2": 118,
+            "n2_hit": 118,
+            "public": 99,
+            "identified": 19,
+            "any_signal": 19,
+            "speech_signal": 6,
+            "vote_signal": 19,
+            "public_nights": 390
+          },
+          "delay": {
+            "n": 118,
+            "wins": 19,
+            "d1_claim": 0,
+            "live": 118,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 118,
+            "n2_hit": 118,
+            "public": 0,
+            "identified": 118,
+            "any_signal": 118,
+            "speech_signal": 8,
+            "vote_signal": 118,
+            "public_nights": 282
+          },
+          "effect": {
+            "n": 118,
+            "gain": 14,
+            "loss": 13,
+            "delta": 0.00847457627118644,
+            "ci95": [
+              -0.12914721608360877,
+              0.15141161606228845
+            ],
+            "examples": [
+              291000078,
+              291000070
+            ],
+            "exit_changes": 66
+          }
+        },
+        "clear-threat": {
+          "first": {
+            "n": 128,
+            "wins": 0,
+            "d1_claim": 128,
+            "live": 128,
+            "exile_mafia": 27,
+            "exile_police": 101,
+            "compare": 0,
+            "edited": 0,
+            "n2": 128,
+            "n2_hit": 128,
+            "public": 88,
+            "identified": 40,
+            "any_signal": 40,
+            "speech_signal": 40,
+            "vote_signal": 40,
+            "public_nights": 296
+          },
+          "delay": {
+            "n": 128,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 128,
+            "exile_mafia": 0,
+            "exile_police": 128,
+            "compare": 0,
+            "edited": 0,
+            "n2": 128,
+            "n2_hit": 128,
+            "public": 0,
+            "identified": 128,
+            "any_signal": 128,
+            "speech_signal": 48,
+            "vote_signal": 128,
+            "public_nights": 209
+          },
+          "effect": {
+            "n": 128,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.04054810897953358,
+              0.04054810897953358
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 67
+          }
+        },
+        "dead": {
+          "first": {
+            "n": 676,
+            "wins": 55,
+            "d1_claim": 0,
+            "live": 668,
+            "exile_mafia": 469,
+            "exile_police": 26,
+            "compare": 0,
+            "edited": 0,
+            "n2": 676,
+            "n2_hit": 676,
+            "public": 0,
+            "identified": 676,
+            "any_signal": 676,
+            "speech_signal": 229,
+            "vote_signal": 644,
+            "public_nights": 1082
+          },
+          "delay": {
+            "n": 676,
+            "wins": 55,
+            "d1_claim": 0,
+            "live": 668,
+            "exile_mafia": 469,
+            "exile_police": 26,
+            "compare": 0,
+            "edited": 0,
+            "n2": 676,
+            "n2_hit": 676,
+            "public": 0,
+            "identified": 676,
+            "any_signal": 676,
+            "speech_signal": 229,
+            "vote_signal": 644,
+            "public_nights": 1082
+          },
+          "effect": {
+            "n": 676,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.007807112528915397,
+              0.007807112528915397
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 0
+          }
+        },
+        "hit-none": {
+          "first": {
+            "n": 402,
+            "wins": 135,
+            "d1_claim": 402,
+            "live": 402,
+            "exile_mafia": 303,
+            "exile_police": 35,
+            "compare": 0,
+            "edited": 0,
+            "n2": 402,
+            "n2_hit": 402,
+            "public": 398,
+            "identified": 4,
+            "any_signal": 4,
+            "speech_signal": 4,
+            "vote_signal": 4,
+            "public_nights": 1317
+          },
+          "delay": {
+            "n": 402,
+            "wins": 111,
+            "d1_claim": 0,
+            "live": 402,
+            "exile_mafia": 0,
+            "exile_police": 75,
+            "compare": 0,
+            "edited": 0,
+            "n2": 402,
+            "n2_hit": 402,
+            "public": 0,
+            "identified": 402,
+            "any_signal": 402,
+            "speech_signal": 271,
+            "vote_signal": 402,
+            "public_nights": 888
+          },
+          "effect": {
+            "n": 402,
+            "gain": 66,
+            "loss": 42,
+            "delta": 0.05970149253731343,
+            "ci95": [
+              0.003420170725577443,
+              0.1366610733035395
+            ],
+            "examples": [
+              291000101,
+              291000053
+            ],
+            "exit_changes": 307
+          }
+        },
+        "hit-other": {
+          "first": {
+            "n": 63,
+            "wins": 10,
+            "d1_claim": 63,
+            "live": 63,
+            "exile_mafia": 52,
+            "exile_police": 4,
+            "compare": 0,
+            "edited": 0,
+            "n2": 63,
+            "n2_hit": 63,
+            "public": 59,
+            "identified": 4,
+            "any_signal": 4,
+            "speech_signal": 4,
+            "vote_signal": 4,
+            "public_nights": 213
+          },
+          "delay": {
+            "n": 63,
+            "wins": 14,
+            "d1_claim": 0,
+            "live": 63,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 63,
+            "n2_hit": 63,
+            "public": 0,
+            "identified": 63,
+            "any_signal": 63,
+            "speech_signal": 17,
+            "vote_signal": 63,
+            "public_nights": 146
+          },
+          "effect": {
+            "n": 63,
+            "gain": 2,
+            "loss": 6,
+            "delta": -0.06349206349206349,
+            "ci95": [
+              -0.2554406761531632,
+              0.08966047417303295
+            ],
+            "examples": [
+              291000303,
+              291000351
+            ],
+            "exit_changes": 56
+          }
+        },
+        "hit-threat": {
+          "first": {
+            "n": 23,
+            "wins": 0,
+            "d1_claim": 23,
+            "live": 23,
+            "exile_mafia": 2,
+            "exile_police": 21,
+            "compare": 0,
+            "edited": 0,
+            "n2": 23,
+            "n2_hit": 23,
+            "public": 21,
+            "identified": 2,
+            "any_signal": 2,
+            "speech_signal": 2,
+            "vote_signal": 2,
+            "public_nights": 66
+          },
+          "delay": {
+            "n": 23,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 23,
+            "exile_mafia": 0,
+            "exile_police": 23,
+            "compare": 0,
+            "edited": 0,
+            "n2": 23,
+            "n2_hit": 23,
+            "public": 0,
+            "identified": 23,
+            "any_signal": 23,
+            "speech_signal": 23,
+            "vote_signal": 23,
+            "public_nights": 43
+          },
+          "effect": {
+            "n": 23,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.20575366847343735,
+              0.20575366847343735
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 4
+          }
+        }
+      }
+    },
+    "mixtures": {
+      "chase": [
+        {
+          "p": 0,
+          "observed": 383,
+          "expected": 383
+        },
+        {
+          "p": 0.25,
+          "observed": 390,
+          "expected": 389.5
+        },
+        {
+          "p": 0.5,
+          "observed": 396,
+          "expected": 396.0
+        },
+        {
+          "p": 0.75,
+          "observed": 398,
+          "expected": 402.5
+        },
+        {
+          "p": 1,
+          "observed": 409,
+          "expected": 409
+        }
+      ],
+      "read": [
+        {
+          "p": 0,
+          "observed": 262,
+          "expected": 262
+        },
+        {
+          "p": 0.25,
+          "observed": 289,
+          "expected": 294.75
+        },
+        {
+          "p": 0.5,
+          "observed": 319,
+          "expected": 327.5
+        },
+        {
+          "p": 0.75,
+          "observed": 343,
+          "expected": 360.25
+        },
+        {
+          "p": 1,
+          "observed": 393,
+          "expected": 393
+        }
+      ],
+      "legacy": [
+        {
+          "p": 0,
+          "observed": 240,
+          "expected": 240
+        },
+        {
+          "p": 0.25,
+          "observed": 239,
+          "expected": 239.75
+        },
+        {
+          "p": 0.5,
+          "observed": 239,
+          "expected": 239.5
+        },
+        {
+          "p": 0.75,
+          "observed": 239,
+          "expected": 239.25
+        },
+        {
+          "p": 1,
+          "observed": 239,
+          "expected": 239
+        }
+      ],
+      "day2": [
+        {
+          "p": 0,
+          "observed": 383,
+          "expected": 383
+        },
+        {
+          "p": 0.25,
+          "observed": 383,
+          "expected": 383.0
+        },
+        {
+          "p": 0.5,
+          "observed": 383,
+          "expected": 383.0
+        },
+        {
+          "p": 0.75,
+          "observed": 383,
+          "expected": 383.0
+        },
+        {
+          "p": 1,
+          "observed": 383,
+          "expected": 383
+        }
+      ],
+      "hit": [
+        {
+          "p": 0,
+          "observed": 382,
+          "expected": 382
+        },
+        {
+          "p": 0.25,
+          "observed": 382,
+          "expected": 382.0
+        },
+        {
+          "p": 0.5,
+          "observed": 382,
+          "expected": 382.0
+        },
+        {
+          "p": 0.75,
+          "observed": 382,
+          "expected": 382.0
+        },
+        {
+          "p": 1,
+          "observed": 382,
+          "expected": 382
+        }
+      ]
+    }
+  },
+  "336": {
+    "openings": 1024,
+    "executions": 29933,
+    "arms": {
+      "chase-day2": {
+        "n": 1024,
+        "wins": 385,
+        "d1_claim": 0,
+        "live": 978,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1021,
+        "speech_signal": 503,
+        "vote_signal": 973,
+        "public_nights": 1641
+      },
+      "chase-day2-full": {
+        "n": 1024,
+        "wins": 385,
+        "d1_claim": 0,
+        "live": 978,
+        "exile_mafia": 239,
+        "exile_police": 239,
+        "compare": 0,
+        "edited": 757,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 239,
+        "speech_signal": 0,
+        "vote_signal": 239,
+        "public_nights": 1642
+      },
+      "chase-day2-speech": {
+        "n": 1024,
+        "wins": 385,
+        "d1_claim": 0,
+        "live": 978,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 973,
+        "speech_signal": 0,
+        "vote_signal": 973,
+        "public_nights": 1641
+      },
+      "chase-day3": {
+        "n": 1024,
+        "wins": 225,
+        "d1_claim": 0,
+        "live": 950,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1021,
+        "speech_signal": 503,
+        "vote_signal": 973,
+        "public_nights": 1300
+      },
+      "chase-first": {
+        "n": 1024,
+        "wins": 381,
+        "d1_claim": 668,
+        "live": 995,
+        "exile_mafia": 804,
+        "exile_police": 77,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 733,
+        "public": 622,
+        "identified": 0,
+        "any_signal": 399,
+        "speech_signal": 260,
+        "vote_signal": 349,
+        "public_nights": 1787
+      },
+      "chase-guard": {
+        "n": 1024,
+        "wins": 395,
+        "d1_claim": 439,
+        "live": 994,
+        "exile_mafia": 574,
+        "exile_police": 75,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 609,
+        "public": 393,
+        "identified": 0,
+        "any_signal": 628,
+        "speech_signal": 344,
+        "vote_signal": 573,
+        "public_nights": 1702
+      },
+      "chase-hit": {
+        "n": 1024,
+        "wins": 218,
+        "d1_claim": 250,
+        "live": 911,
+        "exile_mafia": 459,
+        "exile_police": 207,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 500,
+        "public": 250,
+        "identified": 0,
+        "any_signal": 771,
+        "speech_signal": 379,
+        "vote_signal": 723,
+        "public_nights": 1306
+      },
+      "chase-hit-full": {
+        "n": 1024,
+        "wins": 242,
+        "d1_claim": 250,
+        "live": 911,
+        "exile_mafia": 472,
+        "exile_police": 206,
+        "compare": 0,
+        "edited": 626,
+        "n2": 1024,
+        "n2_hit": 500,
+        "public": 250,
+        "identified": 0,
+        "any_signal": 204,
+        "speech_signal": 0,
+        "vote_signal": 204,
+        "public_nights": 1272
+      },
+      "chase-hit-speech": {
+        "n": 1024,
+        "wins": 218,
+        "d1_claim": 250,
+        "live": 911,
+        "exile_mafia": 459,
+        "exile_police": 207,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 500,
+        "public": 250,
+        "identified": 0,
+        "any_signal": 723,
+        "speech_signal": 0,
+        "vote_signal": 723,
+        "public_nights": 1306
+      },
+      "chase-hit1": {
+        "n": 1024,
+        "wins": 337,
+        "d1_claim": 250,
+        "live": 981,
+        "exile_mafia": 459,
+        "exile_police": 207,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 500,
+        "public": 250,
+        "identified": 0,
+        "any_signal": 771,
+        "speech_signal": 379,
+        "vote_signal": 723,
+        "public_nights": 1740
+      },
+      "chase-last": {
+        "n": 1024,
+        "wins": 430,
+        "d1_claim": 668,
+        "live": 995,
+        "exile_mafia": 771,
+        "exile_police": 121,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 718,
+        "public": 558,
+        "identified": 0,
+        "any_signal": 458,
+        "speech_signal": 280,
+        "vote_signal": 404,
+        "public_nights": 1693
+      },
+      "chase-legacy": {
+        "n": 1024,
+        "wins": 239,
+        "d1_claim": 664,
+        "live": 1022,
+        "exile_mafia": 791,
+        "exile_police": 72,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 736,
+        "public": 622,
+        "identified": 0,
+        "any_signal": 399,
+        "speech_signal": 248,
+        "vote_signal": 362,
+        "public_nights": 2201
+      },
+      "chase-never": {
+        "n": 1024,
+        "wins": 48,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1021,
+        "speech_signal": 503,
+        "vote_signal": 973,
+        "public_nights": 0
+      },
+      "chase-never-full": {
+        "n": 1024,
+        "wins": 48,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 239,
+        "exile_police": 239,
+        "compare": 0,
+        "edited": 757,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 239,
+        "speech_signal": 0,
+        "vote_signal": 239,
+        "public_nights": 0
+      },
+      "chase-never-speech": {
+        "n": 1024,
+        "wins": 48,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 973,
+        "speech_signal": 0,
+        "vote_signal": 973,
+        "public_nights": 0
+      },
+      "chase-reply": {
+        "n": 1024,
+        "wins": 44,
+        "d1_claim": 513,
+        "live": 522,
+        "exile_mafia": 614,
+        "exile_police": 129,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 612,
+        "public": 415,
+        "identified": 0,
+        "any_signal": 606,
+        "speech_signal": 366,
+        "vote_signal": 551,
+        "public_nights": 426
+      },
+      "chase-urgent": {
+        "n": 1024,
+        "wins": 267,
+        "d1_claim": 439,
+        "live": 940,
+        "exile_mafia": 574,
+        "exile_police": 75,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 609,
+        "public": 393,
+        "identified": 0,
+        "any_signal": 628,
+        "speech_signal": 344,
+        "vote_signal": 573,
+        "public_nights": 1299
+      },
+      "natural-day2": {
+        "n": 1024,
+        "wins": 385,
+        "d1_claim": 0,
+        "live": 978,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 335,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1021,
+        "speech_signal": 503,
+        "vote_signal": 973,
+        "public_nights": 1641
+      },
+      "natural-hit": {
+        "n": 1024,
+        "wins": 218,
+        "d1_claim": 250,
+        "live": 911,
+        "exile_mafia": 460,
+        "exile_police": 207,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 500,
+        "public": 250,
+        "identified": 0,
+        "any_signal": 771,
+        "speech_signal": 379,
+        "vote_signal": 723,
+        "public_nights": 1306
+      },
+      "natural-legacy": {
+        "n": 1024,
+        "wins": 239,
+        "d1_claim": 664,
+        "live": 1022,
+        "exile_mafia": 792,
+        "exile_police": 72,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 736,
+        "public": 622,
+        "identified": 0,
+        "any_signal": 399,
+        "speech_signal": 248,
+        "vote_signal": 362,
+        "public_nights": 2201
+      },
+      "position": {
+        "n": 1024,
+        "wins": 457,
+        "d1_claim": 664,
+        "live": 1022,
+        "exile_mafia": 791,
+        "exile_police": 72,
+        "compare": 164,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 342
+      },
+      "read-day2": {
+        "n": 1024,
+        "wins": 283,
+        "d1_claim": 0,
+        "live": 859,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 0,
+        "identified": 1021,
+        "any_signal": 1021,
+        "speech_signal": 503,
+        "vote_signal": 973,
+        "public_nights": 860
+      },
+      "read-day2-full": {
+        "n": 1024,
+        "wins": 385,
+        "d1_claim": 0,
+        "live": 934,
+        "exile_mafia": 239,
+        "exile_police": 239,
+        "compare": 0,
+        "edited": 757,
+        "n2": 1024,
+        "n2_hit": 508,
+        "public": 0,
+        "identified": 239,
+        "any_signal": 239,
+        "speech_signal": 0,
+        "vote_signal": 239,
+        "public_nights": 1432
+      },
+      "read-day2-speech": {
+        "n": 1024,
+        "wins": 290,
+        "d1_claim": 0,
+        "live": 881,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 992,
+        "public": 0,
+        "identified": 973,
+        "any_signal": 973,
+        "speech_signal": 0,
+        "vote_signal": 973,
+        "public_nights": 904
+      },
+      "read-day3": {
+        "n": 1024,
+        "wins": 283,
+        "d1_claim": 0,
+        "live": 859,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 0,
+        "identified": 1021,
+        "any_signal": 1021,
+        "speech_signal": 503,
+        "vote_signal": 973,
+        "public_nights": 860
+      },
+      "read-first": {
+        "n": 1024,
+        "wins": 360,
+        "d1_claim": 668,
+        "live": 916,
+        "exile_mafia": 804,
+        "exile_police": 77,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 622,
+        "identified": 399,
+        "any_signal": 399,
+        "speech_signal": 260,
+        "vote_signal": 349,
+        "public_nights": 1444
+      },
+      "read-guard": {
+        "n": 1024,
+        "wins": 325,
+        "d1_claim": 439,
+        "live": 909,
+        "exile_mafia": 574,
+        "exile_police": 75,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 393,
+        "identified": 628,
+        "any_signal": 628,
+        "speech_signal": 344,
+        "vote_signal": 573,
+        "public_nights": 1233
+      },
+      "read-hit": {
+        "n": 1024,
+        "wins": 175,
+        "d1_claim": 250,
+        "live": 736,
+        "exile_mafia": 459,
+        "exile_police": 207,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 250,
+        "identified": 771,
+        "any_signal": 771,
+        "speech_signal": 379,
+        "vote_signal": 723,
+        "public_nights": 870
+      },
+      "read-hit-full": {
+        "n": 1024,
+        "wins": 236,
+        "d1_claim": 250,
+        "live": 856,
+        "exile_mafia": 472,
+        "exile_police": 206,
+        "compare": 0,
+        "edited": 626,
+        "n2": 1024,
+        "n2_hit": 657,
+        "public": 250,
+        "identified": 204,
+        "any_signal": 204,
+        "speech_signal": 0,
+        "vote_signal": 204,
+        "public_nights": 1141
+      },
+      "read-hit-speech": {
+        "n": 1024,
+        "wins": 181,
+        "d1_claim": 250,
+        "live": 757,
+        "exile_mafia": 459,
+        "exile_police": 207,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 992,
+        "public": 250,
+        "identified": 723,
+        "any_signal": 723,
+        "speech_signal": 0,
+        "vote_signal": 723,
+        "public_nights": 892
+      },
+      "read-hit1": {
+        "n": 1024,
+        "wins": 267,
+        "d1_claim": 250,
+        "live": 870,
+        "exile_mafia": 459,
+        "exile_police": 207,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 250,
+        "identified": 771,
+        "any_signal": 771,
+        "speech_signal": 379,
+        "vote_signal": 723,
+        "public_nights": 1128
+      },
+      "read-last": {
+        "n": 1024,
+        "wins": 409,
+        "d1_claim": 668,
+        "live": 916,
+        "exile_mafia": 771,
+        "exile_police": 121,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1020,
+        "public": 558,
+        "identified": 458,
+        "any_signal": 458,
+        "speech_signal": 280,
+        "vote_signal": 404,
+        "public_nights": 1315
+      },
+      "read-legacy": {
+        "n": 1024,
+        "wins": 170,
+        "d1_claim": 664,
+        "live": 1014,
+        "exile_mafia": 791,
+        "exile_police": 72,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 622,
+        "identified": 399,
+        "any_signal": 399,
+        "speech_signal": 248,
+        "vote_signal": 362,
+        "public_nights": 1998
+      },
+      "read-never": {
+        "n": 1024,
+        "wins": 26,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 0,
+        "identified": 1021,
+        "any_signal": 1021,
+        "speech_signal": 503,
+        "vote_signal": 973,
+        "public_nights": 0
+      },
+      "read-never-full": {
+        "n": 1024,
+        "wins": 48,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 239,
+        "exile_police": 239,
+        "compare": 0,
+        "edited": 757,
+        "n2": 1024,
+        "n2_hit": 508,
+        "public": 0,
+        "identified": 239,
+        "any_signal": 239,
+        "speech_signal": 0,
+        "vote_signal": 239,
+        "public_nights": 0
+      },
+      "read-never-speech": {
+        "n": 1024,
+        "wins": 26,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 239,
+        "exile_police": 240,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 992,
+        "public": 0,
+        "identified": 973,
+        "any_signal": 973,
+        "speech_signal": 0,
+        "vote_signal": 973,
+        "public_nights": 0
+      },
+      "read-reply": {
+        "n": 1024,
+        "wins": 36,
+        "d1_claim": 513,
+        "live": 514,
+        "exile_mafia": 614,
+        "exile_police": 129,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 415,
+        "identified": 606,
+        "any_signal": 606,
+        "speech_signal": 366,
+        "vote_signal": 551,
+        "public_nights": 418
+      },
+      "read-urgent": {
+        "n": 1024,
+        "wins": 230,
+        "d1_claim": 439,
+        "live": 811,
+        "exile_mafia": 574,
+        "exile_police": 75,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1024,
+        "n2_hit": 1022,
+        "public": 393,
+        "identified": 628,
+        "any_signal": 628,
+        "speech_signal": 344,
+        "vote_signal": 573,
+        "public_nights": 973
+      }
+    },
+    "primary": {
+      "chase-first": {
+        "n": 1024,
+        "gain": 167,
+        "loss": 25,
+        "delta": 0.138671875,
+        "ci95": [
+          0.09774482200909138,
+          0.18360828964326592
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 18
+      },
+      "chase-last": {
+        "n": 1024,
+        "gain": 279,
+        "loss": 88,
+        "delta": 0.1865234375,
+        "ci95": [
+          0.13500901485556158,
+          0.24275260899097098
+        ],
+        "examples": [
+          292000006,
+          292000001
+        ],
+        "exit_changes": 143
+      },
+      "chase-day2": {
+        "n": 1024,
+        "gain": 190,
+        "loss": 44,
+        "delta": 0.142578125,
+        "ci95": [
+          0.09903612310855307,
+          0.19113568536801248
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 617
+      },
+      "chase-day3": {
+        "n": 1024,
+        "gain": 133,
+        "loss": 147,
+        "delta": -0.013671875,
+        "ci95": [
+          -0.05438134144491887,
+          0.02366049059060499
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 617
+      },
+      "chase-never": {
+        "n": 1024,
+        "gain": 31,
+        "loss": 222,
+        "delta": -0.1865234375,
+        "ci95": [
+          -0.23622614440680872,
+          -0.1399319464099414
+        ],
+        "examples": [
+          292000046,
+          292000001
+        ],
+        "exit_changes": 617
+      },
+      "chase-hit": {
+        "n": 1024,
+        "gain": 118,
+        "loss": 139,
+        "delta": -0.0205078125,
+        "ci95": [
+          -0.06082020687813658,
+          0.014432561989966631
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 380
+      },
+      "chase-reply": {
+        "n": 1024,
+        "gain": 32,
+        "loss": 227,
+        "delta": -0.1904296875,
+        "ci95": [
+          -0.24057187818284856,
+          -0.14336262260091023
+        ],
+        "examples": [
+          292000006,
+          292000001
+        ],
+        "exit_changes": 257
+      },
+      "chase-urgent": {
+        "n": 1024,
+        "gain": 166,
+        "loss": 138,
+        "delta": 0.02734375,
+        "ci95": [
+          -0.009690447238034597,
+          0.07074861373605788
+        ],
+        "examples": [
+          292000006,
+          292000001
+        ],
+        "exit_changes": 253
+      },
+      "chase-hit1": {
+        "n": 1024,
+        "gain": 140,
+        "loss": 42,
+        "delta": 0.095703125,
+        "ci95": [
+          0.05858806132395583,
+          0.13927248127468195
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 380
+      },
+      "chase-guard": {
+        "n": 1024,
+        "gain": 197,
+        "loss": 41,
+        "delta": 0.15234375,
+        "ci95": [
+          0.10800152175461668,
+          0.20129025262568312
+        ],
+        "examples": [
+          292000006,
+          292000001
+        ],
+        "exit_changes": 253
+      },
+      "read-first": {
+        "n": 1024,
+        "gain": 215,
+        "loss": 25,
+        "delta": 0.185546875,
+        "ci95": [
+          0.1398877581117043,
+          0.23388889936889215
+        ],
+        "examples": [
+          292000002,
+          292000001
+        ],
+        "exit_changes": 18
+      },
+      "read-last": {
+        "n": 1024,
+        "gain": 327,
+        "loss": 88,
+        "delta": 0.2333984375,
+        "ci95": [
+          0.1780544563989826,
+          0.29235079146304843
+        ],
+        "examples": [
+          292000002,
+          292000001
+        ],
+        "exit_changes": 143
+      },
+      "read-day2": {
+        "n": 1024,
+        "gain": 194,
+        "loss": 81,
+        "delta": 0.1103515625,
+        "ci95": [
+          0.06773055324117927,
+          0.15962224022651053
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 617
+      },
+      "read-day3": {
+        "n": 1024,
+        "gain": 194,
+        "loss": 81,
+        "delta": 0.1103515625,
+        "ci95": [
+          0.06773055324117927,
+          0.15962224022651053
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 617
+      },
+      "read-never": {
+        "n": 1024,
+        "gain": 18,
+        "loss": 162,
+        "delta": -0.140625,
+        "ci95": [
+          -0.18388317109344926,
+          -0.10057758925375403
+        ],
+        "examples": [
+          292000236,
+          292000001
+        ],
+        "exit_changes": 617
+      },
+      "read-hit": {
+        "n": 1024,
+        "gain": 114,
+        "loss": 109,
+        "delta": 0.0048828125,
+        "ci95": [
+          -0.030084908238659305,
+          0.041254311597142955
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 380
+      },
+      "read-reply": {
+        "n": 1024,
+        "gain": 30,
+        "loss": 164,
+        "delta": -0.130859375,
+        "ci95": [
+          -0.17615496399403208,
+          -0.09021012021786408
+        ],
+        "examples": [
+          292000006,
+          292000001
+        ],
+        "exit_changes": 257
+      },
+      "read-urgent": {
+        "n": 1024,
+        "gain": 168,
+        "loss": 108,
+        "delta": 0.05859375,
+        "ci95": [
+          0.02136939175521334,
+          0.10384725081436043
+        ],
+        "examples": [
+          292000006,
+          292000001
+        ],
+        "exit_changes": 253
+      },
+      "read-hit1": {
+        "n": 1024,
+        "gain": 165,
+        "loss": 68,
+        "delta": 0.0947265625,
+        "ci95": [
+          0.05537831560852059,
+          0.14108660639519147
+        ],
+        "examples": [
+          292000014,
+          292000001
+        ],
+        "exit_changes": 380
+      },
+      "read-guard": {
+        "n": 1024,
+        "gain": 222,
+        "loss": 67,
+        "delta": 0.1513671875,
+        "ci95": [
+          0.10486461728329524,
+          0.2032370666406392
+        ],
+        "examples": [
+          292000006,
+          292000001
+        ],
+        "exit_changes": 253
+      }
+    },
+    "secondary": {
+      "chase-first-day2": {
+        "n": 1024,
+        "gain": 62,
+        "loss": 66,
+        "delta": -0.00390625,
+        "ci95": [
+          -0.033493940391960984,
+          0.02412350508671775
+        ],
+        "examples": [
+          292000020,
+          292000025
+        ],
+        "exit_changes": 635
+      },
+      "chase-day2-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-day2-full": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 1
+      },
+      "chase-hit-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-hit-full": {
+        "n": 1024,
+        "gain": 25,
+        "loss": 1,
+        "delta": 0.0234375,
+        "ci95": [
+          0.008547638568286916,
+          0.04086943033457268
+        ],
+        "examples": [
+          292000050,
+          292000634
+        ],
+        "exit_changes": 33
+      },
+      "chase-never-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-never-full": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 1
+      },
+      "read-first-day2": {
+        "n": 1024,
+        "gain": 134,
+        "loss": 57,
+        "delta": 0.0751953125,
+        "ci95": [
+          0.039975089962975385,
+          0.1179361193012715
+        ],
+        "examples": [
+          292000002,
+          292000025
+        ],
+        "exit_changes": 635
+      },
+      "read-day2-speech": {
+        "n": 1024,
+        "gain": 7,
+        "loss": 0,
+        "delta": 0.0068359375,
+        "ci95": [
+          0.00028649990242069656,
+          0.016649374524790126
+        ],
+        "examples": [
+          292000092,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-day2-full": {
+        "n": 1024,
+        "gain": 142,
+        "loss": 40,
+        "delta": 0.099609375,
+        "ci95": [
+          0.06210197445512458,
+          0.14335726510566485
+        ],
+        "examples": [
+          292000002,
+          292000045
+        ],
+        "exit_changes": 1
+      },
+      "read-hit-speech": {
+        "n": 1024,
+        "gain": 6,
+        "loss": 0,
+        "delta": 0.005859375,
+        "ci95": [
+          6.314646670395834e-05,
+          0.015220649494718038
+        ],
+        "examples": [
+          292000136,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-hit-full": {
+        "n": 1024,
+        "gain": 98,
+        "loss": 37,
+        "delta": 0.0595703125,
+        "ci95": [
+          0.029351813386529247,
+          0.09748274384696153
+        ],
+        "examples": [
+          292000002,
+          292000035
+        ],
+        "exit_changes": 33
+      },
+      "read-never-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-never-full": {
+        "n": 1024,
+        "gain": 36,
+        "loss": 14,
+        "delta": 0.021484375,
+        "ci95": [
+          0.004533403750998761,
+          0.047130521864797784
+        ],
+        "examples": [
+          292000002,
+          292000049
+        ],
+        "exit_changes": 1
+      }
+    },
+    "subgroups": {
+      "chase": {
+        "clear-none": {
+          "first": {
+            "n": 335,
+            "wins": 150,
+            "d1_claim": 335,
+            "live": 335,
+            "exile_mafia": 304,
+            "exile_police": 31,
+            "compare": 0,
+            "edited": 0,
+            "n2": 335,
+            "n2_hit": 313,
+            "public": 313,
+            "identified": 0,
+            "any_signal": 22,
+            "speech_signal": 18,
+            "vote_signal": 20,
+            "public_nights": 624
+          },
+          "delay": {
+            "n": 335,
+            "wins": 110,
+            "d1_claim": 0,
+            "live": 326,
+            "exile_mafia": 0,
+            "exile_police": 152,
+            "compare": 0,
+            "edited": 0,
+            "n2": 335,
+            "n2_hit": 123,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 335,
+            "speech_signal": 124,
+            "vote_signal": 335,
+            "public_nights": 574
+          },
+          "effect": {
+            "n": 335,
+            "gain": 51,
+            "loss": 11,
+            "delta": 0.11940298507462686,
+            "ci95": [
+              0.0532403665472859,
+              0.20189047807447197
+            ],
+            "examples": [
+              292000031,
+              292000157
+            ],
+            "exit_changes": 326
+          }
+        },
+        "clear-other": {
+          "first": {
+            "n": 41,
+            "wins": 27,
+            "d1_claim": 41,
+            "live": 41,
+            "exile_mafia": 28,
+            "exile_police": 9,
+            "compare": 0,
+            "edited": 0,
+            "n2": 41,
+            "n2_hit": 36,
+            "public": 32,
+            "identified": 0,
+            "any_signal": 9,
+            "speech_signal": 6,
+            "vote_signal": 9,
+            "public_nights": 82
+          },
+          "delay": {
+            "n": 41,
+            "wins": 23,
+            "d1_claim": 0,
+            "live": 41,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 41,
+            "n2_hit": 11,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 41,
+            "speech_signal": 15,
+            "vote_signal": 41,
+            "public_nights": 82
+          },
+          "effect": {
+            "n": 41,
+            "gain": 6,
+            "loss": 2,
+            "delta": 0.0975609756097561,
+            "ci95": [
+              -0.1314263694917072,
+              0.374430773392167
+            ],
+            "examples": [
+              292000020,
+              292000377
+            ],
+            "exit_changes": 37
+          }
+        },
+        "clear-threat": {
+          "first": {
+            "n": 42,
+            "wins": 0,
+            "d1_claim": 42,
+            "live": 42,
+            "exile_mafia": 13,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 42,
+            "n2_hit": 28,
+            "public": 27,
+            "identified": 0,
+            "any_signal": 15,
+            "speech_signal": 15,
+            "vote_signal": 15,
+            "public_nights": 66
+          },
+          "delay": {
+            "n": 42,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 37,
+            "exile_mafia": 0,
+            "exile_police": 42,
+            "compare": 0,
+            "edited": 0,
+            "n2": 42,
+            "n2_hit": 10,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 42,
+            "speech_signal": 19,
+            "vote_signal": 42,
+            "public_nights": 69
+          },
+          "effect": {
+            "n": 42,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.11851775000943038,
+              0.11851775000943038
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 33
+          }
+        },
+        "dead": {
+          "first": {
+            "n": 356,
+            "wins": 67,
+            "d1_claim": 0,
+            "live": 327,
+            "exile_mafia": 239,
+            "exile_police": 11,
+            "compare": 0,
+            "edited": 0,
+            "n2": 356,
+            "n2_hit": 106,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 353,
+            "speech_signal": 221,
+            "vote_signal": 305,
+            "public_nights": 501
+          },
+          "delay": {
+            "n": 356,
+            "wins": 67,
+            "d1_claim": 0,
+            "live": 327,
+            "exile_mafia": 239,
+            "exile_police": 11,
+            "compare": 0,
+            "edited": 0,
+            "n2": 356,
+            "n2_hit": 106,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 353,
+            "speech_signal": 221,
+            "vote_signal": 305,
+            "public_nights": 501
+          },
+          "effect": {
+            "n": 356,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.014772710779300736,
+              0.014772710779300736
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 0
+          }
+        },
+        "hit-none": {
+          "first": {
+            "n": 247,
+            "wins": 136,
+            "d1_claim": 247,
+            "live": 247,
+            "exile_mafia": 217,
+            "exile_police": 2,
+            "compare": 0,
+            "edited": 0,
+            "n2": 247,
+            "n2_hit": 247,
+            "public": 247,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 508
+          },
+          "delay": {
+            "n": 247,
+            "wins": 184,
+            "d1_claim": 0,
+            "live": 244,
+            "exile_mafia": 0,
+            "exile_police": 35,
+            "compare": 0,
+            "edited": 0,
+            "n2": 247,
+            "n2_hit": 82,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 247,
+            "speech_signal": 124,
+            "vote_signal": 247,
+            "public_nights": 412
+          },
+          "effect": {
+            "n": 247,
+            "gain": 5,
+            "loss": 53,
+            "delta": -0.19433198380566802,
+            "ci95": [
+              -0.29433361288532467,
+              -0.10309872094273563
+            ],
+            "examples": [
+              292000308,
+              292000025
+            ],
+            "exit_changes": 236
+          }
+        },
+        "hit-other": {
+          "first": {
+            "n": 3,
+            "wins": 1,
+            "d1_claim": 3,
+            "live": 3,
+            "exile_mafia": 3,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 3,
+            "n2_hit": 3,
+            "public": 3,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 6
+          },
+          "delay": {
+            "n": 3,
+            "wins": 1,
+            "d1_claim": 0,
+            "live": 3,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 3,
+            "n2_hit": 3,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 3,
+            "speech_signal": 0,
+            "vote_signal": 3,
+            "public_nights": 3
+          },
+          "effect": {
+            "n": 3,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.8290024053323303,
+              0.8290024053323303
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 3
+          }
+        }
+      },
+      "read": {
+        "clear-none": {
+          "first": {
+            "n": 335,
+            "wins": 150,
+            "d1_claim": 335,
+            "live": 335,
+            "exile_mafia": 304,
+            "exile_police": 31,
+            "compare": 0,
+            "edited": 0,
+            "n2": 335,
+            "n2_hit": 335,
+            "public": 313,
+            "identified": 22,
+            "any_signal": 22,
+            "speech_signal": 18,
+            "vote_signal": 20,
+            "public_nights": 595
+          },
+          "delay": {
+            "n": 335,
+            "wins": 73,
+            "d1_claim": 0,
+            "live": 304,
+            "exile_mafia": 0,
+            "exile_police": 152,
+            "compare": 0,
+            "edited": 0,
+            "n2": 335,
+            "n2_hit": 335,
+            "public": 0,
+            "identified": 335,
+            "any_signal": 335,
+            "speech_signal": 124,
+            "vote_signal": 335,
+            "public_nights": 335
+          },
+          "effect": {
+            "n": 335,
+            "gain": 92,
+            "loss": 15,
+            "delta": 0.2298507462686567,
+            "ci95": [
+              0.1406088766377831,
+              0.32781070274997176
+            ],
+            "examples": [
+              292000031,
+              292000157
+            ],
+            "exit_changes": 326
+          }
+        },
+        "clear-other": {
+          "first": {
+            "n": 41,
+            "wins": 27,
+            "d1_claim": 41,
+            "live": 41,
+            "exile_mafia": 28,
+            "exile_police": 9,
+            "compare": 0,
+            "edited": 0,
+            "n2": 41,
+            "n2_hit": 41,
+            "public": 32,
+            "identified": 9,
+            "any_signal": 9,
+            "speech_signal": 6,
+            "vote_signal": 9,
+            "public_nights": 75
+          },
+          "delay": {
+            "n": 41,
+            "wins": 11,
+            "d1_claim": 0,
+            "live": 40,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 41,
+            "n2_hit": 41,
+            "public": 0,
+            "identified": 41,
+            "any_signal": 41,
+            "speech_signal": 15,
+            "vote_signal": 41,
+            "public_nights": 47
+          },
+          "effect": {
+            "n": 41,
+            "gain": 16,
+            "loss": 0,
+            "delta": 0.3902439024390244,
+            "ci95": [
+              0.1159085550188922,
+              0.6017469249845862
+            ],
+            "examples": [
+              292000002,
+              null
+            ],
+            "exit_changes": 37
+          }
+        },
+        "clear-threat": {
+          "first": {
+            "n": 42,
+            "wins": 0,
+            "d1_claim": 42,
+            "live": 42,
+            "exile_mafia": 13,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 42,
+            "n2_hit": 42,
+            "public": 27,
+            "identified": 15,
+            "any_signal": 15,
+            "speech_signal": 15,
+            "vote_signal": 15,
+            "public_nights": 56
+          },
+          "delay": {
+            "n": 42,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 28,
+            "exile_mafia": 0,
+            "exile_police": 42,
+            "compare": 0,
+            "edited": 0,
+            "n2": 42,
+            "n2_hit": 42,
+            "public": 0,
+            "identified": 42,
+            "any_signal": 42,
+            "speech_signal": 19,
+            "vote_signal": 42,
+            "public_nights": 28
+          },
+          "effect": {
+            "n": 42,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.11851775000943038,
+              0.11851775000943038
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 33
+          }
+        },
+        "dead": {
+          "first": {
+            "n": 356,
+            "wins": 46,
+            "d1_claim": 0,
+            "live": 248,
+            "exile_mafia": 239,
+            "exile_police": 11,
+            "compare": 0,
+            "edited": 0,
+            "n2": 356,
+            "n2_hit": 354,
+            "public": 0,
+            "identified": 353,
+            "any_signal": 353,
+            "speech_signal": 221,
+            "vote_signal": 305,
+            "public_nights": 204
+          },
+          "delay": {
+            "n": 356,
+            "wins": 46,
+            "d1_claim": 0,
+            "live": 248,
+            "exile_mafia": 239,
+            "exile_police": 11,
+            "compare": 0,
+            "edited": 0,
+            "n2": 356,
+            "n2_hit": 354,
+            "public": 0,
+            "identified": 353,
+            "any_signal": 353,
+            "speech_signal": 221,
+            "vote_signal": 305,
+            "public_nights": 204
+          },
+          "effect": {
+            "n": 356,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.014772710779300736,
+              0.014772710779300736
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 0
+          }
+        },
+        "hit-none": {
+          "first": {
+            "n": 247,
+            "wins": 136,
+            "d1_claim": 247,
+            "live": 247,
+            "exile_mafia": 217,
+            "exile_police": 2,
+            "compare": 0,
+            "edited": 0,
+            "n2": 247,
+            "n2_hit": 247,
+            "public": 247,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 508
+          },
+          "delay": {
+            "n": 247,
+            "wins": 153,
+            "d1_claim": 0,
+            "live": 236,
+            "exile_mafia": 0,
+            "exile_police": 35,
+            "compare": 0,
+            "edited": 0,
+            "n2": 247,
+            "n2_hit": 247,
+            "public": 0,
+            "identified": 247,
+            "any_signal": 247,
+            "speech_signal": 124,
+            "vote_signal": 247,
+            "public_nights": 243
+          },
+          "effect": {
+            "n": 247,
+            "gain": 25,
+            "loss": 42,
+            "delta": -0.06882591093117409,
+            "ci95": [
+              -0.17284344299994958,
+              0.003941826240101841
+            ],
+            "examples": [
+              292000012,
+              292000025
+            ],
+            "exit_changes": 236
+          }
+        },
+        "hit-other": {
+          "first": {
+            "n": 3,
+            "wins": 1,
+            "d1_claim": 3,
+            "live": 3,
+            "exile_mafia": 3,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 3,
+            "n2_hit": 3,
+            "public": 3,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 6
+          },
+          "delay": {
+            "n": 3,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 3,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 3,
+            "n2_hit": 3,
+            "public": 0,
+            "identified": 3,
+            "any_signal": 3,
+            "speech_signal": 0,
+            "vote_signal": 3,
+            "public_nights": 3
+          },
+          "effect": {
+            "n": 3,
+            "gain": 1,
+            "loss": 0,
+            "delta": 0.3333333333333333,
+            "ci95": [
+              -0.9202558553125985,
+              0.9585998492839568
+            ],
+            "examples": [
+              292000284,
+              null
+            ],
+            "exit_changes": 3
+          }
+        }
+      }
+    },
+    "mixtures": {
+      "chase": [
+        {
+          "p": 0,
+          "observed": 385,
+          "expected": 385
+        },
+        {
+          "p": 0.25,
+          "observed": 383,
+          "expected": 384.0
+        },
+        {
+          "p": 0.5,
+          "observed": 379,
+          "expected": 383.0
+        },
+        {
+          "p": 0.75,
+          "observed": 385,
+          "expected": 382.0
+        },
+        {
+          "p": 1,
+          "observed": 381,
+          "expected": 381
+        }
+      ],
+      "read": [
+        {
+          "p": 0,
+          "observed": 283,
+          "expected": 283
+        },
+        {
+          "p": 0.25,
+          "observed": 303,
+          "expected": 302.25
+        },
+        {
+          "p": 0.5,
+          "observed": 321,
+          "expected": 321.5
+        },
+        {
+          "p": 0.75,
+          "observed": 343,
+          "expected": 340.75
+        },
+        {
+          "p": 1,
+          "observed": 360,
+          "expected": 360
+        }
+      ],
+      "legacy": [
+        {
+          "p": 0,
+          "observed": 239,
+          "expected": 239
+        },
+        {
+          "p": 0.25,
+          "observed": 239,
+          "expected": 239.0
+        },
+        {
+          "p": 0.5,
+          "observed": 239,
+          "expected": 239.0
+        },
+        {
+          "p": 0.75,
+          "observed": 239,
+          "expected": 239.0
+        },
+        {
+          "p": 1,
+          "observed": 239,
+          "expected": 239
+        }
+      ],
+      "day2": [
+        {
+          "p": 0,
+          "observed": 385,
+          "expected": 385
+        },
+        {
+          "p": 0.25,
+          "observed": 385,
+          "expected": 385.0
+        },
+        {
+          "p": 0.5,
+          "observed": 385,
+          "expected": 385.0
+        },
+        {
+          "p": 0.75,
+          "observed": 385,
+          "expected": 385.0
+        },
+        {
+          "p": 1,
+          "observed": 385,
+          "expected": 385
+        }
+      ],
+      "hit": [
+        {
+          "p": 0,
+          "observed": 218,
+          "expected": 218
+        },
+        {
+          "p": 0.25,
+          "observed": 218,
+          "expected": 218.0
+        },
+        {
+          "p": 0.5,
+          "observed": 218,
+          "expected": 218.0
+        },
+        {
+          "p": 0.75,
+          "observed": 218,
+          "expected": 218.0
+        },
+        {
+          "p": 1,
+          "observed": 218,
+          "expected": 218
+        }
+      ]
+    }
+  },
+  "224": {
+    "openings": 1024,
+    "executions": 29589,
+    "arms": {
+      "chase-day2": {
+        "n": 1024,
+        "wins": 437,
+        "d1_claim": 0,
+        "live": 800,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1000,
+        "speech_signal": 520,
+        "vote_signal": 928,
+        "public_nights": 560
+      },
+      "chase-day2-full": {
+        "n": 1024,
+        "wins": 437,
+        "d1_claim": 0,
+        "live": 800,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 683,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 258,
+        "speech_signal": 0,
+        "vote_signal": 258,
+        "public_nights": 560
+      },
+      "chase-day2-speech": {
+        "n": 1024,
+        "wins": 437,
+        "d1_claim": 0,
+        "live": 800,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 928,
+        "speech_signal": 0,
+        "vote_signal": 928,
+        "public_nights": 560
+      },
+      "chase-day3": {
+        "n": 1024,
+        "wins": 315,
+        "d1_claim": 0,
+        "live": 508,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1000,
+        "speech_signal": 520,
+        "vote_signal": 928,
+        "public_nights": 13
+      },
+      "chase-first": {
+        "n": 1024,
+        "wins": 486,
+        "d1_claim": 682,
+        "live": 952,
+        "exile_mafia": 804,
+        "exile_police": 98,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 675,
+        "public": 627,
+        "identified": 0,
+        "any_signal": 355,
+        "speech_signal": 170,
+        "vote_signal": 246,
+        "public_nights": 811
+      },
+      "chase-guard": {
+        "n": 1024,
+        "wins": 524,
+        "d1_claim": 430,
+        "live": 885,
+        "exile_mafia": 585,
+        "exile_police": 113,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 565,
+        "public": 389,
+        "identified": 0,
+        "any_signal": 611,
+        "speech_signal": 337,
+        "vote_signal": 515,
+        "public_nights": 698
+      },
+      "chase-hit": {
+        "n": 1024,
+        "wins": 293,
+        "d1_claim": 252,
+        "live": 756,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 469,
+        "public": 252,
+        "identified": 0,
+        "any_signal": 748,
+        "speech_signal": 394,
+        "vote_signal": 676,
+        "public_nights": 600
+      },
+      "chase-hit-full": {
+        "n": 1024,
+        "wins": 293,
+        "d1_claim": 252,
+        "live": 756,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 493,
+        "n2": 1000,
+        "n2_hit": 469,
+        "public": 252,
+        "identified": 0,
+        "any_signal": 226,
+        "speech_signal": 0,
+        "vote_signal": 226,
+        "public_nights": 600
+      },
+      "chase-hit-speech": {
+        "n": 1024,
+        "wins": 293,
+        "d1_claim": 252,
+        "live": 756,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 469,
+        "public": 252,
+        "identified": 0,
+        "any_signal": 676,
+        "speech_signal": 0,
+        "vote_signal": 676,
+        "public_nights": 600
+      },
+      "chase-hit1": {
+        "n": 1024,
+        "wins": 403,
+        "d1_claim": 252,
+        "live": 842,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 469,
+        "public": 252,
+        "identified": 0,
+        "any_signal": 748,
+        "speech_signal": 394,
+        "vote_signal": 676,
+        "public_nights": 669
+      },
+      "chase-last": {
+        "n": 1024,
+        "wins": 627,
+        "d1_claim": 682,
+        "live": 952,
+        "exile_mafia": 816,
+        "exile_police": 86,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 678,
+        "public": 620,
+        "identified": 0,
+        "any_signal": 361,
+        "speech_signal": 162,
+        "vote_signal": 274,
+        "public_nights": 826
+      },
+      "chase-legacy": {
+        "n": 1024,
+        "wins": 503,
+        "d1_claim": 686,
+        "live": 964,
+        "exile_mafia": 796,
+        "exile_police": 98,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 671,
+        "public": 619,
+        "identified": 0,
+        "any_signal": 363,
+        "speech_signal": 178,
+        "vote_signal": 254,
+        "public_nights": 1007
+      },
+      "chase-never": {
+        "n": 1024,
+        "wins": 54,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1000,
+        "speech_signal": 520,
+        "vote_signal": 928,
+        "public_nights": 0
+      },
+      "chase-never-full": {
+        "n": 1024,
+        "wins": 54,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 683,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 258,
+        "speech_signal": 0,
+        "vote_signal": 258,
+        "public_nights": 0
+      },
+      "chase-never-speech": {
+        "n": 1024,
+        "wins": 54,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 928,
+        "speech_signal": 0,
+        "vote_signal": 928,
+        "public_nights": 0
+      },
+      "chase-reply": {
+        "n": 1024,
+        "wins": 223,
+        "d1_claim": 311,
+        "live": 311,
+        "exile_mafia": 464,
+        "exile_police": 128,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 503,
+        "public": 268,
+        "identified": 0,
+        "any_signal": 732,
+        "speech_signal": 396,
+        "vote_signal": 636,
+        "public_nights": 268
+      },
+      "chase-urgent": {
+        "n": 1024,
+        "wins": 412,
+        "d1_claim": 430,
+        "live": 822,
+        "exile_mafia": 585,
+        "exile_police": 113,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 565,
+        "public": 389,
+        "identified": 0,
+        "any_signal": 611,
+        "speech_signal": 337,
+        "vote_signal": 515,
+        "public_nights": 643
+      },
+      "natural-day2": {
+        "n": 1024,
+        "wins": 437,
+        "d1_claim": 0,
+        "live": 800,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 326,
+        "public": 0,
+        "identified": 0,
+        "any_signal": 1000,
+        "speech_signal": 520,
+        "vote_signal": 928,
+        "public_nights": 560
+      },
+      "natural-hit": {
+        "n": 1024,
+        "wins": 293,
+        "d1_claim": 252,
+        "live": 756,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 469,
+        "public": 252,
+        "identified": 0,
+        "any_signal": 748,
+        "speech_signal": 394,
+        "vote_signal": 676,
+        "public_nights": 600
+      },
+      "natural-legacy": {
+        "n": 1024,
+        "wins": 503,
+        "d1_claim": 686,
+        "live": 964,
+        "exile_mafia": 796,
+        "exile_police": 98,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 671,
+        "public": 619,
+        "identified": 0,
+        "any_signal": 363,
+        "speech_signal": 178,
+        "vote_signal": 254,
+        "public_nights": 1007
+      },
+      "position": {
+        "n": 1024,
+        "wins": 593,
+        "d1_claim": 686,
+        "live": 965,
+        "exile_mafia": 796,
+        "exile_police": 98,
+        "compare": 156,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 330
+      },
+      "read-day2": {
+        "n": 1024,
+        "wins": 237,
+        "d1_claim": 0,
+        "live": 246,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 0,
+        "identified": 1000,
+        "any_signal": 1000,
+        "speech_signal": 520,
+        "vote_signal": 928,
+        "public_nights": 3
+      },
+      "read-day2-full": {
+        "n": 1024,
+        "wins": 437,
+        "d1_claim": 0,
+        "live": 604,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 683,
+        "n2": 1000,
+        "n2_hit": 522,
+        "public": 0,
+        "identified": 258,
+        "any_signal": 258,
+        "speech_signal": 0,
+        "vote_signal": 258,
+        "public_nights": 364
+      },
+      "read-day2-speech": {
+        "n": 1024,
+        "wins": 237,
+        "d1_claim": 0,
+        "live": 304,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 942,
+        "public": 0,
+        "identified": 928,
+        "any_signal": 928,
+        "speech_signal": 0,
+        "vote_signal": 928,
+        "public_nights": 61
+      },
+      "read-day3": {
+        "n": 1024,
+        "wins": 237,
+        "d1_claim": 0,
+        "live": 246,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 0,
+        "identified": 1000,
+        "any_signal": 1000,
+        "speech_signal": 520,
+        "vote_signal": 928,
+        "public_nights": 3
+      },
+      "read-first": {
+        "n": 1024,
+        "wins": 370,
+        "d1_claim": 682,
+        "live": 682,
+        "exile_mafia": 804,
+        "exile_police": 98,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 982,
+        "public": 627,
+        "identified": 355,
+        "any_signal": 355,
+        "speech_signal": 170,
+        "vote_signal": 246,
+        "public_nights": 645
+      },
+      "read-guard": {
+        "n": 1024,
+        "wins": 365,
+        "d1_claim": 430,
+        "live": 526,
+        "exile_mafia": 585,
+        "exile_police": 113,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 389,
+        "identified": 611,
+        "any_signal": 611,
+        "speech_signal": 337,
+        "vote_signal": 515,
+        "public_nights": 392
+      },
+      "read-hit": {
+        "n": 1024,
+        "wins": 124,
+        "d1_claim": 252,
+        "live": 311,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 252,
+        "identified": 748,
+        "any_signal": 748,
+        "speech_signal": 394,
+        "vote_signal": 676,
+        "public_nights": 303
+      },
+      "read-hit-full": {
+        "n": 1024,
+        "wins": 291,
+        "d1_claim": 252,
+        "live": 602,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 493,
+        "n2": 1000,
+        "n2_hit": 646,
+        "public": 252,
+        "identified": 226,
+        "any_signal": 226,
+        "speech_signal": 0,
+        "vote_signal": 226,
+        "public_nights": 457
+      },
+      "read-hit-speech": {
+        "n": 1024,
+        "wins": 148,
+        "d1_claim": 252,
+        "live": 350,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 942,
+        "public": 252,
+        "identified": 676,
+        "any_signal": 676,
+        "speech_signal": 0,
+        "vote_signal": 676,
+        "public_nights": 318
+      },
+      "read-hit1": {
+        "n": 1024,
+        "wins": 244,
+        "d1_claim": 252,
+        "live": 348,
+        "exile_mafia": 448,
+        "exile_police": 250,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 252,
+        "identified": 748,
+        "any_signal": 748,
+        "speech_signal": 394,
+        "vote_signal": 676,
+        "public_nights": 255
+      },
+      "read-last": {
+        "n": 1024,
+        "wins": 511,
+        "d1_claim": 682,
+        "live": 682,
+        "exile_mafia": 816,
+        "exile_police": 86,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 981,
+        "public": 620,
+        "identified": 361,
+        "any_signal": 361,
+        "speech_signal": 162,
+        "vote_signal": 274,
+        "public_nights": 639
+      },
+      "read-legacy": {
+        "n": 1024,
+        "wins": 383,
+        "d1_claim": 686,
+        "live": 694,
+        "exile_mafia": 796,
+        "exile_police": 98,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 982,
+        "public": 619,
+        "identified": 363,
+        "any_signal": 363,
+        "speech_signal": 178,
+        "vote_signal": 254,
+        "public_nights": 841
+      },
+      "read-never": {
+        "n": 1024,
+        "wins": 0,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 0,
+        "identified": 1000,
+        "any_signal": 1000,
+        "speech_signal": 520,
+        "vote_signal": 928,
+        "public_nights": 0
+      },
+      "read-never-full": {
+        "n": 1024,
+        "wins": 54,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 683,
+        "n2": 1000,
+        "n2_hit": 522,
+        "public": 0,
+        "identified": 258,
+        "any_signal": 258,
+        "speech_signal": 0,
+        "vote_signal": 258,
+        "public_nights": 0
+      },
+      "read-never-speech": {
+        "n": 1024,
+        "wins": 0,
+        "d1_claim": 0,
+        "live": 0,
+        "exile_mafia": 196,
+        "exile_police": 282,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 942,
+        "public": 0,
+        "identified": 928,
+        "any_signal": 928,
+        "speech_signal": 0,
+        "vote_signal": 928,
+        "public_nights": 0
+      },
+      "read-reply": {
+        "n": 1024,
+        "wins": 182,
+        "d1_claim": 311,
+        "live": 311,
+        "exile_mafia": 464,
+        "exile_police": 128,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 268,
+        "identified": 732,
+        "any_signal": 732,
+        "speech_signal": 396,
+        "vote_signal": 636,
+        "public_nights": 268
+      },
+      "read-urgent": {
+        "n": 1024,
+        "wins": 245,
+        "d1_claim": 430,
+        "live": 489,
+        "exile_mafia": 585,
+        "exile_police": 113,
+        "compare": 0,
+        "edited": 0,
+        "n2": 1000,
+        "n2_hit": 1000,
+        "public": 389,
+        "identified": 611,
+        "any_signal": 611,
+        "speech_signal": 337,
+        "vote_signal": 515,
+        "public_nights": 440
+      }
+    },
+    "primary": {
+      "chase-first": {
+        "n": 1024,
+        "gain": 34,
+        "loss": 51,
+        "delta": -0.0166015625,
+        "ci95": [
+          -0.045080823628716314,
+          0.0036750704788591367
+        ],
+        "examples": [
+          293000029,
+          293000048
+        ],
+        "exit_changes": 8
+      },
+      "chase-last": {
+        "n": 1024,
+        "gain": 162,
+        "loss": 38,
+        "delta": 0.12109375,
+        "ci95": [
+          0.08078694203814989,
+          0.16682436243264484
+        ],
+        "examples": [
+          293000006,
+          293000003
+        ],
+        "exit_changes": 82
+      },
+      "chase-day2": {
+        "n": 1024,
+        "gain": 27,
+        "loss": 93,
+        "delta": -0.064453125,
+        "ci95": [
+          -0.10149529181773072,
+          -0.03440899592727327
+        ],
+        "examples": [
+          293000070,
+          293000025
+        ],
+        "exit_changes": 655
+      },
+      "chase-day3": {
+        "n": 1024,
+        "gain": 69,
+        "loss": 257,
+        "delta": -0.18359375,
+        "ci95": [
+          -0.23806725382113308,
+          -0.13367771311451898
+        ],
+        "examples": [
+          293000014,
+          293000001
+        ],
+        "exit_changes": 655
+      },
+      "chase-never": {
+        "n": 1024,
+        "gain": 11,
+        "loss": 460,
+        "delta": -0.4384765625,
+        "ci95": [
+          -0.4893545664665792,
+          -0.38409013072043685
+        ],
+        "examples": [
+          293000128,
+          293000000
+        ],
+        "exit_changes": 655
+      },
+      "chase-hit": {
+        "n": 1024,
+        "gain": 52,
+        "loss": 262,
+        "delta": -0.205078125,
+        "ci95": [
+          -0.2591353239733752,
+          -0.15463391658338166
+        ],
+        "examples": [
+          293000014,
+          293000000
+        ],
+        "exit_changes": 403
+      },
+      "chase-reply": {
+        "n": 1024,
+        "gain": 117,
+        "loss": 397,
+        "delta": -0.2734375,
+        "ci95": [
+          -0.3359043210923244,
+          -0.21383424520529623
+        ],
+        "examples": [
+          293000006,
+          293000000
+        ],
+        "exit_changes": 397
+      },
+      "chase-urgent": {
+        "n": 1024,
+        "gain": 152,
+        "loss": 243,
+        "delta": -0.0888671875,
+        "ci95": [
+          -0.14106692318769082,
+          -0.04359409814856445
+        ],
+        "examples": [
+          293000006,
+          293000000
+        ],
+        "exit_changes": 260
+      },
+      "chase-hit1": {
+        "n": 1024,
+        "gain": 16,
+        "loss": 116,
+        "delta": -0.09765625,
+        "ci95": [
+          -0.1362910578686052,
+          -0.06343673849756408
+        ],
+        "examples": [
+          293000079,
+          293000025
+        ],
+        "exit_changes": 403
+      },
+      "chase-guard": {
+        "n": 1024,
+        "gain": 118,
+        "loss": 97,
+        "delta": 0.0205078125,
+        "ci95": [
+          -0.011481116638249448,
+          0.05853089478464335
+        ],
+        "examples": [
+          293000006,
+          293000025
+        ],
+        "exit_changes": 260
+      },
+      "read-first": {
+        "n": 1024,
+        "gain": 38,
+        "loss": 51,
+        "delta": -0.0126953125,
+        "ci95": [
+          -0.04076072117830332,
+          0.00924009136100067
+        ],
+        "examples": [
+          293000029,
+          293000048
+        ],
+        "exit_changes": 8
+      },
+      "read-last": {
+        "n": 1024,
+        "gain": 166,
+        "loss": 38,
+        "delta": 0.125,
+        "ci95": [
+          0.08418945116005032,
+          0.17110792786834594
+        ],
+        "examples": [
+          293000006,
+          293000003
+        ],
+        "exit_changes": 82
+      },
+      "read-day2": {
+        "n": 1024,
+        "gain": 20,
+        "loss": 166,
+        "delta": -0.142578125,
+        "ci95": [
+          -0.18657744392516803,
+          -0.10196956505708016
+        ],
+        "examples": [
+          293000070,
+          293000001
+        ],
+        "exit_changes": 655
+      },
+      "read-day3": {
+        "n": 1024,
+        "gain": 20,
+        "loss": 166,
+        "delta": -0.142578125,
+        "ci95": [
+          -0.18657744392516803,
+          -0.10196956505708016
+        ],
+        "examples": [
+          293000070,
+          293000001
+        ],
+        "exit_changes": 655
+      },
+      "read-never": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 383,
+        "delta": -0.3740234375,
+        "ci95": [
+          -0.4139823006574997,
+          -0.32843866243525255
+        ],
+        "examples": [
+          null,
+          293000001
+        ],
+        "exit_changes": 655
+      },
+      "read-hit": {
+        "n": 1024,
+        "gain": 2,
+        "loss": 261,
+        "delta": -0.2529296875,
+        "ci95": [
+          -0.29310226028429703,
+          -0.20980737577988104
+        ],
+        "examples": [
+          293000478,
+          293000001
+        ],
+        "exit_changes": 403
+      },
+      "read-reply": {
+        "n": 1024,
+        "gain": 119,
+        "loss": 320,
+        "delta": -0.1962890625,
+        "ci95": [
+          -0.25513693769882223,
+          -0.14202632377819988
+        ],
+        "examples": [
+          293000006,
+          293000003
+        ],
+        "exit_changes": 397
+      },
+      "read-urgent": {
+        "n": 1024,
+        "gain": 104,
+        "loss": 242,
+        "delta": -0.134765625,
+        "ci95": [
+          -0.1881472344977232,
+          -0.08744627407359773
+        ],
+        "examples": [
+          293000006,
+          293000001
+        ],
+        "exit_changes": 260
+      },
+      "read-hit1": {
+        "n": 1024,
+        "gain": 11,
+        "loss": 150,
+        "delta": -0.1357421875,
+        "ci95": [
+          -0.1760041327138704,
+          -0.09771789150329198
+        ],
+        "examples": [
+          293000128,
+          293000001
+        ],
+        "exit_changes": 403
+      },
+      "read-guard": {
+        "n": 1024,
+        "gain": 113,
+        "loss": 131,
+        "delta": -0.017578125,
+        "ci95": [
+          -0.056839003140229105,
+          0.016916054836955213
+        ],
+        "examples": [
+          293000006,
+          293000001
+        ],
+        "exit_changes": 260
+      }
+    },
+    "secondary": {
+      "chase-first-day2": {
+        "n": 1024,
+        "gain": 93,
+        "loss": 44,
+        "delta": 0.0478515625,
+        "ci95": [
+          0.019326950336757114,
+          0.08474244529406877
+        ],
+        "examples": [
+          293000025,
+          293000048
+        ],
+        "exit_changes": 663
+      },
+      "chase-day2-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-day2-full": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-hit-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-hit-full": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-never-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "chase-never-full": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-first-day2": {
+        "n": 1024,
+        "gain": 159,
+        "loss": 26,
+        "delta": 0.1298828125,
+        "ci95": [
+          0.08985939090730734,
+          0.17428027211784042
+        ],
+        "examples": [
+          293000001,
+          293000070
+        ],
+        "exit_changes": 663
+      },
+      "read-day2-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-day2-full": {
+        "n": 1024,
+        "gain": 202,
+        "loss": 2,
+        "delta": 0.1953125,
+        "ci95": [
+          0.15583039069914317,
+          0.23274367767153642
+        ],
+        "examples": [
+          293000000,
+          293000654
+        ],
+        "exit_changes": 0
+      },
+      "read-hit-speech": {
+        "n": 1024,
+        "gain": 24,
+        "loss": 0,
+        "delta": 0.0234375,
+        "ci95": [
+          0.009094096531525979,
+          0.03851491493324269
+        ],
+        "examples": [
+          293000040,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-hit-full": {
+        "n": 1024,
+        "gain": 167,
+        "loss": 0,
+        "delta": 0.1630859375,
+        "ci95": [
+          0.1282626179010677,
+          0.19487445962509234
+        ],
+        "examples": [
+          293000001,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-never-speech": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ],
+        "examples": [
+          null,
+          null
+        ],
+        "exit_changes": 0
+      },
+      "read-never-full": {
+        "n": 1024,
+        "gain": 54,
+        "loss": 0,
+        "delta": 0.052734375,
+        "ci95": [
+          0.03128814624349153,
+          0.07339288361154216
+        ],
+        "examples": [
+          293000005,
+          null
+        ],
+        "exit_changes": 0
+      }
+    },
+    "subgroups": {
+      "chase": {
+        "clear-none": {
+          "first": {
+            "n": 375,
+            "wins": 198,
+            "d1_claim": 375,
+            "live": 375,
+            "exile_mafia": 325,
+            "exile_police": 50,
+            "compare": 0,
+            "edited": 0,
+            "n2": 375,
+            "n2_hit": 344,
+            "public": 344,
+            "identified": 0,
+            "any_signal": 13,
+            "speech_signal": 13,
+            "vote_signal": 0,
+            "public_nights": 362
+          },
+          "delay": {
+            "n": 375,
+            "wins": 123,
+            "d1_claim": 0,
+            "live": 278,
+            "exile_mafia": 0,
+            "exile_police": 186,
+            "compare": 0,
+            "edited": 0,
+            "n2": 375,
+            "n2_hit": 154,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 375,
+            "speech_signal": 231,
+            "vote_signal": 375,
+            "public_nights": 221
+          },
+          "effect": {
+            "n": 375,
+            "gain": 80,
+            "loss": 5,
+            "delta": 0.2,
+            "ci95": [
+              0.12635845850275956,
+              0.2765256766302762
+            ],
+            "examples": [
+              293000025,
+              293000079
+            ],
+            "exit_changes": 356
+          }
+        },
+        "clear-other": {
+          "first": {
+            "n": 15,
+            "wins": 15,
+            "d1_claim": 15,
+            "live": 15,
+            "exile_mafia": 15,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 15,
+            "n2_hit": 15,
+            "public": 15,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 15
+          },
+          "delay": {
+            "n": 15,
+            "wins": 7,
+            "d1_claim": 0,
+            "live": 9,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 15,
+            "n2_hit": 8,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 15,
+            "speech_signal": 15,
+            "vote_signal": 15,
+            "public_nights": 9
+          },
+          "effect": {
+            "n": 15,
+            "gain": 8,
+            "loss": 0,
+            "delta": 0.5333333333333333,
+            "ci95": [
+              0.046459736208893807,
+              0.8412674216727233
+            ],
+            "examples": [
+              293000111,
+              null
+            ],
+            "exit_changes": 15
+          }
+        },
+        "clear-threat": {
+          "first": {
+            "n": 40,
+            "wins": 0,
+            "d1_claim": 40,
+            "live": 40,
+            "exile_mafia": 16,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 40,
+            "n2_hit": 16,
+            "public": 16,
+            "identified": 0,
+            "any_signal": 24,
+            "speech_signal": 24,
+            "vote_signal": 0,
+            "public_nights": 28
+          },
+          "delay": {
+            "n": 40,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 33,
+            "exile_mafia": 0,
+            "exile_police": 40,
+            "compare": 0,
+            "edited": 0,
+            "n2": 40,
+            "n2_hit": 7,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 40,
+            "speech_signal": 15,
+            "vote_signal": 40,
+            "public_nights": 33
+          },
+          "effect": {
+            "n": 40,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.12406021952937567,
+              0.12406021952937567
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 40
+          }
+        },
+        "dead": {
+          "first": {
+            "n": 342,
+            "wins": 116,
+            "d1_claim": 0,
+            "live": 270,
+            "exile_mafia": 196,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 318,
+            "n2_hit": 48,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 318,
+            "speech_signal": 133,
+            "vote_signal": 246,
+            "public_nights": 154
+          },
+          "delay": {
+            "n": 342,
+            "wins": 116,
+            "d1_claim": 0,
+            "live": 270,
+            "exile_mafia": 196,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 318,
+            "n2_hit": 48,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 318,
+            "speech_signal": 133,
+            "vote_signal": 246,
+            "public_nights": 154
+          },
+          "effect": {
+            "n": 342,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.015372769904449166,
+              0.015372769904449166
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 0
+          }
+        },
+        "hit-none": {
+          "first": {
+            "n": 252,
+            "wins": 157,
+            "d1_claim": 252,
+            "live": 252,
+            "exile_mafia": 252,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 252,
+            "n2_hit": 252,
+            "public": 252,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 252
+          },
+          "delay": {
+            "n": 252,
+            "wins": 191,
+            "d1_claim": 0,
+            "live": 210,
+            "exile_mafia": 0,
+            "exile_police": 32,
+            "compare": 0,
+            "edited": 0,
+            "n2": 252,
+            "n2_hit": 109,
+            "public": 0,
+            "identified": 0,
+            "any_signal": 252,
+            "speech_signal": 126,
+            "vote_signal": 252,
+            "public_nights": 143
+          },
+          "effect": {
+            "n": 252,
+            "gain": 5,
+            "loss": 39,
+            "delta": -0.1349206349206349,
+            "ci95": [
+              -0.2267243369772951,
+              -0.058355887469431385
+            ],
+            "examples": [
+              293000066,
+              293000048
+            ],
+            "exit_changes": 252
+          }
+        }
+      },
+      "read": {
+        "clear-none": {
+          "first": {
+            "n": 375,
+            "wins": 198,
+            "d1_claim": 375,
+            "live": 375,
+            "exile_mafia": 325,
+            "exile_police": 50,
+            "compare": 0,
+            "edited": 0,
+            "n2": 375,
+            "n2_hit": 357,
+            "public": 344,
+            "identified": 13,
+            "any_signal": 13,
+            "speech_signal": 13,
+            "vote_signal": 0,
+            "public_nights": 362
+          },
+          "delay": {
+            "n": 375,
+            "wins": 87,
+            "d1_claim": 0,
+            "live": 94,
+            "exile_mafia": 0,
+            "exile_police": 186,
+            "compare": 0,
+            "edited": 0,
+            "n2": 375,
+            "n2_hit": 375,
+            "public": 0,
+            "identified": 375,
+            "any_signal": 375,
+            "speech_signal": 231,
+            "vote_signal": 375,
+            "public_nights": 1
+          },
+          "effect": {
+            "n": 375,
+            "gain": 113,
+            "loss": 2,
+            "delta": 0.296,
+            "ci95": [
+              0.21530914752149702,
+              0.3701515307392572
+            ],
+            "examples": [
+              293000001,
+              293000478
+            ],
+            "exit_changes": 356
+          }
+        },
+        "clear-other": {
+          "first": {
+            "n": 15,
+            "wins": 15,
+            "d1_claim": 15,
+            "live": 15,
+            "exile_mafia": 15,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 15,
+            "n2_hit": 15,
+            "public": 15,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 15
+          },
+          "delay": {
+            "n": 15,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 2,
+            "exile_mafia": 0,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 15,
+            "n2_hit": 15,
+            "public": 0,
+            "identified": 15,
+            "any_signal": 15,
+            "speech_signal": 15,
+            "vote_signal": 15,
+            "public_nights": 2
+          },
+          "effect": {
+            "n": 15,
+            "gain": 15,
+            "loss": 0,
+            "delta": 1.0,
+            "ci95": [
+              0.37991722294040875,
+              1.0
+            ],
+            "examples": [
+              293000060,
+              null
+            ],
+            "exit_changes": 15
+          }
+        },
+        "clear-threat": {
+          "first": {
+            "n": 40,
+            "wins": 0,
+            "d1_claim": 40,
+            "live": 40,
+            "exile_mafia": 16,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 40,
+            "n2_hit": 40,
+            "public": 16,
+            "identified": 24,
+            "any_signal": 24,
+            "speech_signal": 24,
+            "vote_signal": 0,
+            "public_nights": 16
+          },
+          "delay": {
+            "n": 40,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 0,
+            "exile_mafia": 0,
+            "exile_police": 40,
+            "compare": 0,
+            "edited": 0,
+            "n2": 40,
+            "n2_hit": 40,
+            "public": 0,
+            "identified": 40,
+            "any_signal": 40,
+            "speech_signal": 15,
+            "vote_signal": 40,
+            "public_nights": 0
+          },
+          "effect": {
+            "n": 40,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.12406021952937567,
+              0.12406021952937567
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 40
+          }
+        },
+        "dead": {
+          "first": {
+            "n": 342,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 0,
+            "exile_mafia": 196,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 318,
+            "n2_hit": 318,
+            "public": 0,
+            "identified": 318,
+            "any_signal": 318,
+            "speech_signal": 133,
+            "vote_signal": 246,
+            "public_nights": 0
+          },
+          "delay": {
+            "n": 342,
+            "wins": 0,
+            "d1_claim": 0,
+            "live": 0,
+            "exile_mafia": 196,
+            "exile_police": 24,
+            "compare": 0,
+            "edited": 0,
+            "n2": 318,
+            "n2_hit": 318,
+            "public": 0,
+            "identified": 318,
+            "any_signal": 318,
+            "speech_signal": 133,
+            "vote_signal": 246,
+            "public_nights": 0
+          },
+          "effect": {
+            "n": 342,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.015372769904449166,
+              0.015372769904449166
+            ],
+            "examples": [
+              null,
+              null
+            ],
+            "exit_changes": 0
+          }
+        },
+        "hit-none": {
+          "first": {
+            "n": 252,
+            "wins": 157,
+            "d1_claim": 252,
+            "live": 252,
+            "exile_mafia": 252,
+            "exile_police": 0,
+            "compare": 0,
+            "edited": 0,
+            "n2": 252,
+            "n2_hit": 252,
+            "public": 252,
+            "identified": 0,
+            "any_signal": 0,
+            "speech_signal": 0,
+            "vote_signal": 0,
+            "public_nights": 252
+          },
+          "delay": {
+            "n": 252,
+            "wins": 150,
+            "d1_claim": 0,
+            "live": 150,
+            "exile_mafia": 0,
+            "exile_police": 32,
+            "compare": 0,
+            "edited": 0,
+            "n2": 252,
+            "n2_hit": 252,
+            "public": 0,
+            "identified": 252,
+            "any_signal": 252,
+            "speech_signal": 126,
+            "vote_signal": 252,
+            "public_nights": 0
+          },
+          "effect": {
+            "n": 252,
+            "gain": 31,
+            "loss": 24,
+            "delta": 0.027777777777777776,
+            "ci95": [
+              -0.04849224576941137,
+              0.11841728653799043
+            ],
+            "examples": [
+              293000003,
+              293000070
+            ],
+            "exit_changes": 252
+          }
+        }
+      }
+    },
+    "mixtures": {
+      "chase": [
+        {
+          "p": 0,
+          "observed": 437,
+          "expected": 437
+        },
+        {
+          "p": 0.25,
+          "observed": 450,
+          "expected": 449.25
+        },
+        {
+          "p": 0.5,
+          "observed": 460,
+          "expected": 461.5
+        },
+        {
+          "p": 0.75,
+          "observed": 468,
+          "expected": 473.75
+        },
+        {
+          "p": 1,
+          "observed": 486,
+          "expected": 486
+        }
+      ],
+      "read": [
+        {
+          "p": 0,
+          "observed": 237,
+          "expected": 237
+        },
+        {
+          "p": 0.25,
+          "observed": 270,
+          "expected": 270.25
+        },
+        {
+          "p": 0.5,
+          "observed": 296,
+          "expected": 303.5
+        },
+        {
+          "p": 0.75,
+          "observed": 329,
+          "expected": 336.75
+        },
+        {
+          "p": 1,
+          "observed": 370,
+          "expected": 370
+        }
+      ],
+      "legacy": [
+        {
+          "p": 0,
+          "observed": 503,
+          "expected": 503
+        },
+        {
+          "p": 0.25,
+          "observed": 503,
+          "expected": 503.0
+        },
+        {
+          "p": 0.5,
+          "observed": 503,
+          "expected": 503.0
+        },
+        {
+          "p": 0.75,
+          "observed": 503,
+          "expected": 503.0
+        },
+        {
+          "p": 1,
+          "observed": 503,
+          "expected": 503
+        }
+      ],
+      "day2": [
+        {
+          "p": 0,
+          "observed": 437,
+          "expected": 437
+        },
+        {
+          "p": 0.25,
+          "observed": 437,
+          "expected": 437.0
+        },
+        {
+          "p": 0.5,
+          "observed": 437,
+          "expected": 437.0
+        },
+        {
+          "p": 0.75,
+          "observed": 437,
+          "expected": 437.0
+        },
+        {
+          "p": 1,
+          "observed": 437,
+          "expected": 437
+        }
+      ],
+      "hit": [
+        {
+          "p": 0,
+          "observed": 293,
+          "expected": 293
+        },
+        {
+          "p": 0.25,
+          "observed": 293,
+          "expected": 293.0
+        },
+        {
+          "p": 0.5,
+          "observed": 293,
+          "expected": 293.0
+        },
+        {
+          "p": 0.75,
+          "observed": 293,
+          "expected": 293.0
+        },
+        {
+          "p": 1,
+          "observed": 293,
+          "expected": 293
+        }
+      ]
+    }
+  }
+}

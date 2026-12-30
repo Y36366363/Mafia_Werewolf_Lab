@@ -1,0 +1,13 @@
+{
+ "version":"v65","parent":"45a2c334a8e42676979c3b5c585ca5bb80c20dd6",
+ "boards":{"448":[291000000,2048],"336":[292000000,1024],"224":[293000000,1024]},
+ "smoke":290000000,
+ "policies":["legacy","first","last","day2","day3","never","hit","reply","urgent","hit1","guard"],
+ "hunters":["chase","read"],
+ "masks":["speech","full"],
+ "mask_policies":["day2","hit","never"],
+ "probabilities":[0,0.25,0.5,0.75,1],
+ "sweep":["legacy","day2","hit"],
+ "primary":["first","last","day2","day3","never","hit","reply","urgent","hit1","guard"],
+ "confidence":0.95
+}
