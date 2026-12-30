@@ -1,0 +1,84 @@
+{
+  "224_position": {
+    "exiled": {
+      "n": 93,
+      "supported_police": 0,
+      "different_ballots": 16,
+      "gain": 0,
+      "loss": 0
+    }
+  },
+  "224_uniform": {
+    "exiled": {
+      "n": 91,
+      "supported_police": 0,
+      "different_ballots": 68,
+      "gain": 0,
+      "loss": 26
+    }
+  },
+  "336_position": {
+    "exiled": {
+      "n": 41,
+      "supported_police": 4,
+      "different_ballots": 17,
+      "gain": 1,
+      "loss": 6
+    },
+    "not_exiled": {
+      "n": 9,
+      "supported_police": 0,
+      "different_ballots": 6,
+      "gain": 0,
+      "loss": 1
+    }
+  },
+  "336_uniform": {
+    "exiled": {
+      "n": 43,
+      "supported_police": 6,
+      "different_ballots": 34,
+      "gain": 1,
+      "loss": 22
+    },
+    "not_exiled": {
+      "n": 9,
+      "supported_police": 0,
+      "different_ballots": 8,
+      "gain": 0,
+      "loss": 6
+    }
+  },
+  "448_position": {
+    "exiled": {
+      "n": 116,
+      "supported_police": 89,
+      "different_ballots": 80,
+      "gain": 15,
+      "loss": 3
+    },
+    "not_exiled": {
+      "n": 15,
+      "supported_police": 3,
+      "different_ballots": 6,
+      "gain": 0,
+      "loss": 0
+    }
+  },
+  "448_uniform": {
+    "exiled": {
+      "n": 121,
+      "supported_police": 95,
+      "different_ballots": 65,
+      "gain": 15,
+      "loss": 12
+    },
+    "not_exiled": {
+      "n": 17,
+      "supported_police": 4,
+      "different_ballots": 7,
+      "gain": 1,
+      "loss": 0
+    }
+  }
+}

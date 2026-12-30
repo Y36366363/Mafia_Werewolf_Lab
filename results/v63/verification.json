@@ -1,0 +1,28 @@
+{
+  "v60_matched": 24,
+  "full_openings": {
+    "224": [
+      275000000,
+      275001024,
+      275002047
+    ],
+    "336": [
+      276000000,
+      276001024,
+      276002047
+    ],
+    "448": [
+      277000000,
+      277001024,
+      277002047
+    ]
+  },
+  "replayed_arms": 405,
+  "checksums": {
+    "scripts/verify_coordination_v63.py": "f22e5b9bc8d580ff73151cd0eb276f08581720c93ce09451e91ba1190fbbdbda",
+    "scripts/analyze_coordination_v63.py": "a65d6f0d1f891d7ee10725226b61e6be441ebd55a57145f8d57eba77d407a564",
+    "tests/test_coordination_v63.py": "75a082bac67e8e3a24ff2d77b96570a6202346f8f3ca04174b52c5ef6daab22b",
+    "results/v63/summary.json": "4bca52ef14b9121c2c22ecadab6f5efafe18ab3b00b3148c08675323054acd5f",
+    "results/v63/manifest.json": "4ff3e6acfad702a80086aeb8ff24d01f85920f67bf775b727f922e2d14c24f32"
+  }
+}

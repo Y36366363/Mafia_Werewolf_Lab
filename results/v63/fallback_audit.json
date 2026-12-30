@@ -1,0 +1,118 @@
+{
+  "position_combined_": {
+    "n": 1330,
+    "first_day": {
+      "4": 109,
+      "3": 368,
+      "2": 852,
+      "5": 1
+    },
+    "mafia_leader": 1285,
+    "invariant_to_concentration": 1329,
+    "changed_leaders": 1,
+    "changed_exiles": 1,
+    "example": {
+      "seed": 277000001,
+      "day": 4,
+      "actors": 2,
+      "leaders": [
+        13
+      ],
+      "mafia_leader": true,
+      "invariant_to_concentration": true,
+      "changed_leaders": false,
+      "changed_exiles": false
+    },
+    "exceptions": [
+      {
+        "seed": 277002030,
+        "day": 5,
+        "actors": 4,
+        "leaders": [
+          0
+        ],
+        "mafia_leader": true,
+        "invariant_to_concentration": false,
+        "changed_leaders": true,
+        "changed_exiles": true
+      }
+    ]
+  },
+  "position_combined_R": {
+    "n": 1173,
+    "first_day": {
+      "3": 407,
+      "2": 713,
+      "4": 53
+    },
+    "mafia_leader": 1108,
+    "invariant_to_concentration": 1173,
+    "changed_leaders": 0,
+    "changed_exiles": 0,
+    "example": {
+      "seed": 277000002,
+      "day": 3,
+      "actors": 3,
+      "leaders": [
+        10
+      ],
+      "mafia_leader": true,
+      "invariant_to_concentration": true,
+      "changed_leaders": false,
+      "changed_exiles": false
+    },
+    "exceptions": []
+  },
+  "uniform_combined_": {
+    "n": 1362,
+    "first_day": {
+      "3": 479,
+      "2": 828,
+      "4": 54,
+      "5": 1
+    },
+    "mafia_leader": 1317,
+    "invariant_to_concentration": 1362,
+    "changed_leaders": 0,
+    "changed_exiles": 0,
+    "example": {
+      "seed": 277000002,
+      "day": 3,
+      "actors": 3,
+      "leaders": [
+        10
+      ],
+      "mafia_leader": true,
+      "invariant_to_concentration": true,
+      "changed_leaders": false,
+      "changed_exiles": false
+    },
+    "exceptions": []
+  },
+  "uniform_combined_R": {
+    "n": 1247,
+    "first_day": {
+      "3": 519,
+      "2": 696,
+      "4": 31,
+      "5": 1
+    },
+    "mafia_leader": 1186,
+    "invariant_to_concentration": 1247,
+    "changed_leaders": 0,
+    "changed_exiles": 0,
+    "example": {
+      "seed": 277000002,
+      "day": 3,
+      "actors": 3,
+      "leaders": [
+        10
+      ],
+      "mafia_leader": true,
+      "invariant_to_concentration": true,
+      "changed_leaders": false,
+      "changed_exiles": false
+    },
+    "exceptions": []
+  }
+}

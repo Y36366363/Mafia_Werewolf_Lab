@@ -1,0 +1,4589 @@
+{
+  "224": {
+    "openings": 2048,
+    "games": 28256,
+    "logical": 92160,
+    "labels": {
+      "c_civilian": 3332,
+      "p_civilian": 1040,
+      "m_pass": 1020,
+      "c_pass": 3499,
+      "p_pass": 989,
+      "m_civilian": 1028
+    },
+    "basic": {
+      "old": {
+        "wins": 197,
+        "reached": 1965,
+        "hit": 1023,
+        "available": 1726,
+        "pass_seats": 2241,
+        "pass_police": 2241
+      },
+      "old_attack": {
+        "wins": 37,
+        "reached": 1965,
+        "hit": 1965,
+        "available": 1726,
+        "pass_seats": 2241,
+        "pass_police": 2241
+      },
+      "mix": {
+        "wins": 197,
+        "reached": 1965,
+        "hit": 1023,
+        "available": 1860,
+        "pass_seats": 4017,
+        "pass_police": 1133
+      },
+      "attack": {
+        "wins": 177,
+        "reached": 1965,
+        "hit": 601,
+        "available": 1860,
+        "pass_seats": 4017,
+        "pass_police": 1133
+      },
+      "attack-old_attack": {
+        "n": 2048,
+        "gain": 150,
+        "loss": 10,
+        "delta": 0.068359375,
+        "ci95": [
+          0.049044129285273866,
+          0.08910640204342671
+        ]
+      },
+      "attack-mix": {
+        "n": 2048,
+        "gain": 81,
+        "loss": 101,
+        "delta": -0.009765625,
+        "ci95": [
+          -0.028011255738311362,
+          0.005071974227539761
+        ]
+      },
+      "old_attack-old": {
+        "n": 2048,
+        "gain": 3,
+        "loss": 163,
+        "delta": -0.078125,
+        "ci95": [
+          -0.09715630284482525,
+          -0.059146177759241185
+        ]
+      }
+    },
+    "strong": {
+      "old": {
+        "wins": 1157,
+        "reached": 2005,
+        "hit": 654,
+        "available": 1983,
+        "pass_seats": 1983,
+        "pass_police": 1983
+      },
+      "old_attack": {
+        "wins": 1099,
+        "reached": 2005,
+        "hit": 1983,
+        "available": 1983,
+        "pass_seats": 1983,
+        "pass_police": 1983
+      },
+      "mix": {
+        "wins": 1157,
+        "reached": 2005,
+        "hit": 654,
+        "available": 1898,
+        "pass_seats": 4233,
+        "pass_police": 971
+      },
+      "attack": {
+        "wins": 1407,
+        "reached": 2005,
+        "hit": 461,
+        "available": 1898,
+        "pass_seats": 4233,
+        "pass_police": 971
+      },
+      "attack-old_attack": {
+        "n": 2048,
+        "gain": 325,
+        "loss": 17,
+        "delta": 0.150390625,
+        "ci95": [
+          0.1229502969079781,
+          0.17847068892685558
+        ]
+      },
+      "attack-mix": {
+        "n": 2048,
+        "gain": 322,
+        "loss": 72,
+        "delta": 0.1220703125,
+        "ci95": [
+          0.09322266569171701,
+          0.15353899172205876
+        ]
+      },
+      "old_attack-old": {
+        "n": 2048,
+        "gain": 241,
+        "loss": 299,
+        "delta": -0.0283203125,
+        "ci95": [
+          -0.05682465566049647,
+          -0.00412567774818598
+        ]
+      }
+    },
+    "blocks": {
+      "position_original": {
+        "arms": {
+          "M2": {
+            "wins": 1162,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 34,
+            "draws_split": 17,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "M0": {
+            "wins": 1163,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "N": {
+            "wins": 1159,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "R": {
+            "wins": 1188,
+            "at_night2": 2031,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 34,
+            "draws_split": 17,
+            "fallback": 174,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 258,
+            "kills_changed_by_reveal": 18,
+            "counter": 356
+          },
+          "C": {
+            "wins": 1156,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 34,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "RC": {
+            "wins": 1182,
+            "at_night2": 2031,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 34,
+            "draws_split": 0,
+            "fallback": 174,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 254,
+            "kills_changed_by_reveal": 18,
+            "counter": 356
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 26,
+            "loss": 0,
+            "delta": 0.0126953125,
+            "ci95": [
+              0.005199754819874066,
+              0.020548463163641457
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 194,
+            "day2_exit_changes": 101,
+            "examples": {
+              "1": 275000078,
+              "-1": null
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 6,
+            "delta": -0.0029296875,
+            "ci95": [
+              -0.007628309156994376,
+              -3.154648034810165e-05
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 17,
+            "day2_exit_changes": 9,
+            "examples": {
+              "1": null,
+              "-1": 275000465
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 6,
+            "delta": -0.0029296875,
+            "ci95": [
+              -0.007628309156994376,
+              -3.154648034810165e-05
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 10,
+            "day2_exit_changes": 6,
+            "examples": {
+              "1": null,
+              "-1": 275000465
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 8,
+            "loss": 5,
+            "delta": 0.00146484375,
+            "ci95": [
+              -0.004852253627376789,
+              0.00915742346869839
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 136,
+            "day2_exit_changes": 82,
+            "examples": {
+              "1": 275000394,
+              "-1": 275000302
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.001953125,
+            "ci95": [
+              -0.0015211285667409268,
+              0.006136567544487828
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 107,
+            "day2_exit_changes": 64,
+            "examples": {
+              "1": 275000394,
+              "-1": null
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 5,
+            "delta": -0.00048828125,
+            "ci95": [
+              -0.00723888254711743,
+              0.005823595675673502
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 29,
+            "day2_exit_changes": 18,
+            "examples": {
+              "1": 275000555,
+              "-1": 275000302
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 26,
+            "loss": 0,
+            "delta": 0.0126953125,
+            "ci95": [
+              0.005199754819874066,
+              0.020548463163641457
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 190,
+            "day2_exit_changes": 104,
+            "examples": {
+              "1": 275000078,
+              "-1": null
+            }
+          }
+        },
+        "interactions": {
+          "civilian": 0.0
+        }
+      },
+      "position_ballot": {
+        "arms": {
+          "M2": {
+            "wins": 1162,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 34,
+            "draws_split": 17,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "M0": {
+            "wins": 1163,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "N": {
+            "wins": 1159,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 139,
+            "double": 59,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          }
+        },
+        "contrasts": {
+          "M2-N": {
+            "n": 2048,
+            "gain": 8,
+            "loss": 5,
+            "delta": 0.00146484375,
+            "ci95": [
+              -0.004852253627376789,
+              0.00915742346869839
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 136,
+            "day2_exit_changes": 82,
+            "examples": {
+              "1": 275000394,
+              "-1": 275000302
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.001953125,
+            "ci95": [
+              -0.0015211285667409268,
+              0.006136567544487828
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 107,
+            "day2_exit_changes": 64,
+            "examples": {
+              "1": 275000394,
+              "-1": null
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 5,
+            "delta": -0.00048828125,
+            "ci95": [
+              -0.00723888254711743,
+              0.005823595675673502
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 29,
+            "day2_exit_changes": 18,
+            "examples": {
+              "1": 275000555,
+              "-1": 275000302
+            }
+          }
+        },
+        "interactions": {}
+      },
+      "position_combined": {
+        "arms": {
+          "M2": {
+            "wins": 1157,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 68,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "M0": {
+            "wins": 1159,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "N": {
+            "wins": 1159,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "R": {
+            "wins": 1183,
+            "at_night2": 2031,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 68,
+            "fallback": 174,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 328,
+            "kills_changed_by_reveal": 18,
+            "counter": 356
+          },
+          "C": {
+            "wins": 1147,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 0,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "RC": {
+            "wins": 1173,
+            "at_night2": 2031,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 0,
+            "fallback": 174,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 309,
+            "kills_changed_by_reveal": 18,
+            "counter": 356
+          },
+          "I": {
+            "wins": 1157,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 68,
+            "fallback": 224,
+            "fallback_split": 151,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "S": {
+            "wins": 1157,
+            "at_night2": 2005,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 68,
+            "fallback": 224,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "RI": {
+            "wins": 1183,
+            "at_night2": 2031,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 68,
+            "fallback": 174,
+            "fallback_split": 115,
+            "votes_changed_by_reveal": 328,
+            "kills_changed_by_reveal": 18,
+            "counter": 356
+          },
+          "RS": {
+            "wins": 1183,
+            "at_night2": 2031,
+            "pair": 338,
+            "compare": 313,
+            "single": 93,
+            "double": 198,
+            "multi": 120,
+            "draws_split": 68,
+            "fallback": 174,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 328,
+            "kills_changed_by_reveal": 18,
+            "counter": 356
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 26,
+            "loss": 0,
+            "delta": 0.0126953125,
+            "ci95": [
+              0.005199754819874066,
+              0.020548463163641457
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 264,
+            "day2_exit_changes": 112,
+            "examples": {
+              "1": 275000078,
+              "-1": null
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 10,
+            "delta": -0.0048828125,
+            "ci95": [
+              -0.010419104638686182,
+              -0.0006405561272643787
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 68,
+            "day2_exit_changes": 34,
+            "examples": {
+              "1": null,
+              "-1": 275000465
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 10,
+            "delta": -0.0048828125,
+            "ci95": [
+              -0.010419104638686182,
+              -0.0006405561272643787
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 25,
+            "day2_exit_changes": 10,
+            "examples": {
+              "1": null,
+              "-1": 275000465
+            }
+          },
+          "S-I": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 151,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "RS-RI": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 115,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 6,
+            "loss": 8,
+            "delta": -0.0009765625,
+            "ci95": [
+              -0.00866436383362234,
+              0.005795931236200706
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 124,
+            "day2_exit_changes": 72,
+            "examples": {
+              "1": 275000555,
+              "-1": 275000302
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 16,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 6,
+            "loss": 8,
+            "delta": -0.0009765625,
+            "ci95": [
+              -0.00866436383362234,
+              0.005795931236200706
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 108,
+            "day2_exit_changes": 72,
+            "examples": {
+              "1": 275000555,
+              "-1": 275000302
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 26,
+            "loss": 0,
+            "delta": 0.0126953125,
+            "ci95": [
+              0.005199754819874066,
+              0.020548463163641457
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 245,
+            "day2_exit_changes": 136,
+            "examples": {
+              "1": 275000078,
+              "-1": null
+            }
+          },
+          "RI-I": {
+            "n": 2048,
+            "gain": 26,
+            "loss": 0,
+            "delta": 0.0126953125,
+            "ci95": [
+              0.005199754819874066,
+              0.020548463163641457
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 264,
+            "day2_exit_changes": 112,
+            "examples": {
+              "1": 275000078,
+              "-1": null
+            }
+          },
+          "RS-S": {
+            "n": 2048,
+            "gain": 26,
+            "loss": 0,
+            "delta": 0.0126953125,
+            "ci95": [
+              0.005199754819874066,
+              0.020548463163641457
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 264,
+            "day2_exit_changes": 112,
+            "examples": {
+              "1": 275000078,
+              "-1": null
+            }
+          }
+        },
+        "interactions": {
+          "civilian": 0.0,
+          "mafia": 0.0
+        }
+      },
+      "uniform_original": {
+        "arms": {
+          "M2": {
+            "wins": 1337,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 18,
+            "draws_split": 8,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "M0": {
+            "wins": 1338,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "N": {
+            "wins": 1349,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "R": {
+            "wins": 1372,
+            "at_night2": 2031,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 18,
+            "draws_split": 8,
+            "fallback": 166,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 178,
+            "kills_changed_by_reveal": 16,
+            "counter": 356
+          },
+          "C": {
+            "wins": 1335,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 18,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "RC": {
+            "wins": 1370,
+            "at_night2": 2031,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 18,
+            "draws_split": 0,
+            "fallback": 166,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 174,
+            "kills_changed_by_reveal": 16,
+            "counter": 356
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 35,
+            "loss": 0,
+            "delta": 0.01708984375,
+            "ci95": [
+              0.008355947376211433,
+              0.025920405886220167
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 100,
+            "day2_exit_changes": 78,
+            "examples": {
+              "1": 275000021,
+              "-1": null
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 2,
+            "delta": -0.0009765625,
+            "ci95": [
+              -0.004520185186623235,
+              0.0032416837475511264
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 8,
+            "day2_exit_changes": 3,
+            "examples": {
+              "1": null,
+              "-1": 275000950
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 2,
+            "delta": -0.0009765625,
+            "ci95": [
+              -0.004520185186623235,
+              0.0032416837475511264
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 3,
+            "day2_exit_changes": 2,
+            "examples": {
+              "1": null,
+              "-1": 275000950
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 7,
+            "loss": 19,
+            "delta": -0.005859375,
+            "ci95": [
+              -0.01599996598411054,
+              -0.00018559454314969235
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 107,
+            "day2_exit_changes": 47,
+            "examples": {
+              "1": 275000058,
+              "-1": 275000071
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 3,
+            "loss": 14,
+            "delta": -0.00537109375,
+            "ci95": [
+              -0.013938570136048573,
+              -0.0004367244801566406
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 86,
+            "day2_exit_changes": 35,
+            "examples": {
+              "1": 275000058,
+              "-1": 275000071
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 5,
+            "delta": -0.00048828125,
+            "ci95": [
+              -0.00723888254711743,
+              0.005823595675673502
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 21,
+            "day2_exit_changes": 12,
+            "examples": {
+              "1": 275000830,
+              "-1": 275000302
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 35,
+            "loss": 0,
+            "delta": 0.01708984375,
+            "ci95": [
+              0.008355947376211433,
+              0.025920405886220167
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 96,
+            "day2_exit_changes": 79,
+            "examples": {
+              "1": 275000021,
+              "-1": null
+            }
+          }
+        },
+        "interactions": {
+          "civilian": 0.0
+        }
+      },
+      "uniform_ballot": {
+        "arms": {
+          "M2": {
+            "wins": 1337,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 18,
+            "draws_split": 8,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "M0": {
+            "wins": 1338,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "N": {
+            "wins": 1349,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 129,
+            "double": 37,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          }
+        },
+        "contrasts": {
+          "M2-N": {
+            "n": 2048,
+            "gain": 7,
+            "loss": 19,
+            "delta": -0.005859375,
+            "ci95": [
+              -0.01599996598411054,
+              -0.00018559454314969235
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 107,
+            "day2_exit_changes": 47,
+            "examples": {
+              "1": 275000058,
+              "-1": 275000071
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 3,
+            "loss": 14,
+            "delta": -0.00537109375,
+            "ci95": [
+              -0.013938570136048573,
+              -0.0004367244801566406
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 86,
+            "day2_exit_changes": 35,
+            "examples": {
+              "1": 275000058,
+              "-1": 275000071
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 5,
+            "delta": -0.00048828125,
+            "ci95": [
+              -0.00723888254711743,
+              0.005823595675673502
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 21,
+            "day2_exit_changes": 12,
+            "examples": {
+              "1": 275000830,
+              "-1": 275000302
+            }
+          }
+        },
+        "interactions": {}
+      },
+      "uniform_combined": {
+        "arms": {
+          "M2": {
+            "wins": 1323,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 33,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "M0": {
+            "wins": 1323,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "N": {
+            "wins": 1349,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "R": {
+            "wins": 1362,
+            "at_night2": 2031,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 33,
+            "fallback": 166,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 222,
+            "kills_changed_by_reveal": 20,
+            "counter": 356
+          },
+          "C": {
+            "wins": 1315,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 0,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "RC": {
+            "wins": 1356,
+            "at_night2": 2031,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 0,
+            "fallback": 166,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 213,
+            "kills_changed_by_reveal": 20,
+            "counter": 356
+          },
+          "I": {
+            "wins": 1323,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 33,
+            "fallback": 205,
+            "fallback_split": 135,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "S": {
+            "wins": 1323,
+            "at_night2": 2005,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 33,
+            "fallback": 205,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 356
+          },
+          "RI": {
+            "wins": 1362,
+            "at_night2": 2031,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 33,
+            "fallback": 166,
+            "fallback_split": 105,
+            "votes_changed_by_reveal": 222,
+            "kills_changed_by_reveal": 20,
+            "counter": 356
+          },
+          "RS": {
+            "wins": 1362,
+            "at_night2": 2031,
+            "pair": 295,
+            "compare": 249,
+            "single": 91,
+            "double": 143,
+            "multi": 58,
+            "draws_split": 33,
+            "fallback": 166,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 222,
+            "kills_changed_by_reveal": 20,
+            "counter": 356
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 39,
+            "loss": 0,
+            "delta": 0.01904296875,
+            "ci95": [
+              0.009826075369435193,
+              0.028265650991902747
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 144,
+            "day2_exit_changes": 100,
+            "examples": {
+              "1": 275000021,
+              "-1": null
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 8,
+            "delta": -0.00390625,
+            "ci95": [
+              -0.009047990592033175,
+              -0.0002846296417733246
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 33,
+            "day2_exit_changes": 14,
+            "examples": {
+              "1": null,
+              "-1": 275000058
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 6,
+            "delta": -0.0029296875,
+            "ci95": [
+              -0.007628309156994376,
+              -3.154648034810165e-05
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 16,
+            "day2_exit_changes": 6,
+            "examples": {
+              "1": null,
+              "-1": 275000296
+            }
+          },
+          "S-I": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 135,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "RS-RI": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 105,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 7,
+            "loss": 33,
+            "delta": -0.0126953125,
+            "ci95": [
+              -0.0248036727543083,
+              -0.004134673507711735
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 154,
+            "day2_exit_changes": 67,
+            "examples": {
+              "1": 275000058,
+              "-1": 275000033
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 26,
+            "delta": -0.0126953125,
+            "ci95": [
+              -0.020548463163641457,
+              -0.005199754819874066
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 68,
+            "day2_exit_changes": 38,
+            "examples": {
+              "1": null,
+              "-1": 275000033
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 7,
+            "loss": 7,
+            "delta": 0.0,
+            "ci95": [
+              -0.007290907300849349,
+              0.007290907300849349
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 86,
+            "day2_exit_changes": 29,
+            "examples": {
+              "1": 275000058,
+              "-1": 275000302
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 41,
+            "loss": 0,
+            "delta": 0.02001953125,
+            "ci95": [
+              0.01057318440608302,
+              0.029430372016744692
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 135,
+            "day2_exit_changes": 108,
+            "examples": {
+              "1": 275000021,
+              "-1": null
+            }
+          },
+          "RI-I": {
+            "n": 2048,
+            "gain": 39,
+            "loss": 0,
+            "delta": 0.01904296875,
+            "ci95": [
+              0.009826075369435193,
+              0.028265650991902747
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 144,
+            "day2_exit_changes": 100,
+            "examples": {
+              "1": 275000021,
+              "-1": null
+            }
+          },
+          "RS-S": {
+            "n": 2048,
+            "gain": 39,
+            "loss": 0,
+            "delta": 0.01904296875,
+            "ci95": [
+              0.009826075369435193,
+              0.028265650991902747
+            ],
+            "day1_vote_changes": 140,
+            "day1_exit_changes": 76,
+            "day2_vote_changes": 144,
+            "day2_exit_changes": 100,
+            "examples": {
+              "1": 275000021,
+              "-1": null
+            }
+          }
+        },
+        "interactions": {
+          "civilian": 0.0009765625,
+          "mafia": 0.0
+        }
+      }
+    }
+  },
+  "336": {
+    "openings": 2048,
+    "games": 33618,
+    "logical": 92160,
+    "labels": {
+      "c_pass": 5475,
+      "p_civilian": 2034,
+      "p_pass": 2055,
+      "c_civilian": 5466,
+      "m_pass": 2021,
+      "m_civilian": 2075
+    },
+    "basic": {
+      "old": {
+        "wins": 71,
+        "reached": 2048,
+        "hit": 1029,
+        "available": 2048,
+        "pass_seats": 4331,
+        "pass_police": 4331
+      },
+      "old_attack": {
+        "wins": 10,
+        "reached": 2048,
+        "hit": 2048,
+        "available": 2048,
+        "pass_seats": 4331,
+        "pass_police": 4331
+      },
+      "mix": {
+        "wins": 71,
+        "reached": 2048,
+        "hit": 1029,
+        "available": 2036,
+        "pass_seats": 7214,
+        "pass_police": 2152
+      },
+      "attack": {
+        "wins": 54,
+        "reached": 2048,
+        "hit": 635,
+        "available": 2036,
+        "pass_seats": 7214,
+        "pass_police": 2152
+      },
+      "attack-old_attack": {
+        "n": 2048,
+        "gain": 50,
+        "loss": 6,
+        "delta": 0.021484375,
+        "ci95": [
+          0.010434839268970953,
+          0.0351175742790762
+        ]
+      },
+      "attack-mix": {
+        "n": 2048,
+        "gain": 44,
+        "loss": 61,
+        "delta": -0.00830078125,
+        "ci95": [
+          -0.023547578848613603,
+          0.0031135706658375643
+        ]
+      },
+      "old_attack-old": {
+        "n": 2048,
+        "gain": 6,
+        "loss": 67,
+        "delta": -0.02978515625,
+        "ci95": [
+          -0.0447935825173043,
+          -0.016868667966138413
+        ]
+      }
+    },
+    "strong": {
+      "old": {
+        "wins": 916,
+        "reached": 2048,
+        "hit": 749,
+        "available": 2048,
+        "pass_seats": 3997,
+        "pass_police": 3997
+      },
+      "old_attack": {
+        "wins": 450,
+        "reached": 2048,
+        "hit": 2048,
+        "available": 2048,
+        "pass_seats": 3997,
+        "pass_police": 3997
+      },
+      "mix": {
+        "wins": 916,
+        "reached": 2048,
+        "hit": 749,
+        "available": 2038,
+        "pass_seats": 7370,
+        "pass_police": 2028
+      },
+      "attack": {
+        "wins": 1085,
+        "reached": 2048,
+        "hit": 562,
+        "available": 2038,
+        "pass_seats": 7370,
+        "pass_police": 2028
+      },
+      "attack-old_attack": {
+        "n": 2048,
+        "gain": 663,
+        "loss": 28,
+        "delta": 0.31005859375,
+        "ci95": [
+          0.2740486285558301,
+          0.3455360594679338
+        ]
+      },
+      "attack-mix": {
+        "n": 2048,
+        "gain": 349,
+        "loss": 180,
+        "delta": 0.08251953125,
+        "ci95": [
+          0.05404432139565933,
+          0.11468692079167718
+        ]
+      },
+      "old_attack-old": {
+        "n": 2048,
+        "gain": 97,
+        "loss": 563,
+        "delta": -0.2275390625,
+        "ci95": [
+          -0.26585093274412397,
+          -0.19068896146690145
+        ]
+      }
+    },
+    "blocks": {
+      "position_original": {
+        "arms": {
+          "M2": {
+            "wins": 939,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 36,
+            "draws_split": 27,
+            "fallback": 719,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "M0": {
+            "wins": 930,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 723,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "N": {
+            "wins": 877,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 781,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "R": {
+            "wins": 986,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 36,
+            "draws_split": 27,
+            "fallback": 638,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 254,
+            "kills_changed_by_reveal": 34,
+            "counter": 402
+          },
+          "C": {
+            "wins": 935,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 36,
+            "draws_split": 0,
+            "fallback": 721,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "RC": {
+            "wins": 981,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 36,
+            "draws_split": 0,
+            "fallback": 642,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 256,
+            "kills_changed_by_reveal": 38,
+            "counter": 402
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 55,
+            "loss": 8,
+            "delta": 0.02294921875,
+            "ci95": [
+              0.011318419054257177,
+              0.03743886100430178
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 148,
+            "day2_exit_changes": 142,
+            "examples": {
+              "1": 276000065,
+              "-1": 276000124
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 5,
+            "delta": -0.001953125,
+            "ci95": [
+              -0.007577024713422257,
+              0.002414611433912868
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 27,
+            "day2_exit_changes": 11,
+            "examples": {
+              "1": 276000169,
+              "-1": 276000247
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 5,
+            "delta": -0.00244140625,
+            "ci95": [
+              -0.006893642795069007,
+              0.0005886474423340636
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 24,
+            "day2_exit_changes": 10,
+            "examples": {
+              "1": null,
+              "-1": 276000247
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 65,
+            "loss": 3,
+            "delta": 0.0302734375,
+            "ci95": [
+              0.017762042779463378,
+              0.04402994842573821
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 198,
+            "day2_exit_changes": 123,
+            "examples": {
+              "1": 276000023,
+              "-1": 276001057
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 56,
+            "loss": 3,
+            "delta": 0.02587890625,
+            "ci95": [
+              0.014256701149959397,
+              0.03895642323157323
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 167,
+            "day2_exit_changes": 109,
+            "examples": {
+              "1": 276000023,
+              "-1": 276001057
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 9,
+            "loss": 0,
+            "delta": 0.00439453125,
+            "ci95": [
+              0.0004516728332635533,
+              0.00973865468805779
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 31,
+            "day2_exit_changes": 14,
+            "examples": {
+              "1": 276000930,
+              "-1": null
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 54,
+            "loss": 8,
+            "delta": 0.0224609375,
+            "ci95": [
+              0.010950391257197037,
+              0.036862781314037
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 147,
+            "day2_exit_changes": 141,
+            "examples": {
+              "1": 276000065,
+              "-1": 276000124
+            }
+          }
+        },
+        "interactions": {
+          "civilian": -0.00048828125
+        }
+      },
+      "position_ballot": {
+        "arms": {
+          "M2": {
+            "wins": 938,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 36,
+            "draws_split": 27,
+            "fallback": 720,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "M0": {
+            "wins": 929,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 724,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "N": {
+            "wins": 876,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 177,
+            "double": 45,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 782,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          }
+        },
+        "contrasts": {
+          "M2-N": {
+            "n": 2048,
+            "gain": 65,
+            "loss": 3,
+            "delta": 0.0302734375,
+            "ci95": [
+              0.017762042779463378,
+              0.04402994842573821
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 198,
+            "day2_exit_changes": 123,
+            "examples": {
+              "1": 276000023,
+              "-1": 276001057
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 56,
+            "loss": 3,
+            "delta": 0.02587890625,
+            "ci95": [
+              0.014256701149959397,
+              0.03895642323157323
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 167,
+            "day2_exit_changes": 109,
+            "examples": {
+              "1": 276000023,
+              "-1": 276001057
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 9,
+            "loss": 0,
+            "delta": 0.00439453125,
+            "ci95": [
+              0.0004516728332635533,
+              0.00973865468805779
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 31,
+            "day2_exit_changes": 14,
+            "examples": {
+              "1": 276000930,
+              "-1": null
+            }
+          }
+        },
+        "interactions": {}
+      },
+      "position_combined": {
+        "arms": {
+          "M2": {
+            "wins": 916,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 110,
+            "fallback": 739,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "M0": {
+            "wins": 870,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 782,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "N": {
+            "wins": 876,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 782,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "R": {
+            "wins": 972,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 110,
+            "fallback": 641,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 320,
+            "kills_changed_by_reveal": 40,
+            "counter": 402
+          },
+          "C": {
+            "wins": 896,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 0,
+            "fallback": 756,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "RC": {
+            "wins": 950,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 0,
+            "fallback": 654,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 316,
+            "kills_changed_by_reveal": 56,
+            "counter": 402
+          },
+          "I": {
+            "wins": 916,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 110,
+            "fallback": 739,
+            "fallback_split": 671,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "S": {
+            "wins": 916,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 110,
+            "fallback": 739,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "RI": {
+            "wins": 972,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 110,
+            "fallback": 641,
+            "fallback_split": 576,
+            "votes_changed_by_reveal": 320,
+            "kills_changed_by_reveal": 40,
+            "counter": 402
+          },
+          "RS": {
+            "wins": 972,
+            "at_night2": 2048,
+            "pair": 321,
+            "compare": 298,
+            "single": 50,
+            "double": 213,
+            "multi": 140,
+            "draws_split": 110,
+            "fallback": 641,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 320,
+            "kills_changed_by_reveal": 40,
+            "counter": 402
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 63,
+            "loss": 7,
+            "delta": 0.02734375,
+            "ci95": [
+              0.014811862755788736,
+              0.042294630038949114
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 197,
+            "day2_exit_changes": 163,
+            "examples": {
+              "1": 276000065,
+              "-1": 276000440
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 3,
+            "loss": 23,
+            "delta": -0.009765625,
+            "ci95": [
+              -0.019625982617791273,
+              -0.0027339067250182086
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 110,
+            "day2_exit_changes": 48,
+            "examples": {
+              "1": 276000169,
+              "-1": 276000167
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 23,
+            "delta": -0.0107421875,
+            "ci95": [
+              -0.01929958197207403,
+              -0.0036336012897105387
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 81,
+            "day2_exit_changes": 38,
+            "examples": {
+              "1": 276001720,
+              "-1": 276000149
+            }
+          },
+          "S-I": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 581,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "RS-RI": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 495,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 48,
+            "loss": 8,
+            "delta": 0.01953125,
+            "ci95": [
+              0.008779647067756882,
+              0.033382892840808545
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 145,
+            "day2_exit_changes": 105,
+            "examples": {
+              "1": 276000023,
+              "-1": 276000414
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 7,
+            "delta": -0.0029296875,
+            "ci95": [
+              -0.009002349769114805,
+              0.0007772706259595969
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 23,
+            "day2_exit_changes": 20,
+            "examples": {
+              "1": 276000454,
+              "-1": 276000414
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 47,
+            "loss": 1,
+            "delta": 0.0224609375,
+            "ci95": [
+              0.012068880254445524,
+              0.033443102165604865
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 122,
+            "day2_exit_changes": 85,
+            "examples": {
+              "1": 276000023,
+              "-1": 276001656
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 65,
+            "loss": 11,
+            "delta": 0.0263671875,
+            "ci95": [
+              0.013645453149025233,
+              0.042145660578353866
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 181,
+            "day2_exit_changes": 167,
+            "examples": {
+              "1": 276000065,
+              "-1": 276000149
+            }
+          },
+          "RI-I": {
+            "n": 2048,
+            "gain": 63,
+            "loss": 7,
+            "delta": 0.02734375,
+            "ci95": [
+              0.014811862755788736,
+              0.042294630038949114
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 197,
+            "day2_exit_changes": 163,
+            "examples": {
+              "1": 276000065,
+              "-1": 276000440
+            }
+          },
+          "RS-S": {
+            "n": 2048,
+            "gain": 63,
+            "loss": 7,
+            "delta": 0.02734375,
+            "ci95": [
+              0.014811862755788736,
+              0.042294630038949114
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 197,
+            "day2_exit_changes": 163,
+            "examples": {
+              "1": 276000065,
+              "-1": 276000440
+            }
+          }
+        },
+        "interactions": {
+          "civilian": -0.0009765625,
+          "mafia": 0.0
+        }
+      },
+      "uniform_original": {
+        "arms": {
+          "M2": {
+            "wins": 1060,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 55,
+            "draws_split": 41,
+            "fallback": 867,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "M0": {
+            "wins": 1049,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 878,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "N": {
+            "wins": 1037,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 905,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "R": {
+            "wins": 1112,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 55,
+            "draws_split": 41,
+            "fallback": 782,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 231,
+            "kills_changed_by_reveal": 32,
+            "counter": 402
+          },
+          "C": {
+            "wins": 1051,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 55,
+            "draws_split": 0,
+            "fallback": 869,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "RC": {
+            "wins": 1103,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 55,
+            "draws_split": 0,
+            "fallback": 785,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 236,
+            "kills_changed_by_reveal": 39,
+            "counter": 402
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 61,
+            "loss": 9,
+            "delta": 0.025390625,
+            "ci95": [
+              0.013079934983512299,
+              0.040559059759200135
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 155,
+            "day2_exit_changes": 144,
+            "examples": {
+              "1": 276000024,
+              "-1": 276000361
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 10,
+            "delta": -0.00439453125,
+            "ci95": [
+              -0.011050016526358772,
+              -0.0003070385747767939
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 41,
+            "day2_exit_changes": 17,
+            "examples": {
+              "1": 276000365,
+              "-1": 276000247
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 9,
+            "delta": -0.00439453125,
+            "ci95": [
+              -0.00973865468805779,
+              -0.0004516728332635533
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 35,
+            "day2_exit_changes": 14,
+            "examples": {
+              "1": null,
+              "-1": 276000247
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 39,
+            "loss": 16,
+            "delta": 0.01123046875,
+            "ci95": [
+              0.002394968761210176,
+              0.024589265165198538
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 156,
+            "day2_exit_changes": 100,
+            "examples": {
+              "1": 276000058,
+              "-1": 276000034
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 27,
+            "loss": 15,
+            "delta": 0.005859375,
+            "ci95": [
+              -0.0016174114351702204,
+              0.017408077318678387
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 107,
+            "day2_exit_changes": 78,
+            "examples": {
+              "1": 276000058,
+              "-1": 276000034
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 12,
+            "loss": 1,
+            "delta": 0.00537109375,
+            "ci95": [
+              0.0006897116793878123,
+              0.012373045296902634
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 49,
+            "day2_exit_changes": 22,
+            "examples": {
+              "1": 276000633,
+              "-1": 276000501
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 61,
+            "loss": 9,
+            "delta": 0.025390625,
+            "ci95": [
+              0.013079934983512299,
+              0.040559059759200135
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 153,
+            "day2_exit_changes": 145,
+            "examples": {
+              "1": 276000024,
+              "-1": 276000361
+            }
+          }
+        },
+        "interactions": {
+          "civilian": 0.0
+        }
+      },
+      "uniform_ballot": {
+        "arms": {
+          "M2": {
+            "wins": 1060,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 55,
+            "draws_split": 41,
+            "fallback": 867,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "M0": {
+            "wins": 1049,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 878,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "N": {
+            "wins": 1037,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 170,
+            "double": 67,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 905,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          }
+        },
+        "contrasts": {
+          "M2-N": {
+            "n": 2048,
+            "gain": 39,
+            "loss": 16,
+            "delta": 0.01123046875,
+            "ci95": [
+              0.002394968761210176,
+              0.024589265165198538
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 156,
+            "day2_exit_changes": 100,
+            "examples": {
+              "1": 276000058,
+              "-1": 276000034
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 27,
+            "loss": 15,
+            "delta": 0.005859375,
+            "ci95": [
+              -0.0016174114351702204,
+              0.017408077318678387
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 107,
+            "day2_exit_changes": 78,
+            "examples": {
+              "1": 276000058,
+              "-1": 276000034
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 12,
+            "loss": 1,
+            "delta": 0.00537109375,
+            "ci95": [
+              0.0006897116793878123,
+              0.012373045296902634
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 49,
+            "day2_exit_changes": 22,
+            "examples": {
+              "1": 276000633,
+              "-1": 276000501
+            }
+          }
+        },
+        "interactions": {}
+      },
+      "uniform_combined": {
+        "arms": {
+          "M2": {
+            "wins": 1033,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 125,
+            "fallback": 884,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "M0": {
+            "wins": 1010,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 920,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "N": {
+            "wins": 1037,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 905,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "R": {
+            "wins": 1092,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 125,
+            "fallback": 792,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 266,
+            "kills_changed_by_reveal": 45,
+            "counter": 402
+          },
+          "C": {
+            "wins": 1010,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 0,
+            "fallback": 905,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "RC": {
+            "wins": 1069,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 0,
+            "fallback": 809,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 271,
+            "kills_changed_by_reveal": 59,
+            "counter": 402
+          },
+          "I": {
+            "wins": 1033,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 125,
+            "fallback": 884,
+            "fallback_split": 797,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "S": {
+            "wins": 1033,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 125,
+            "fallback": 884,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 402
+          },
+          "RI": {
+            "wins": 1092,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 125,
+            "fallback": 792,
+            "fallback_split": 699,
+            "votes_changed_by_reveal": 266,
+            "kills_changed_by_reveal": 45,
+            "counter": 402
+          },
+          "RS": {
+            "wins": 1092,
+            "at_night2": 2048,
+            "pair": 358,
+            "compare": 301,
+            "single": 52,
+            "double": 209,
+            "multi": 166,
+            "draws_split": 125,
+            "fallback": 792,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 266,
+            "kills_changed_by_reveal": 45,
+            "counter": 402
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 69,
+            "loss": 10,
+            "delta": 0.02880859375,
+            "ci95": [
+              0.01564181433021256,
+              0.04477529818485885
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 176,
+            "day2_exit_changes": 156,
+            "examples": {
+              "1": 276000024,
+              "-1": 276000361
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 2,
+            "loss": 25,
+            "delta": -0.01123046875,
+            "ci95": [
+              -0.02081168876160402,
+              -0.003770856216940654
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 125,
+            "day2_exit_changes": 54,
+            "examples": {
+              "1": 276000365,
+              "-1": 276000058
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 24,
+            "delta": -0.01123046875,
+            "ci95": [
+              -0.019909286282162323,
+              -0.003945771474802226
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 109,
+            "day2_exit_changes": 46,
+            "examples": {
+              "1": 276000436,
+              "-1": 276000158
+            }
+          },
+          "S-I": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 675,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "RS-RI": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 600,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 29,
+            "loss": 33,
+            "delta": -0.001953125,
+            "ci95": [
+              -0.013722797351992382,
+              0.008663433267262299
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 189,
+            "day2_exit_changes": 109,
+            "examples": {
+              "1": 276000058,
+              "-1": 276000034
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 28,
+            "delta": -0.01318359375,
+            "ci95": [
+              -0.022324906662082627,
+              -0.005241851823240766
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 42,
+            "day2_exit_changes": 42,
+            "examples": {
+              "1": 276000648,
+              "-1": 276000034
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 28,
+            "loss": 5,
+            "delta": 0.01123046875,
+            "ci95": [
+              0.0034020943125803948,
+              0.02235399769802092
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 147,
+            "day2_exit_changes": 67,
+            "examples": {
+              "1": 276000058,
+              "-1": 276000501
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 71,
+            "loss": 12,
+            "delta": 0.02880859375,
+            "ci95": [
+              0.015458231749978303,
+              0.04519089207866072
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 171,
+            "day2_exit_changes": 161,
+            "examples": {
+              "1": 276000024,
+              "-1": 276000361
+            }
+          },
+          "RI-I": {
+            "n": 2048,
+            "gain": 69,
+            "loss": 10,
+            "delta": 0.02880859375,
+            "ci95": [
+              0.01564181433021256,
+              0.04477529818485885
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 176,
+            "day2_exit_changes": 156,
+            "examples": {
+              "1": 276000024,
+              "-1": 276000361
+            }
+          },
+          "RS-S": {
+            "n": 2048,
+            "gain": 69,
+            "loss": 10,
+            "delta": 0.02880859375,
+            "ci95": [
+              0.01564181433021256,
+              0.04477529818485885
+            ],
+            "day1_vote_changes": 132,
+            "day1_exit_changes": 91,
+            "day2_vote_changes": 176,
+            "day2_exit_changes": 156,
+            "examples": {
+              "1": 276000024,
+              "-1": 276000361
+            }
+          }
+        },
+        "interactions": {
+          "civilian": 0.0,
+          "mafia": 0.0
+        }
+      }
+    }
+  },
+  "448": {
+    "openings": 2048,
+    "games": 38017,
+    "logical": 92160,
+    "labels": {
+      "c_civilian": 7392,
+      "c_pass": 7631,
+      "p_civilian": 3097,
+      "p_pass": 3102,
+      "m_pass": 3054,
+      "m_civilian": 3090
+    },
+    "basic": {
+      "old": {
+        "wins": 16,
+        "reached": 2048,
+        "hit": 1041,
+        "available": 2048,
+        "pass_seats": 6428,
+        "pass_police": 6428
+      },
+      "old_attack": {
+        "wins": 1,
+        "reached": 2048,
+        "hit": 2048,
+        "available": 2048,
+        "pass_seats": 6428,
+        "pass_police": 6428
+      },
+      "mix": {
+        "wins": 16,
+        "reached": 2048,
+        "hit": 1041,
+        "available": 2044,
+        "pass_seats": 10340,
+        "pass_police": 3228
+      },
+      "attack": {
+        "wins": 16,
+        "reached": 2048,
+        "hit": 664,
+        "available": 2044,
+        "pass_seats": 10340,
+        "pass_police": 3228
+      },
+      "attack-old_attack": {
+        "n": 2048,
+        "gain": 15,
+        "loss": 0,
+        "delta": 0.00732421875,
+        "ci95": [
+          0.0018236736639936101,
+          0.013707801711065457
+        ]
+      },
+      "attack-mix": {
+        "n": 2048,
+        "gain": 15,
+        "loss": 15,
+        "delta": 0.0,
+        "ci95": [
+          -0.00893321878367551,
+          0.00893321878367551
+        ]
+      },
+      "old_attack-old": {
+        "n": 2048,
+        "gain": 1,
+        "loss": 16,
+        "delta": -0.00732421875,
+        "ci95": [
+          -0.014948270017204375,
+          -0.0016293670339627604
+        ]
+      }
+    },
+    "strong": {
+      "old": {
+        "wins": 500,
+        "reached": 2048,
+        "hit": 721,
+        "available": 2048,
+        "pass_seats": 5680,
+        "pass_police": 5680
+      },
+      "old_attack": {
+        "wins": 211,
+        "reached": 2048,
+        "hit": 2048,
+        "available": 2048,
+        "pass_seats": 5680,
+        "pass_police": 5680
+      },
+      "mix": {
+        "wins": 500,
+        "reached": 2048,
+        "hit": 721,
+        "available": 2046,
+        "pass_seats": 10387,
+        "pass_police": 2976
+      },
+      "attack": {
+        "wins": 623,
+        "reached": 2048,
+        "hit": 586,
+        "available": 2046,
+        "pass_seats": 10387,
+        "pass_police": 2976
+      },
+      "attack-old_attack": {
+        "n": 2048,
+        "gain": 456,
+        "loss": 44,
+        "delta": 0.201171875,
+        "ci95": [
+          0.16824805106751936,
+          0.23509860167011226
+        ]
+      },
+      "attack-mix": {
+        "n": 2048,
+        "gain": 271,
+        "loss": 148,
+        "delta": 0.06005859375,
+        "ci95": [
+          0.03519762312149349,
+          0.08894178046287954
+        ]
+      },
+      "old_attack-old": {
+        "n": 2048,
+        "gain": 61,
+        "loss": 350,
+        "delta": -0.14111328125,
+        "ci95": [
+          -0.1732242867433555,
+          -0.11116172185027243
+        ]
+      }
+    },
+    "blocks": {
+      "position_original": {
+        "arms": {
+          "M2": {
+            "wins": 521,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 267,
+            "double": 25,
+            "multi": 15,
+            "draws_split": 15,
+            "fallback": 1327,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "M0": {
+            "wins": 517,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 267,
+            "double": 25,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1329,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "N": {
+            "wins": 461,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 267,
+            "double": 25,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1362,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "R": {
+            "wins": 571,
+            "at_night2": 2048,
+            "pair": 539,
+            "compare": 485,
+            "single": 267,
+            "double": 25,
+            "multi": 15,
+            "draws_split": 15,
+            "fallback": 1181,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 565,
+            "kills_changed_by_reveal": 54,
+            "counter": 391
+          },
+          "C": {
+            "wins": 522,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 267,
+            "double": 25,
+            "multi": 15,
+            "draws_split": 0,
+            "fallback": 1327,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "RC": {
+            "wins": 571,
+            "at_night2": 2048,
+            "pair": 539,
+            "compare": 485,
+            "single": 267,
+            "double": 25,
+            "multi": 15,
+            "draws_split": 0,
+            "fallback": 1181,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 563,
+            "kills_changed_by_reveal": 55,
+            "counter": 391
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 52,
+            "loss": 2,
+            "delta": 0.0244140625,
+            "ci95": [
+              0.013321559949028774,
+              0.03660164798202723
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 428,
+            "day2_exit_changes": 425,
+            "examples": {
+              "1": 277000049,
+              "-1": 277000449
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 0,
+            "delta": 0.00048828125,
+            "ci95": [
+              -0.0034774107149837174,
+              0.003622302828108039
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 15,
+            "day2_exit_changes": 4,
+            "examples": {
+              "1": 277000595,
+              "-1": null
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 1,
+            "loss": 1,
+            "delta": 0.0,
+            "ci95": [
+              -0.004429324886881519,
+              0.004429324886881519
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 12,
+            "day2_exit_changes": 3,
+            "examples": {
+              "1": 277000595,
+              "-1": 277001664
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 61,
+            "loss": 1,
+            "delta": 0.029296875,
+            "ci95": [
+              0.017508663235738717,
+              0.04139371400531432
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 230,
+            "day2_exit_changes": 159,
+            "examples": {
+              "1": 277000045,
+              "-1": 277001302
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 57,
+            "loss": 1,
+            "delta": 0.02734375,
+            "ci95": [
+              0.015930378909277947,
+              0.03913748789943638
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 215,
+            "day2_exit_changes": 151,
+            "examples": {
+              "1": 277000045,
+              "-1": 277001302
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.001953125,
+            "ci95": [
+              -0.0015211285667409268,
+              0.006136567544487828
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 15,
+            "day2_exit_changes": 8,
+            "examples": {
+              "1": 277000048,
+              "-1": null
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 52,
+            "loss": 3,
+            "delta": 0.02392578125,
+            "ci95": [
+              0.01273147558454129,
+              0.036682210119957016
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 426,
+            "day2_exit_changes": 424,
+            "examples": {
+              "1": 277000049,
+              "-1": 277000449
+            }
+          }
+        },
+        "interactions": {
+          "civilian": -0.00048828125
+        }
+      },
+      "position_ballot": {
+        "arms": {
+          "M2": {
+            "wins": 521,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 267,
+            "double": 25,
+            "multi": 15,
+            "draws_split": 15,
+            "fallback": 1327,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "M0": {
+            "wins": 517,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 267,
+            "double": 25,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1329,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "N": {
+            "wins": 461,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 267,
+            "double": 25,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1362,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          }
+        },
+        "contrasts": {
+          "M2-N": {
+            "n": 2048,
+            "gain": 61,
+            "loss": 1,
+            "delta": 0.029296875,
+            "ci95": [
+              0.017508663235738717,
+              0.04139371400531432
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 230,
+            "day2_exit_changes": 159,
+            "examples": {
+              "1": 277000045,
+              "-1": 277001302
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 57,
+            "loss": 1,
+            "delta": 0.02734375,
+            "ci95": [
+              0.015930378909277947,
+              0.03913748789943638
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 215,
+            "day2_exit_changes": 151,
+            "examples": {
+              "1": 277000045,
+              "-1": 277001302
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.001953125,
+            "ci95": [
+              -0.0015211285667409268,
+              0.006136567544487828
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 15,
+            "day2_exit_changes": 8,
+            "examples": {
+              "1": 277000048,
+              "-1": null
+            }
+          }
+        },
+        "interactions": {}
+      },
+      "position_combined": {
+        "arms": {
+          "M2": {
+            "wins": 500,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 114,
+            "fallback": 1344,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "M0": {
+            "wins": 473,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 131,
+            "double": 195,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1361,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "N": {
+            "wins": 461,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 131,
+            "double": 195,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1362,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "R": {
+            "wins": 557,
+            "at_night2": 2048,
+            "pair": 539,
+            "compare": 485,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 114,
+            "fallback": 1184,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 607,
+            "kills_changed_by_reveal": 62,
+            "counter": 391
+          },
+          "C": {
+            "wins": 493,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 0,
+            "fallback": 1353,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "RC": {
+            "wins": 538,
+            "at_night2": 2048,
+            "pair": 539,
+            "compare": 485,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 0,
+            "fallback": 1191,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 609,
+            "kills_changed_by_reveal": 79,
+            "counter": 391
+          },
+          "I": {
+            "wins": 500,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 114,
+            "fallback": 1344,
+            "fallback_split": 1330,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "S": {
+            "wins": 500,
+            "at_night2": 2048,
+            "pair": 522,
+            "compare": 468,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 114,
+            "fallback": 1344,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "RI": {
+            "wins": 557,
+            "at_night2": 2048,
+            "pair": 539,
+            "compare": 485,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 114,
+            "fallback": 1184,
+            "fallback_split": 1173,
+            "votes_changed_by_reveal": 607,
+            "kills_changed_by_reveal": 62,
+            "counter": 391
+          },
+          "RS": {
+            "wins": 557,
+            "at_night2": 2048,
+            "pair": 539,
+            "compare": 485,
+            "single": 131,
+            "double": 195,
+            "multi": 125,
+            "draws_split": 114,
+            "fallback": 1184,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 607,
+            "kills_changed_by_reveal": 62,
+            "counter": 391
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 61,
+            "loss": 4,
+            "delta": 0.02783203125,
+            "ci95": [
+              0.015617853842967239,
+              0.04173669694261582
+            ],
+            "p": 3.918664438079533e-14,
+            "bonferroni": 4.70239732569544e-13,
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 453,
+            "day2_exit_changes": 432,
+            "examples": {
+              "1": 277000049,
+              "-1": 277000449
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 6,
+            "loss": 13,
+            "delta": -0.00341796875,
+            "ci95": [
+              -0.01235403122959657,
+              0.0024678998563434622
+            ],
+            "p": 0.1670684814453125,
+            "bonferroni": 1.0,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 114,
+            "day2_exit_changes": 44,
+            "examples": {
+              "1": 277000248,
+              "-1": 277000220
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 3,
+            "loss": 22,
+            "delta": -0.00927734375,
+            "ci95": [
+              -0.01900936081492642,
+              -0.0024463076872068114
+            ],
+            "p": 0.00015652179718017578,
+            "bonferroni": 0.0018782615661621094,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 86,
+            "day2_exit_changes": 31,
+            "examples": {
+              "1": 277000595,
+              "-1": 277000000
+            }
+          },
+          "S-I": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "p": 1.0,
+            "bonferroni": 1.0,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 852,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "RS-RI": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "p": 1.0,
+            "bonferroni": 1.0,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 713,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 46,
+            "loss": 7,
+            "delta": 0.01904296875,
+            "ci95": [
+              0.00852435239625101,
+              0.032526890090631644
+            ],
+            "p": 4.003196174551249e-08,
+            "bonferroni": 4.803835409461499e-07,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 205,
+            "day2_exit_changes": 156,
+            "examples": {
+              "1": 277000048,
+              "-1": 277000682
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 15,
+            "loss": 3,
+            "delta": 0.005859375,
+            "ci95": [
+              0.0006525052748545698,
+              0.014589234095250033
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 86,
+            "day2_exit_changes": 74,
+            "examples": {
+              "1": 277000070,
+              "-1": 277000682
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 31,
+            "loss": 4,
+            "delta": 0.01318359375,
+            "ci95": [
+              0.004771089712950801,
+              0.024370380138153756
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 119,
+            "day2_exit_changes": 82,
+            "examples": {
+              "1": 277000048,
+              "-1": 277000701
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 60,
+            "loss": 15,
+            "delta": 0.02197265625,
+            "ci95": [
+              0.009986181750297049,
+              0.03765075643832272
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 445,
+            "day2_exit_changes": 439,
+            "examples": {
+              "1": 277000049,
+              "-1": 277000000
+            }
+          },
+          "RI-I": {
+            "n": 2048,
+            "gain": 61,
+            "loss": 4,
+            "delta": 0.02783203125,
+            "ci95": [
+              0.015617853842967239,
+              0.04173669694261582
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 453,
+            "day2_exit_changes": 432,
+            "examples": {
+              "1": 277000049,
+              "-1": 277000449
+            }
+          },
+          "RS-S": {
+            "n": 2048,
+            "gain": 61,
+            "loss": 4,
+            "delta": 0.02783203125,
+            "ci95": [
+              0.015617853842967239,
+              0.04173669694261582
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 453,
+            "day2_exit_changes": 432,
+            "examples": {
+              "1": 277000049,
+              "-1": 277000449
+            }
+          }
+        },
+        "interactions": {
+          "civilian": -0.005859375,
+          "mafia": 0.0
+        }
+      },
+      "uniform_original": {
+        "arms": {
+          "M2": {
+            "wins": 616,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 252,
+            "double": 73,
+            "multi": 48,
+            "draws_split": 44,
+            "fallback": 1355,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "M0": {
+            "wins": 616,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 252,
+            "double": 73,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1360,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "N": {
+            "wins": 568,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 252,
+            "double": 73,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1390,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "R": {
+            "wins": 661,
+            "at_night2": 2048,
+            "pair": 628,
+            "compare": 521,
+            "single": 252,
+            "double": 73,
+            "multi": 48,
+            "draws_split": 44,
+            "fallback": 1255,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 489,
+            "kills_changed_by_reveal": 38,
+            "counter": 391
+          },
+          "C": {
+            "wins": 612,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 252,
+            "double": 73,
+            "multi": 48,
+            "draws_split": 0,
+            "fallback": 1359,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "RC": {
+            "wins": 655,
+            "at_night2": 2048,
+            "pair": 628,
+            "compare": 521,
+            "single": 252,
+            "double": 73,
+            "multi": 48,
+            "draws_split": 0,
+            "fallback": 1256,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 489,
+            "kills_changed_by_reveal": 42,
+            "counter": 391
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 51,
+            "loss": 6,
+            "delta": 0.02197265625,
+            "ci95": [
+              0.010801236845727048,
+              0.03569396994894969
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 399,
+            "day2_exit_changes": 389,
+            "examples": {
+              "1": 277000022,
+              "-1": 277000364
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 4,
+            "delta": -0.001953125,
+            "ci95": [
+              -0.006136567544487828,
+              0.0015211285667409268
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 44,
+            "day2_exit_changes": 11,
+            "examples": {
+              "1": null,
+              "-1": 277000487
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 6,
+            "delta": -0.0029296875,
+            "ci95": [
+              -0.007628309156994376,
+              -3.154648034810165e-05
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 26,
+            "day2_exit_changes": 8,
+            "examples": {
+              "1": null,
+              "-1": 277000048
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 58,
+            "loss": 10,
+            "delta": 0.0234375,
+            "ci95": [
+              0.011495189354325907,
+              0.03849309786497139
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 188,
+            "day2_exit_changes": 129,
+            "examples": {
+              "1": 277000002,
+              "-1": 277000241
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 50,
+            "loss": 2,
+            "delta": 0.0234375,
+            "ci95": [
+              0.012560166642837762,
+              0.035461146473115886
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 141,
+            "day2_exit_changes": 106,
+            "examples": {
+              "1": 277000002,
+              "-1": 277001054
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 8,
+            "loss": 8,
+            "delta": 0.0,
+            "ci95": [
+              -0.007537457004440764,
+              0.007537457004440764
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 47,
+            "day2_exit_changes": 23,
+            "examples": {
+              "1": 277000258,
+              "-1": 277000241
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 52,
+            "loss": 9,
+            "delta": 0.02099609375,
+            "ci95": [
+              0.009760492606795557,
+              0.035375010608959125
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 395,
+            "day2_exit_changes": 389,
+            "examples": {
+              "1": 277000022,
+              "-1": 277000048
+            }
+          }
+        },
+        "interactions": {
+          "civilian": -0.0009765625
+        }
+      },
+      "uniform_ballot": {
+        "arms": {
+          "M2": {
+            "wins": 616,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 252,
+            "double": 73,
+            "multi": 48,
+            "draws_split": 44,
+            "fallback": 1355,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "M0": {
+            "wins": 616,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 252,
+            "double": 73,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1360,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "N": {
+            "wins": 568,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 252,
+            "double": 73,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1390,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          }
+        },
+        "contrasts": {
+          "M2-N": {
+            "n": 2048,
+            "gain": 58,
+            "loss": 10,
+            "delta": 0.0234375,
+            "ci95": [
+              0.011495189354325907,
+              0.03849309786497139
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 188,
+            "day2_exit_changes": 129,
+            "examples": {
+              "1": 277000002,
+              "-1": 277000241
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 50,
+            "loss": 2,
+            "delta": 0.0234375,
+            "ci95": [
+              0.012560166642837762,
+              0.035461146473115886
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 141,
+            "day2_exit_changes": 106,
+            "examples": {
+              "1": 277000002,
+              "-1": 277001054
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 8,
+            "loss": 8,
+            "delta": 0.0,
+            "ci95": [
+              -0.007537457004440764,
+              0.007537457004440764
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 47,
+            "day2_exit_changes": 23,
+            "examples": {
+              "1": 277000258,
+              "-1": 277000241
+            }
+          }
+        },
+        "interactions": {}
+      },
+      "uniform_combined": {
+        "arms": {
+          "M2": {
+            "wins": 583,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 148,
+            "fallback": 1374,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "M0": {
+            "wins": 572,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 138,
+            "double": 216,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1396,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "N": {
+            "wins": 568,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 138,
+            "double": 216,
+            "multi": 0,
+            "draws_split": 0,
+            "fallback": 1390,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "R": {
+            "wins": 638,
+            "at_night2": 2048,
+            "pair": 628,
+            "compare": 521,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 148,
+            "fallback": 1261,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 527,
+            "kills_changed_by_reveal": 49,
+            "counter": 391
+          },
+          "C": {
+            "wins": 560,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 0,
+            "fallback": 1398,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "RC": {
+            "wins": 604,
+            "at_night2": 2048,
+            "pair": 628,
+            "compare": 521,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 0,
+            "fallback": 1272,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 542,
+            "kills_changed_by_reveal": 78,
+            "counter": 391
+          },
+          "I": {
+            "wins": 583,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 148,
+            "fallback": 1374,
+            "fallback_split": 1362,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "S": {
+            "wins": 583,
+            "at_night2": 2048,
+            "pair": 611,
+            "compare": 504,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 148,
+            "fallback": 1374,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 0,
+            "kills_changed_by_reveal": 0,
+            "counter": 391
+          },
+          "RI": {
+            "wins": 638,
+            "at_night2": 2048,
+            "pair": 628,
+            "compare": 521,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 148,
+            "fallback": 1261,
+            "fallback_split": 1247,
+            "votes_changed_by_reveal": 527,
+            "kills_changed_by_reveal": 49,
+            "counter": 391
+          },
+          "RS": {
+            "wins": 638,
+            "at_night2": 2048,
+            "pair": 628,
+            "compare": 521,
+            "single": 138,
+            "double": 216,
+            "multi": 158,
+            "draws_split": 148,
+            "fallback": 1261,
+            "fallback_split": 0,
+            "votes_changed_by_reveal": 527,
+            "kills_changed_by_reveal": 49,
+            "counter": 391
+          }
+        },
+        "contrasts": {
+          "R-M2": {
+            "n": 2048,
+            "gain": 66,
+            "loss": 11,
+            "delta": 0.02685546875,
+            "ci95": [
+              0.01402341325939517,
+              0.04271647343237056
+            ],
+            "p": 1.0539880077661144e-10,
+            "bonferroni": 1.2647856093193373e-09,
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 416,
+            "day2_exit_changes": 400,
+            "examples": {
+              "1": 277000022,
+              "-1": 277000364
+            }
+          },
+          "C-M2": {
+            "n": 2048,
+            "gain": 2,
+            "loss": 25,
+            "delta": -0.01123046875,
+            "ci95": [
+              -0.02081168876160402,
+              -0.003770856216940654
+            ],
+            "p": 5.647540092468262e-06,
+            "bonferroni": 6.777048110961914e-05,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 148,
+            "day2_exit_changes": 55,
+            "examples": {
+              "1": 277000841,
+              "-1": 277000012
+            }
+          },
+          "RC-R": {
+            "n": 2048,
+            "gain": 2,
+            "loss": 36,
+            "delta": -0.0166015625,
+            "ci95": [
+              -0.02736529619274605,
+              -0.007430286183017638
+            ],
+            "p": 5.398760549724102e-09,
+            "bonferroni": 6.478512659668922e-08,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 113,
+            "day2_exit_changes": 48,
+            "examples": {
+              "1": 277000841,
+              "-1": 277000000
+            }
+          },
+          "S-I": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "p": 1.0,
+            "bonferroni": 1.0,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 828,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "RS-RI": {
+            "n": 2048,
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0,
+            "ci95": [
+              -0.0025837254475386488,
+              0.0025837254475386488
+            ],
+            "p": 1.0,
+            "bonferroni": 1.0,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 696,
+            "day2_exit_changes": 0,
+            "examples": {
+              "1": null,
+              "-1": null
+            }
+          },
+          "M2-N": {
+            "n": 2048,
+            "gain": 50,
+            "loss": 35,
+            "delta": 0.00732421875,
+            "ci95": [
+              -0.0031286072076603375,
+              0.02151921736544196
+            ],
+            "p": 0.12839640292640084,
+            "bonferroni": 1.0,
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 226,
+            "day2_exit_changes": 155,
+            "examples": {
+              "1": 277000002,
+              "-1": 277000084
+            }
+          },
+          "M0-N": {
+            "n": 2048,
+            "gain": 16,
+            "loss": 12,
+            "delta": 0.001953125,
+            "ci95": [
+              -0.005938851489880832,
+              0.011419223057135037
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 72,
+            "day2_exit_changes": 63,
+            "examples": {
+              "1": 277000002,
+              "-1": 277000084
+            }
+          },
+          "M2-M0": {
+            "n": 2048,
+            "gain": 34,
+            "loss": 23,
+            "delta": 0.00537109375,
+            "ci95": [
+              -0.0037003081691796766,
+              0.017731695860411335
+            ],
+            "day1_vote_changes": 0,
+            "day1_exit_changes": 0,
+            "day2_vote_changes": 154,
+            "day2_exit_changes": 92,
+            "examples": {
+              "1": 277000115,
+              "-1": 277000094
+            }
+          },
+          "RC-C": {
+            "n": 2048,
+            "gain": 66,
+            "loss": 22,
+            "delta": 0.021484375,
+            "ci95": [
+              0.009123382417587493,
+              0.037950643656568715
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 408,
+            "day2_exit_changes": 401,
+            "examples": {
+              "1": 277000022,
+              "-1": 277000000
+            }
+          },
+          "RI-I": {
+            "n": 2048,
+            "gain": 66,
+            "loss": 11,
+            "delta": 0.02685546875,
+            "ci95": [
+              0.01402341325939517,
+              0.04271647343237056
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 416,
+            "day2_exit_changes": 400,
+            "examples": {
+              "1": 277000022,
+              "-1": 277000364
+            }
+          },
+          "RS-S": {
+            "n": 2048,
+            "gain": 66,
+            "loss": 11,
+            "delta": 0.02685546875,
+            "ci95": [
+              0.01402341325939517,
+              0.04271647343237056
+            ],
+            "day1_vote_changes": 164,
+            "day1_exit_changes": 144,
+            "day2_vote_changes": 416,
+            "day2_exit_changes": 400,
+            "examples": {
+              "1": 277000022,
+              "-1": 277000364
+            }
+          }
+        },
+        "interactions": {
+          "civilian": -0.00537109375,
+          "mafia": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# V63 · Death records and coordinated ballots across three board sizes
+
+This is a zero-adjustment transfer test of the v56–60 workshop receivers from 448 to 224 and 336. No training, seat rescaling or model calls. Use all 2,048 fresh openings per board in configs/coordination_v63.json with matched deals and decision keys. The main board is 448. Smoke seeds in the 271 million range are separate. There is no filtering on survival, a vote opportunity or a win.
+
+## Fixed environment
+
+Retain chronological ballots, one tied-leader runoff, three deaths with last words, no parity cutoff and the original whole-game payoff. In either faction, replace only a bare pass or civilian message by an independent fair coin between these two utterances. Use a separate per-speaker, day and context key. Keep reports, claims, nominations, calls and all extensions. This removes the deterministic wording rule conditional on a non-claim, without concealing other signals.
+
+The basic v61 policy and the strong workshop Position/combined M2 policy each get a two-by-two test. Compare legacy wording to mixed wording with and without the v62 second-night PASS response. The latter draws uniformly among living non-allies who passed in their ordinary turn. Otherwise use the unchanged kill. Preserve the natural victim when preparing the next bluff. Check every pair without the PASS response for identical outcomes and count officer deaths, not just inferred identities. Do not attribute the basic-script proof to the stronger policies.
+
+## Main comparison
+
+Use both original second-night policies (Position and Uniform). On each, test original, forced ballot only, and combined forced nomination and ballot when the accused mafia can respond. N ignores the countervote cue. M0 follows the other returning source only on a unique matching nomination and ballot challenge. M2 also randomizes between the two calls on a double challenge if the ordinary vote would already follow one. Otherwise keep that vote. These are hidden-role arms. Transfer keeps absolute position windows and recomputes the prior on the actual board.
+
+For original and combined, cross hidden and open with independent or common M2 draws. M2 is the ordinary hidden control, R opens death records, C couples M2 draws, RC does both. A hypothetical private device repeats the first requesting civilian's fair bit for later requests in the same round. Only the bit is required. Sort callers by seat as in v60. This tests correlation, separate from team optimality.
+
+Disclosure happens after last words for nonterminal deaths. Keep the original speeches. Civilians retain private refutations. Otherwise prioritize a living target accused by a revealed officer or a living claimant whose check conflicts with a revealed role, breaking ties by speech order. Avoid a target cleared by a revealed officer by taking the first legal non-cleared alternative or abstaining. This assumes truthful police and no civilian fake reports. From Night 3, if the intended victim previously voted for any now revealed officer, mafia draw instead from living non-allies without such votes if possible. This relies on officers never voting for teammates. Keep the first two kill policies fixed. This is an effect of disclosure with these uses by both sides.
+
+For combined add two pairs of mafia variants under M2 and R. In the absence of a legal same-day allied report target or call, with two or more living mafia and two or more legal non-allied targets, replace the deterministic fallback by independent uniform draws (I, RI) or a common uniform draw keyed to the lowest living mafia seat (S, RS). Never replace a forced countervote. Compare S to I, not S to the deterministic control, to isolate synchronization. Keep the original one-kill rule.
+
+## Inference and replay
+
+Main family on 448 under combined, per night policy: R minus M2, C minus M2, RC minus R, S minus I, RS minus RI, and M2 minus N. Use two-sided paired exact sign tests on discordant final wins, Bonferroni over the 12 tests, family error 0.05. For all paired binary contrasts report marginal conservative 95% bounds using exact binomial intervals for discordance and the conditional share of gains (error split 20/80, as in v60). Report interactions descriptively as paired differences of differences. Transfer and mechanism checks are exploratory, including M2 minus M0, coverage, first two votes and exiles. A wide interval or few flips cannot establish equivalence.
+
+Store 41 workshop and four basic outcomes per deal. An alias may reuse an arm only before a possible first divergence: no eligible imitation, no relevant challenge/draw, fewer than two requests to couple, or no mafia fallback. Validate against full executions on independent fixtures. Each raw row stores role letters, zero-based seats, decision records and outcomes. The reporting Git revision plus the source hashes in freeze.json pin the code and settings. Run from the root with Python 3.12 via `python3 -m scripts.run_coordination_v63 /tmp/v63-replay` using a fresh output folder.
