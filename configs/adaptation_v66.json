@@ -1,0 +1,13 @@
+{
+  "parent": "74ac89788477bfb3f13c90f65cef7c19b69233cf",
+  "board": "448",
+  "smoke": 300000000,
+  "fit": [301000000, 1024],
+  "test": [302000000, 2048],
+  "team": [303000000, 2048],
+  "noise_percent": [0, 10, 30],
+  "primary_noise": 10,
+  "timings": ["last", "first", "day2"],
+  "hunters": ["chase", "read", "trail", "joint"],
+  "adoption": 0.75
+}

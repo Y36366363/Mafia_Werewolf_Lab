@@ -1,0 +1,102 @@
+{
+  "original_clear": {
+    "dead": {
+      "n": 136,
+      "gain": 19,
+      "loss": 1,
+      "delta": 0.1323529411764706,
+      "ci95": [
+        0.03796795047138059,
+        0.2406737888519018
+      ]
+    },
+    "live": {
+      "n": 769,
+      "gain": 64,
+      "loss": 45,
+      "delta": 0.0247074122236671,
+      "ci95": [
+        -0.00554137053910669,
+        0.06539116730077726
+      ]
+    }
+  },
+  "disguised": {
+    "hit": {
+      "last": {
+        "n": 489,
+        "exit_m": 350,
+        "checked_exit": 314,
+        "public_n2": 427,
+        "police_n2": 476,
+        "police_n3": 388,
+        "report_old_check_d2": 114,
+        "exit_c": 77,
+        "exit_p": 62
+      },
+      "first": {
+        "n": 489,
+        "exit_m": 353,
+        "checked_exit": 314,
+        "public_n2": 484,
+        "police_n2": 489,
+        "police_n3": 350,
+        "report_old_check_d2": 113,
+        "exit_c": 77,
+        "exit_p": 59
+      },
+      "day2": {
+        "n": 489,
+        "exit_c": 381,
+        "checked_exit": 0,
+        "public_n2": 0,
+        "police_n2": 215,
+        "police_n3": 402,
+        "report_old_check_d2": 227,
+        "exit_p": 108
+      }
+    },
+    "clear": {
+      "last": {
+        "n": 867,
+        "exit_c": 220,
+        "checked_exit": 0,
+        "public_n2": 566,
+        "police_n2": 812,
+        "police_n3": 575,
+        "report_old_check_d2": 0,
+        "exit_m": 346,
+        "exit_p": 301
+      },
+      "first": {
+        "n": 867,
+        "exit_c": 187,
+        "checked_exit": 0,
+        "public_n2": 763,
+        "police_n2": 849,
+        "police_n3": 670,
+        "report_old_check_d2": 0,
+        "exit_m": 378,
+        "exit_p": 296,
+        "exit_none": 6
+      },
+      "day2": {
+        "n": 867,
+        "exit_c": 466,
+        "checked_exit": 171,
+        "public_n2": 0,
+        "police_n2": 557,
+        "police_n3": 789,
+        "report_old_check_d2": 0,
+        "exit_p": 401
+      }
+    }
+  },
+  "wait_minus_last_interaction": {
+    "delta": 0.2848267419562556,
+    "ci95": [
+      0.15146813104056192,
+      0.43353926221443145
+    ]
+  }
+}

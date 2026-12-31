@@ -1,0 +1,5 @@
+# v66 follow-up after inspecting the training matrix
+
+All training best replies chose joint, and all training maximin rows chose first/last. Before inspecting held-out results, freeze a separate 448 follow-up at 10 percent civilian noise. Use 2,048 new deals starting at 304000000, paired across v66 policies with or without the v65 full disguise. On Day 1 only, officers not yet declared imitate the deterministic civilian's speech extension and ordinary vote unless that vote targets their team. They do not draw civilian noise. Never change PK, inspection, last words or a declared officer. Maintain the same later stop rule and all four opponent columns without any refit.
+
+Test the effect of adding the disguise against joint on first/last, last/last and day2/day2, plus disguised first/last versus disguised last/last. Use the same paired two-sided tests with Bonferroni over these four contrasts. All other comparisons including the lowest realized columns are descriptive. Report changed votes, first-day exits, second and third night hits and terminal results. This block tests a targeted response to a fitted opponent, not an independent test of the selection process.

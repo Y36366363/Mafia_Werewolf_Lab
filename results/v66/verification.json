@@ -1,0 +1,23 @@
+{
+  "expanded_paths": 288,
+  "confirmation_replays": 36,
+  "team_replays": 3,
+  "team_audits": 2048,
+  "directed_pairs_per_draw_type": 21954,
+  "checksums": {
+    "scripts/diagnostics_v66.py": "bb004a68621a576075686881466e9fea464460aee2e64f373e9e413663d86da5",
+    "scripts/verify_adaptation_v66.py": "3f5bac4201f1c884ff0254bbada7cce499d59fb7765f0219b284c96e142adc5f",
+    "results/v66/freeze.json": "5f787ec3a5a518ec97128fb7dd78156ee3d2d920b7775eb02b21f05c67e9f3b0",
+    "results/v66/manifest.json": "59d9085cc27644c99c2c66963d5b7799464cf2d781439d730b6d649a80c030e6",
+    "results/v66/selection.json": "b6863c557ec29bfb0b8cd3196dd3ed8bc01b30ce4a65f3d66983dba0f6ecd6f0",
+    "results/v66/summary.json": "da6fd40dae761966c85e20a317f574452a856cfac3fe8d174ed0e87d2dbbd4d4",
+    "results/v66_confirm/diagnostics.json": "2932dbbeb79640845f506bbe13488401680394daa8fe2f4493669a60a809fc37",
+    "results/v66_confirm/freeze.json": "0e57b9ff9f1ffe27cc7d2e652f23046f77e767a78534c874aa438238ae87814f",
+    "results/v66_confirm/manifest.json": "6b8bba89a633d500e63fb5dd5f6682e5569b9c093711184d49cff3803309ce23",
+    "results/v66_confirm/summary.json": "23b0568506718e2df8783a86483e0283c21a89c665ed0c4633a83ffcb0ac8a10",
+    "results/v66_mask/freeze.json": "ca9d05d5f9306a244cd928ca0a4ab8f9fb946c2550e9c0acbb6690a2e19578d9",
+    "results/v66_mask/manifest.json": "b12e5865a9d43a744b5d07b6a45b4078d6fb7a9eca18491b78aced3422891c43",
+    "results/v66_mask/summary.json": "bf7754dbf998f4d17c953acfcf3738604c027e1c3f3f76fc330f72d7cd824194",
+    "tests/test_adaptation_v66.py": "cabe2bd328180113d618e6e188f66bc324c8940ccb0868cc4dbf284552461fb8"
+  }
+}
