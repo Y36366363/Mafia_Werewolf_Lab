@@ -1,0 +1,34 @@
+{
+  "relative": {
+    "n": 4096,
+    "acted": 44,
+    "gain": 2,
+    "loss": 16,
+    "counter_win": 347,
+    "counter_police": 1216,
+    "counter_actor": 44,
+    "joint_win": 361,
+    "joint_police": 1161,
+    "joint_actor": 0,
+    "detected": 341,
+    "changed": 341,
+    "civil": 16,
+    "trigger": 44
+  },
+  "guard": {
+    "n": 4096,
+    "acted": 0,
+    "gain": 2,
+    "loss": 2,
+    "counter_win": 347,
+    "counter_police": 1172,
+    "counter_actor": 0,
+    "joint_win": 347,
+    "joint_police": 1161,
+    "joint_actor": 0,
+    "detected": 297,
+    "changed": 297,
+    "civil": 16,
+    "trigger": 0
+  }
+}

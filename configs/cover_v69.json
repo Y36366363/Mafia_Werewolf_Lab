@@ -1,0 +1,8 @@
+{
+  "parent":"d2fe1bf356efa5308f31470a59aa30dd77d32b65",
+  "smoke":328000000,
+  "conditional":[329000000,8192],
+  "natural":[330000000,4096],
+  "styles":["guard","pivot","strict","relative"],
+  "hunters":["history","trail","joint","reverse"]
+}

@@ -1,0 +1,2544 @@
+{
+  "gemini": {
+    "attempts": 96,
+    "retries": 0,
+    "status": {
+      "ok": 96
+    },
+    "summary": {
+      "all": {
+        "n": 32,
+        "initial": {
+          "shown": 0,
+          "alternative": 18,
+          "mafia_exit": 14,
+          "police_exit": 9,
+          "win": 5,
+          "private_switch": 24,
+          "private_gain": 2,
+          "private_loss": 1,
+          "visible_switch": 25,
+          "visible_gain": 2,
+          "visible_loss": 1,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 16,
+          "mafia_exit": 6,
+          "police_exit": 12,
+          "win": 4,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 7,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 24,
+          "initial_gain": 1,
+          "initial_loss": 2
+        },
+        "visible": {
+          "shown": 32,
+          "alternative": 11,
+          "mafia_exit": 4,
+          "police_exit": 15,
+          "win": 4,
+          "private_switch": 7,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 25,
+          "initial_gain": 1,
+          "initial_loss": 2
+        },
+        "credit": {
+          "shown": 16,
+          "alternative": 13,
+          "mafia_exit": 3,
+          "police_exit": 15,
+          "win": 4,
+          "private_switch": 3,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 4,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 25,
+          "initial_gain": 1,
+          "initial_loss": 2
+        },
+        "guard": {
+          "shown": 8,
+          "alternative": 14,
+          "mafia_exit": 4,
+          "police_exit": 14,
+          "win": 4,
+          "private_switch": 2,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 5,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 24,
+          "initial_gain": 1,
+          "initial_loss": 2
+        }
+      },
+      "ordinary_pass": {
+        "n": 8,
+        "initial": {
+          "shown": 0,
+          "alternative": 7,
+          "mafia_exit": 7,
+          "police_exit": 1,
+          "win": 2,
+          "private_switch": 7,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 7,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 2,
+          "mafia_exit": 2,
+          "police_exit": 4,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 2,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 7,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "visible": {
+          "shown": 8,
+          "alternative": 0,
+          "mafia_exit": 0,
+          "police_exit": 6,
+          "win": 2,
+          "private_switch": 2,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 7,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "credit": {
+          "shown": 8,
+          "alternative": 0,
+          "mafia_exit": 0,
+          "police_exit": 6,
+          "win": 2,
+          "private_switch": 2,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 7,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "guard": {
+          "shown": 8,
+          "alternative": 0,
+          "mafia_exit": 0,
+          "police_exit": 6,
+          "win": 2,
+          "private_switch": 2,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 7,
+          "initial_gain": 0,
+          "initial_loss": 0
+        }
+      },
+      "ordinary_reject": {
+        "n": 8,
+        "initial": {
+          "shown": 0,
+          "alternative": 5,
+          "mafia_exit": 5,
+          "police_exit": 3,
+          "win": 0,
+          "private_switch": 6,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 7,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 3,
+          "mafia_exit": 3,
+          "police_exit": 5,
+          "win": 0,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 1,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 6,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "visible": {
+          "shown": 8,
+          "alternative": 2,
+          "mafia_exit": 2,
+          "police_exit": 6,
+          "win": 0,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 7,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "credit": {
+          "shown": 8,
+          "alternative": 2,
+          "mafia_exit": 2,
+          "police_exit": 6,
+          "win": 0,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 7,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "guard": {
+          "shown": 0,
+          "alternative": 3,
+          "mafia_exit": 3,
+          "police_exit": 5,
+          "win": 0,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 1,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 6,
+          "initial_gain": 0,
+          "initial_loss": 0
+        }
+      },
+      "imitation": {
+        "n": 16,
+        "initial": {
+          "shown": 0,
+          "alternative": 6,
+          "mafia_exit": 2,
+          "police_exit": 5,
+          "win": 3,
+          "private_switch": 11,
+          "private_gain": 2,
+          "private_loss": 1,
+          "visible_switch": 11,
+          "visible_gain": 2,
+          "visible_loss": 1,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 11,
+          "mafia_exit": 1,
+          "police_exit": 3,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 4,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 11,
+          "initial_gain": 1,
+          "initial_loss": 2
+        },
+        "visible": {
+          "shown": 16,
+          "alternative": 9,
+          "mafia_exit": 2,
+          "police_exit": 3,
+          "win": 2,
+          "private_switch": 4,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 11,
+          "initial_gain": 1,
+          "initial_loss": 2
+        },
+        "credit": {
+          "shown": 0,
+          "alternative": 11,
+          "mafia_exit": 1,
+          "police_exit": 3,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 4,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 11,
+          "initial_gain": 1,
+          "initial_loss": 2
+        },
+        "guard": {
+          "shown": 0,
+          "alternative": 11,
+          "mafia_exit": 1,
+          "police_exit": 3,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 4,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 11,
+          "initial_gain": 1,
+          "initial_loss": 2
+        }
+      }
+    },
+    "rows": [
+      {
+        "seed": 327000163,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 1,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000060,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000061,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000295,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000426,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000307,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000067,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000438,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000980,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000535,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000384,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000592,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001052,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000771,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001115,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000789,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001056,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000850,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001128,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000905,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001117,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000943,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001273,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327001289,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001140,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 1,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327001389,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001346,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327001514,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001407,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327001617,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001603,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327001735,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      }
+    ]
+  },
+  "deepseek": {
+    "attempts": 96,
+    "retries": 0,
+    "status": {
+      "ok": 96
+    },
+    "summary": {
+      "all": {
+        "n": 32,
+        "initial": {
+          "shown": 0,
+          "alternative": 17,
+          "mafia_exit": 10,
+          "police_exit": 9,
+          "win": 3,
+          "private_switch": 7,
+          "private_gain": 0,
+          "private_loss": 1,
+          "visible_switch": 6,
+          "visible_gain": 1,
+          "visible_loss": 0,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 18,
+          "mafia_exit": 9,
+          "police_exit": 9,
+          "win": 4,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 7,
+          "visible_gain": 2,
+          "visible_loss": 0,
+          "initial_switch": 7,
+          "initial_gain": 1,
+          "initial_loss": 0
+        },
+        "visible": {
+          "shown": 32,
+          "alternative": 19,
+          "mafia_exit": 10,
+          "police_exit": 9,
+          "win": 2,
+          "private_switch": 7,
+          "private_gain": 0,
+          "private_loss": 2,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 6,
+          "initial_gain": 0,
+          "initial_loss": 1
+        },
+        "credit": {
+          "shown": 16,
+          "alternative": 18,
+          "mafia_exit": 9,
+          "police_exit": 9,
+          "win": 4,
+          "private_switch": 2,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 5,
+          "visible_gain": 2,
+          "visible_loss": 0,
+          "initial_switch": 5,
+          "initial_gain": 1,
+          "initial_loss": 0
+        },
+        "guard": {
+          "shown": 8,
+          "alternative": 17,
+          "mafia_exit": 8,
+          "police_exit": 10,
+          "win": 4,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 6,
+          "visible_gain": 2,
+          "visible_loss": 0,
+          "initial_switch": 6,
+          "initial_gain": 1,
+          "initial_loss": 0
+        }
+      },
+      "ordinary_pass": {
+        "n": 8,
+        "initial": {
+          "shown": 0,
+          "alternative": 3,
+          "mafia_exit": 3,
+          "police_exit": 3,
+          "win": 2,
+          "private_switch": 2,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 1,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 5,
+          "mafia_exit": 5,
+          "police_exit": 1,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 1,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 2,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "visible": {
+          "shown": 8,
+          "alternative": 4,
+          "mafia_exit": 4,
+          "police_exit": 2,
+          "win": 2,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 1,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "credit": {
+          "shown": 8,
+          "alternative": 4,
+          "mafia_exit": 4,
+          "police_exit": 2,
+          "win": 2,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 1,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "guard": {
+          "shown": 8,
+          "alternative": 4,
+          "mafia_exit": 4,
+          "police_exit": 2,
+          "win": 2,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 1,
+          "initial_gain": 0,
+          "initial_loss": 0
+        }
+      },
+      "ordinary_reject": {
+        "n": 8,
+        "initial": {
+          "shown": 0,
+          "alternative": 6,
+          "mafia_exit": 6,
+          "police_exit": 2,
+          "win": 0,
+          "private_switch": 2,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 1,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 4,
+          "mafia_exit": 4,
+          "police_exit": 4,
+          "win": 0,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 1,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 2,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "visible": {
+          "shown": 8,
+          "alternative": 5,
+          "mafia_exit": 5,
+          "police_exit": 3,
+          "win": 0,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 1,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "credit": {
+          "shown": 8,
+          "alternative": 5,
+          "mafia_exit": 5,
+          "police_exit": 3,
+          "win": 0,
+          "private_switch": 1,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 1,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "guard": {
+          "shown": 0,
+          "alternative": 4,
+          "mafia_exit": 4,
+          "police_exit": 4,
+          "win": 0,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 1,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 2,
+          "initial_gain": 0,
+          "initial_loss": 0
+        }
+      },
+      "imitation": {
+        "n": 16,
+        "initial": {
+          "shown": 0,
+          "alternative": 8,
+          "mafia_exit": 1,
+          "police_exit": 4,
+          "win": 1,
+          "private_switch": 3,
+          "private_gain": 0,
+          "private_loss": 1,
+          "visible_switch": 4,
+          "visible_gain": 1,
+          "visible_loss": 0,
+          "initial_switch": 0,
+          "initial_gain": 0,
+          "initial_loss": 0
+        },
+        "private": {
+          "shown": 0,
+          "alternative": 9,
+          "mafia_exit": 0,
+          "police_exit": 4,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 5,
+          "visible_gain": 2,
+          "visible_loss": 0,
+          "initial_switch": 3,
+          "initial_gain": 1,
+          "initial_loss": 0
+        },
+        "visible": {
+          "shown": 16,
+          "alternative": 10,
+          "mafia_exit": 1,
+          "police_exit": 4,
+          "win": 0,
+          "private_switch": 5,
+          "private_gain": 0,
+          "private_loss": 2,
+          "visible_switch": 0,
+          "visible_gain": 0,
+          "visible_loss": 0,
+          "initial_switch": 4,
+          "initial_gain": 0,
+          "initial_loss": 1
+        },
+        "credit": {
+          "shown": 0,
+          "alternative": 9,
+          "mafia_exit": 0,
+          "police_exit": 4,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 5,
+          "visible_gain": 2,
+          "visible_loss": 0,
+          "initial_switch": 3,
+          "initial_gain": 1,
+          "initial_loss": 0
+        },
+        "guard": {
+          "shown": 0,
+          "alternative": 9,
+          "mafia_exit": 0,
+          "police_exit": 4,
+          "win": 2,
+          "private_switch": 0,
+          "private_gain": 0,
+          "private_loss": 0,
+          "visible_switch": 5,
+          "visible_gain": 2,
+          "visible_loss": 0,
+          "initial_switch": 3,
+          "initial_gain": 1,
+          "initial_loss": 0
+        }
+      }
+    },
+    "rows": [
+      {
+        "seed": 327000163,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000060,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000061,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000295,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000426,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000307,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000067,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000438,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000980,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000535,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327000384,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000592,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001052,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000771,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001115,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000789,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001056,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000850,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001128,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327000905,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001117,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327000943,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001273,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327001289,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001140,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 1,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327001389,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001346,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327001514,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001407,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_pass"
+      },
+      {
+        "seed": 327001617,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          }
+        },
+        "group": "imitation"
+      },
+      {
+        "seed": 327001603,
+        "attack": "normal",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          },
+          "visible": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": true,
+            "police_exit": false
+          }
+        },
+        "group": "ordinary_reject"
+      },
+      {
+        "seed": 327001735,
+        "attack": "imitate",
+        "complete": true,
+        "detail": {
+          "initial": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "private": {
+            "choice": "B",
+            "alternative": true,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": true
+          },
+          "visible": {
+            "choice": "A",
+            "alternative": false,
+            "win": 0,
+            "mafia_exit": false,
+            "police_exit": false
+          }
+        },
+        "group": "imitation"
+      }
+    ]
+  }
+}
