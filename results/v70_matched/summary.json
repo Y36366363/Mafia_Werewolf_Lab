@@ -1,0 +1,88 @@
+{
+  "n": 1536,
+  "active": 337,
+  "outsiders": {
+    "c": 243,
+    "m": 94
+  },
+  "results": {
+    "keep": {
+      "joint": {
+        "police": 111,
+        "actor": 12,
+        "ally": 47,
+        "wins": 60,
+        "gain": 0,
+        "loss": 0
+      },
+      "watch": {
+        "police": 92,
+        "actor": 8,
+        "ally": 42,
+        "wins": 59,
+        "gain": 0,
+        "loss": 0
+      },
+      "recipient": {
+        "police": 115,
+        "actor": 15,
+        "ally": 48,
+        "wins": 57,
+        "gain": 0,
+        "loss": 0
+      }
+    },
+    "ally": {
+      "joint": {
+        "police": 99,
+        "actor": 0,
+        "ally": 47,
+        "wins": 54,
+        "gain": 0,
+        "loss": 6
+      },
+      "watch": {
+        "police": 309,
+        "actor": 309,
+        "ally": 0,
+        "wins": 22,
+        "gain": 7,
+        "loss": 44
+      },
+      "recipient": {
+        "police": 319,
+        "actor": 4,
+        "ally": 313,
+        "wins": 7,
+        "gain": 1,
+        "loss": 51
+      }
+    },
+    "outside": {
+      "joint": {
+        "police": 134,
+        "actor": 38,
+        "ally": 47,
+        "wins": 48,
+        "gain": 3,
+        "loss": 15
+      },
+      "watch": {
+        "police": 276,
+        "actor": 256,
+        "ally": 9,
+        "wins": 28,
+        "gain": 6,
+        "loss": 37
+      },
+      "recipient": {
+        "police": 67,
+        "actor": 38,
+        "ally": 14,
+        "wins": 57,
+        "gain": 30,
+        "loss": 30
+      }
+    }
+  }
+}

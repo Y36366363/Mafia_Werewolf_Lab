@@ -1,0 +1,11 @@
+{
+  "parent":"a9a8368a8823cd3cdc350f16264b1d33719bb201",
+  "smoke":338000000,
+  "train":[339000000,3072],
+  "test":[340000000,4096],
+  "stress":[341000000,3072],
+  "police":["protect","raw","sealed","shield","noise"],
+  "pool":["protect","raw","sealed","shield","noise"],
+  "mafia":["joint","second","late","trail","watch","recipient"],
+  "batch":128,"eta":8,"explore":0.10
+}

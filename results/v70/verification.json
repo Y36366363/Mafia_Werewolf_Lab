@@ -1,0 +1,126 @@
+{
+  "games": {
+    "matched_active": 337,
+    "v70-train": [
+      335000000,
+      335003071,
+      335000026
+    ],
+    "v70-test": [
+      336000000,
+      336004095,
+      336001105,
+      336000001
+    ],
+    "v70-stress": [
+      337000003,
+      337042264,
+      337000110
+    ],
+    "v70_late-train": [
+      339000000,
+      339003071,
+      339000155,
+      339000053,
+      339000265
+    ],
+    "v70_late-test": [
+      340000000,
+      340004095,
+      340000124,
+      340000040,
+      340000006
+    ],
+    "v70_late-stress": [
+      341000016,
+      341032522,
+      341002024,
+      341000061,
+      341000078
+    ],
+    "v70_readapt-holdout": [
+      342000001,
+      342031984,
+      342000618,
+      342000579
+    ]
+  },
+  "calls": {
+    "gemini": {
+      "attempts": 256,
+      "invalid": 4,
+      "complete": 15
+    },
+    "deepseek": {
+      "attempts": 256,
+      "invalid": 6,
+      "complete": 13
+    }
+  },
+  "controls": [
+    "t5-small",
+    "distilbert-base-uncased"
+  ],
+  "hashes": {
+    "docs/ally_risk_v70.svg": "c0c447b2123f7a2d5a4b403c139d0e7b1ca602c26d60a62826ba0f5f65d4aca9",
+    "docs/choice_bias_v70.svg": "83dccfd50a546ffc9906f5e05cd0065f175a6fa8414cb0533d30cf19a1942ac7",
+    "mafia_lab/ally_v70.py": "7017ac45f4f7ac62fafdcedf7c18b5cb8348dd7aa288ff1523fd11952366b830",
+    "results/v70/freeze.json": "3b21334ebca1f3948adbaf57fe88eaf5edb4514c39725626ce616758f42b2609",
+    "results/v70/learned.json": "8acf939ab01b98c00a5cd103d7f62649caf10be26690be63534977f1127664e5",
+    "results/v70/manifest.json": "b3ecd70f5e4de90b84757a9cd3109b8953aa2b70fb2ac40831c11b656a273fbd",
+    "results/v70/sensitivity.json": "46330dbc7224df7dcf7e075cf782294c6412115caca9ac79c942f303da2d2642",
+    "results/v70/stress.jsonl.gz": "f462f5b2e0052ca4e288200394d81d215a6b22ce8b9231c78a9d0dd02ea4514e",
+    "results/v70/summary.json": "78893f803993ce7793b7d52826d03d1cead0a6d25baf86b500ce77e905cc1864",
+    "results/v70/test.jsonl.gz": "0f160177b5fe17d2e80e2597dcefcbe11708d34f41b72671ee448df35f73485a",
+    "results/v70/train.jsonl.gz": "48a28f4fb77774cc7703d6aaccc5edb8a0241089904fc28e080c7d0763def59a",
+    "results/v70_cases/cases.jsonl.gz": "cb9cf730c448aedb0b22bd14f71c29a19bd9bd22634ad2963df506b531b80acf",
+    "results/v70_cases/freeze.json": "bf37c9c79edc3e38854ab9c826f0bfb578720ccec7a35e043234f7466c4e86e3",
+    "results/v70_cases/manifest.json": "3fc4b45a7011a7a78e7284d24e1499541dc1046a2324febb0c16b75c92a13726",
+    "results/v70_cases/selected.json": "766dc947fc5fe86fba07341b9ba939eb89bc515a6dbf253e9b7adeb562b13a69",
+    "results/v70_late/freeze.json": "dc8a2f609c01fc6c2f763c49f8d928b3e2418952465ec48bb73ddfcf93bf8c45",
+    "results/v70_late/learned.json": "b2b11267a3919e9d39096344f7a30b8ef2fbc2d5ab96fdc18316803eeb3e37c5",
+    "results/v70_late/manifest.json": "c537a105137c182ca3da8d4279c919f177b57df1b2d51aaec56f3e6a7c826d26",
+    "results/v70_late/stress.jsonl.gz": "997fb712db958ee08b9065c99f0787f5ce86a3858ca3b101f8aa95784cdd040c",
+    "results/v70_late/summary.json": "fbdaecf2e3269d732cdb8592c189105f680984c7359073429804cc350a109037",
+    "results/v70_late/test.jsonl.gz": "cd959be3b7cfad1b7c0a52ea76fdcd7687aabcea8f8d4b37903fbc2b335b376e",
+    "results/v70_late/train.jsonl.gz": "7c6c19cd3c3447432d67d65ac6423fc0099c52f63075893c410570de9bd5188a",
+    "results/v70_local/distilbert-base-uncased.json": "a43401fa74730ec0a7b23fabbec5dec936b8ecf6d21e2cad0ce64a4dae98f676",
+    "results/v70_local/distilbert-base-uncased.jsonl.gz": "938fe05f5a0f1328607888f22918581add8a66df3d6fa91681a7a2ce6f2ca85f",
+    "results/v70_local/freeze.json": "03736ad90f8b67b11ba08f98e6f17146655c7f7e0287191f62da628dba05ac88",
+    "results/v70_local/manifest.json": "e7121c552563b2beeaa9c0312213a5eecca60d1beced1d6d0c47cba4aaf2f01d",
+    "results/v70_local/summary.json": "821335cf5ee4cc646d290836ff0f6d108cdb71c7edd49155e1a9bd784d7700a3",
+    "results/v70_local/t5-small.json": "637e67c96ca3f11f0af50a4384ac983cda5a5ad11d200a33bd1598848828e6f5",
+    "results/v70_local/t5-small.jsonl.gz": "0b3a5622191dccd4e2151e63f5640fc4296bf939fff846ff85c54d104cf99ce4",
+    "results/v70_matched/freeze.json": "2cd6381cc1aa1401b53cf8f5da41511bb769d727336a78dddc65565b63f7404b",
+    "results/v70_matched/manifest.json": "bb7026e43fab7041b3626bea828a90f34eb6f5db9a6b0f91614c39034bfc7a2e",
+    "results/v70_matched/paired.jsonl.gz": "59da5de68bac5af88adffe97b676721634affeb8d8d0704055a4b59817b6eb68",
+    "results/v70_matched/summary.json": "2f9e59516ac913b89dd469bb74f015dc01cb1da0dc99073834531cb3add352f6",
+    "results/v70_models/agreement.json": "889a1e6ee75e0cad0d4372d0e9eb39e0f764f671bb3df05b08fa93b0a4fd0fe2",
+    "results/v70_models/decoded.json": "80866fc208b81a1c40b2f91e4a7e7995a8685914ac7de1590094a88b1bb1ef50",
+    "results/v70_models/deepseek.jsonl": "4862830a5b69acdc3c9353e9b8c7779535766549b33062f74ad23c2e1f671729",
+    "results/v70_models/freeze.json": "9c76841ceac4cb23ae9b78d0b60a94e0b365ded013243fb69cfc23042029139c",
+    "results/v70_models/gemini.jsonl": "ae70004368f21fa8cb29ec02217b6b05232c086d2f79b91b309373e17b01b456",
+    "results/v70_models/manifest.json": "f633d4653b5d66068bf44a5c1683d1ff2e6f3544091e0812acdd40172bae3ba4",
+    "results/v70_models/summary.json": "8adadfbcfd42b572a78ce176b7c3119db615caa271f58fa93405668787ead908",
+    "results/v70_readapt/freeze.json": "089c6b6dfa65edc494b980c81c0f194bb40813f7a05c4da39b5c80a8dc65f0b7",
+    "results/v70_readapt/holdout.jsonl.gz": "f7be80687ff2493503439ec2393729f3316435aaa25da0c1d4f805c148c80c82",
+    "results/v70_readapt/learned.json": "c041d5fd28657ccd15b034b31a071aa83f2460849154be9b01d549cc2db3b148",
+    "results/v70_readapt/manifest.json": "5ccf0b6cb0425c8e65a6b4c18c73a028098b67853ac45d36d8f4d560d83bbb63",
+    "results/v70_readapt/summary.json": "b786832d2ac51ffd5448ef1a2d591518975d128331029df2b290b8324f156f3d",
+    "scripts/agreement_v70.py": "2a4074504fcfadc1769e05511115b34222a36c1ab6df98df52ef520b99070ad8",
+    "scripts/analyze_ally_v70.py": "438e2dee6d5b74824d2cf5bd61d314f7171602644053661445bdab5e07dd7130",
+    "scripts/analyze_local_v70.py": "325cda28425f0fd1602004b9193aeb6d5584554ad0a1cca84ad2172740e1c538",
+    "scripts/analyze_replication_v70.py": "1d8c397e187f9bd2e94430097cc1db5e28f7adcaf6224ce4f0c1cee2cc7ee883",
+    "scripts/figures_v70.py": "9b919cd537967aee69d5d33292e47c33fcc58d06ed537ce81f67124b747c9982",
+    "scripts/late_ally_v70.py": "052994e06b39de46846fa2e1602b669c2def8b58bfac09e290dda397780fe969",
+    "scripts/local_bias_v70.py": "277e41b5c4ccb0e9e77f69ea6056339c36544455252bc86b8409633e97570a29",
+    "scripts/matched_ballot_v70.py": "705674e04ddd28925d4d072df8c453c57a3012f032d11e00dd039c80829c2de7",
+    "scripts/readapt_v70.py": "06cb7259ad6396e80da63ae817a2e1936c48724a008b6fb567dc0c4bd2cb9243",
+    "scripts/replication_v70.py": "bfe2ac1b089d100c195f84bf7f160ca31b8d247be7c1ea6a1715aa8743616cae",
+    "scripts/run_ally_v70.py": "abc64dc2ab8b3463bc3b2f03554b940c5950d534205c5ba4d2467bfe29ecaaa2",
+    "scripts/select_cases_v70.py": "6ea5127797e20d8e1cdb7ef384d41ed7663efd12603b7ffd24ce0a3bc0446ffd",
+    "scripts/sensitivity_v70.py": "bfa6bf93f12a44b14b01b3a6425f852286a88ea1ad804f87638f9ff098d88b7a",
+    "scripts/verify_ally_v70.py": "748308aeeb8d5567b3955f454ab5911a47f9cf6c855cb8da36f0ee80966624b7",
+    "tests/test_ally_v70.py": "c8b07681b8fa5e29ab8853e5e9a1b3e6a799ea6f65ac758ca916168a45d3c5b9"
+  }
+}

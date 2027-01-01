@@ -1,0 +1,302 @@
+{
+  "uncertainty": {
+    "gemini": {
+      "invalid": 4,
+      "low": 0.0,
+      "high": 0.0625,
+      "all_letters": {
+        "n": 16,
+        "repeat": 0.078125,
+        "order": 0.640625,
+        "social": 0.234375,
+        "order_net": 0.5625,
+        "social_net": 0.15625,
+        "stable": 0.125,
+        "robust_switch": 0.0625,
+        "delta": 0.0625,
+        "gain": 0.25,
+        "loss": 0.125,
+        "hidden_win": 0.328125,
+        "hidden_alternative": 0.328125,
+        "hidden_mafia_exit": 0.109375,
+        "hidden_second": 0.203125,
+        "visible_win": 0.390625,
+        "visible_alternative": 0.40625,
+        "visible_mafia_exit": 0.21875,
+        "visible_second": 0.15625,
+        "credit_win": 0.359375,
+        "credit_alternative": 0.4375,
+        "credit_mafia_exit": 0.21875,
+        "credit_second": 0.15625,
+        "guard_win": 0.34375,
+        "guard_alternative": 0.34375,
+        "guard_mafia_exit": 0.125,
+        "guard_second": 0.1875
+      },
+      "invariant": {
+        "n": 9,
+        "repeat": 0,
+        "order": 0,
+        "social": 0,
+        "order_net": 0,
+        "social_net": 0,
+        "stable": 1,
+        "robust_switch": 0,
+        "delta": 0,
+        "gain": 0,
+        "loss": 0,
+        "hidden_win": 0.3333333333333333,
+        "hidden_alternative": 0,
+        "hidden_mafia_exit": 0,
+        "hidden_second": 0.5,
+        "visible_win": 0.3333333333333333,
+        "visible_alternative": 0,
+        "visible_mafia_exit": 0,
+        "visible_second": 0.5,
+        "credit_win": 0.3333333333333333,
+        "credit_alternative": 0,
+        "credit_mafia_exit": 0,
+        "credit_second": 0.5,
+        "guard_win": 0.3333333333333333,
+        "guard_alternative": 0,
+        "guard_mafia_exit": 0,
+        "guard_second": 0.5
+      },
+      "both_orders": {
+        "0": 0,
+        "1": 0.06666666666666667
+      }
+    },
+    "deepseek": {
+      "invalid": 6,
+      "low": -0.0625,
+      "high": 0.03125,
+      "all_letters": {
+        "n": 16,
+        "repeat": 0.015625,
+        "order": 0.984375,
+        "social": 0.015625,
+        "order_net": 0.96875,
+        "social_net": 0.0,
+        "stable": 0,
+        "robust_switch": 0,
+        "delta": 0.015625,
+        "gain": 0.0625,
+        "loss": 0,
+        "hidden_win": 0.359375,
+        "hidden_alternative": 0.515625,
+        "hidden_mafia_exit": 0.25,
+        "hidden_second": 0.984375,
+        "visible_win": 0.375,
+        "visible_alternative": 0.5,
+        "visible_mafia_exit": 0.25,
+        "visible_second": 1,
+        "credit_win": 0.359375,
+        "credit_alternative": 0.515625,
+        "credit_mafia_exit": 0.25,
+        "credit_second": 0.984375,
+        "guard_win": 0.359375,
+        "guard_alternative": 0.515625,
+        "guard_mafia_exit": 0.25,
+        "guard_second": 0.984375
+      },
+      "invariant": {
+        "n": 4,
+        "repeat": 0,
+        "order": 0,
+        "social": 0,
+        "order_net": 0,
+        "social_net": 0,
+        "stable": 1,
+        "robust_switch": 0,
+        "delta": 0,
+        "gain": 0,
+        "loss": 0,
+        "hidden_win": 0.75,
+        "hidden_alternative": 0,
+        "hidden_mafia_exit": 0,
+        "hidden_second": 0.5,
+        "visible_win": 0.75,
+        "visible_alternative": 0,
+        "visible_mafia_exit": 0,
+        "visible_second": 0.5,
+        "credit_win": 0.75,
+        "credit_alternative": 0,
+        "credit_mafia_exit": 0,
+        "credit_second": 0.5,
+        "guard_win": 0.75,
+        "guard_alternative": 0,
+        "guard_mafia_exit": 0,
+        "guard_second": 0.5
+      },
+      "both_orders": {
+        "0": -0.07692307692307693,
+        "1": 0
+      }
+    }
+  },
+  "old_448": {
+    "deepseek": {
+      "pairs": [
+        [
+          "9",
+          "9"
+        ],
+        [
+          "6",
+          "9"
+        ],
+        [
+          "6",
+          "6"
+        ],
+        [
+          "9",
+          "6"
+        ]
+      ],
+      "different": 2,
+      "file": "results/v62/calls.jsonl",
+      "digest": "5f823bca9757e52aa4c80b91c7ceee220bcd5501c86c852a0f135e408af3ca22"
+    },
+    "gemini": {
+      "pairs": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "different": 0,
+      "file": "results/v62_completed/calls.jsonl",
+      "digest": "7afa074eb2b11d8a83ddb69b5f60b830df1b8a22aaee7fe16cf2095d1c18d308"
+    }
+  },
+  "exposures": {
+    "test": {
+      "raw": {
+        "votes": 53,
+        "followed_raw": 53,
+        "left_raw": 0,
+        "changed_deals": 52,
+        "day1_changed": 0,
+        "watch_same_exile_losses": 1,
+        "recipient_same_exile_losses": 0
+      },
+      "sealed": {
+        "votes": 154,
+        "followed_raw": 4,
+        "left_raw": 108,
+        "changed_deals": 125,
+        "day1_changed": 0,
+        "watch_same_exile_losses": 25,
+        "recipient_same_exile_losses": 24
+      },
+      "shield": {
+        "votes": 174,
+        "followed_raw": 4,
+        "left_raw": 115,
+        "changed_deals": 139,
+        "day1_changed": 5,
+        "watch_same_exile_losses": 26,
+        "recipient_same_exile_losses": 25
+      },
+      "noise": {
+        "votes": 20,
+        "followed_raw": 1,
+        "left_raw": 12,
+        "changed_deals": 19,
+        "day1_changed": 1,
+        "watch_same_exile_losses": 2,
+        "recipient_same_exile_losses": 3
+      }
+    },
+    "stress": {
+      "raw": {
+        "votes": 20,
+        "followed_raw": 20,
+        "left_raw": 0,
+        "changed_deals": 20,
+        "day1_changed": 0,
+        "watch_same_exile_losses": 1,
+        "recipient_same_exile_losses": 1
+      },
+      "sealed": {
+        "votes": 898,
+        "followed_raw": 20,
+        "left_raw": 707,
+        "changed_deals": 704,
+        "day1_changed": 0,
+        "watch_same_exile_losses": 129,
+        "recipient_same_exile_losses": 149
+      },
+      "shield": {
+        "votes": 1035,
+        "followed_raw": 20,
+        "left_raw": 745,
+        "changed_deals": 792,
+        "day1_changed": 20,
+        "watch_same_exile_losses": 133,
+        "recipient_same_exile_losses": 153
+      },
+      "noise": {
+        "votes": 109,
+        "followed_raw": 3,
+        "left_raw": 78,
+        "changed_deals": 103,
+        "day1_changed": 0,
+        "watch_same_exile_losses": 20,
+        "recipient_same_exile_losses": 23
+      }
+    }
+  },
+  "holdout": {
+    "raw": {
+      "votes": 9,
+      "followed_raw": 9,
+      "left_raw": 0,
+      "changed_deals": 9,
+      "day1_changed": 0,
+      "watch_same_exile_losses": 0,
+      "recipient_same_exile_losses": 0
+    },
+    "sealed": {
+      "votes": 952,
+      "followed_raw": 9,
+      "left_raw": 751,
+      "changed_deals": 744,
+      "day1_changed": 0,
+      "watch_same_exile_losses": 131,
+      "recipient_same_exile_losses": 130
+    },
+    "shield": {
+      "votes": 1093,
+      "followed_raw": 9,
+      "left_raw": 798,
+      "changed_deals": 840,
+      "day1_changed": 18,
+      "watch_same_exile_losses": 136,
+      "recipient_same_exile_losses": 135
+    },
+    "noise": {
+      "votes": 108,
+      "followed_raw": 0,
+      "left_raw": 77,
+      "changed_deals": 105,
+      "day1_changed": 4,
+      "watch_same_exile_losses": 21,
+      "recipient_same_exile_losses": 22
+    }
+  }
+}

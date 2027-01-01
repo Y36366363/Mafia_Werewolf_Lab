@@ -1,0 +1,1766 @@
+{
+  "train": {
+    "n": 3072,
+    "groups": {
+      "protect": {
+        "counts": {
+          "keys": 2297,
+          "changed_votes": 0,
+          "voted": 0,
+          "ally_votes": 0,
+          "changed_exile": 0,
+          "mafia_exit": 1568,
+          "police_exit": 352
+        },
+        "hunts": {
+          "joint": {
+            "wins": 722,
+            "gain": 0,
+            "loss": 0,
+            "police": 1793,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "second": {
+            "wins": 720,
+            "gain": 0,
+            "loss": 0,
+            "police": 1809,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "late": {
+            "wins": 822,
+            "gain": 0,
+            "loss": 0,
+            "police": 1666,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "trail": {
+            "wins": 711,
+            "gain": 0,
+            "loss": 0,
+            "police": 1893,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "watch": {
+            "wins": 724,
+            "gain": 0,
+            "loss": 0,
+            "police": 1767,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "recipient": {
+            "wins": 723,
+            "gain": 0,
+            "loss": 0,
+            "police": 1779,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          }
+        },
+        "examples": []
+      },
+      "raw": {
+        "counts": {
+          "keys": 2297,
+          "changed_votes": 51,
+          "voted": 51,
+          "ally_votes": 52,
+          "changed_exile": 0,
+          "mafia_exit": 1568,
+          "police_exit": 352
+        },
+        "hunts": {
+          "joint": {
+            "wins": 722,
+            "gain": 0,
+            "loss": 0,
+            "police": 1793,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 49,
+            "recipient_base": 49
+          },
+          "second": {
+            "wins": 720,
+            "gain": 0,
+            "loss": 0,
+            "police": 1809,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 49,
+            "recipient_base": 49
+          },
+          "late": {
+            "wins": 822,
+            "gain": 0,
+            "loss": 0,
+            "police": 1666,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 51,
+            "recipient_base": 51
+          },
+          "trail": {
+            "wins": 711,
+            "gain": 0,
+            "loss": 0,
+            "police": 1893,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 49,
+            "recipient_base": 49
+          },
+          "watch": {
+            "wins": 724,
+            "gain": 0,
+            "loss": 0,
+            "police": 1767,
+            "knife_changed": 2,
+            "saved": 0,
+            "extra": 0,
+            "actor": 2,
+            "actor_base": 0,
+            "recipient": 49,
+            "recipient_base": 49
+          },
+          "recipient": {
+            "wins": 723,
+            "gain": 0,
+            "loss": 0,
+            "police": 1779,
+            "knife_changed": 2,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 51,
+            "recipient_base": 49
+          }
+        },
+        "examples": [
+          339000155,
+          339000218,
+          339000416
+        ]
+      },
+      "sealed": {
+        "counts": {
+          "keys": 2297,
+          "changed_votes": 92,
+          "voted": 92,
+          "ally_votes": 115,
+          "changed_exile": 0,
+          "mafia_exit": 1568,
+          "police_exit": 352
+        },
+        "hunts": {
+          "joint": {
+            "wins": 722,
+            "gain": 0,
+            "loss": 0,
+            "police": 1791,
+            "knife_changed": 2,
+            "saved": 2,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 2,
+            "recipient": 20,
+            "recipient_base": 21
+          },
+          "second": {
+            "wins": 720,
+            "gain": 0,
+            "loss": 0,
+            "police": 1807,
+            "knife_changed": 2,
+            "saved": 2,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 2,
+            "recipient": 18,
+            "recipient_base": 19
+          },
+          "late": {
+            "wins": 809,
+            "gain": 2,
+            "loss": 15,
+            "police": 1635,
+            "knife_changed": 32,
+            "saved": 31,
+            "extra": 0,
+            "actor": 3,
+            "actor_base": 35,
+            "recipient": 3,
+            "recipient_base": 8
+          },
+          "trail": {
+            "wins": 711,
+            "gain": 0,
+            "loss": 0,
+            "police": 1893,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 22,
+            "recipient_base": 22
+          },
+          "watch": {
+            "wins": 733,
+            "gain": 17,
+            "loss": 8,
+            "police": 1812,
+            "knife_changed": 85,
+            "saved": 0,
+            "extra": 45,
+            "actor": 86,
+            "actor_base": 2,
+            "recipient": 11,
+            "recipient_base": 18
+          },
+          "recipient": {
+            "wins": 713,
+            "gain": 0,
+            "loss": 10,
+            "police": 1824,
+            "knife_changed": 68,
+            "saved": 0,
+            "extra": 45,
+            "actor": 13,
+            "actor_base": 2,
+            "recipient": 87,
+            "recipient_base": 19
+          }
+        },
+        "examples": [
+          339000053,
+          339000108,
+          339000151
+        ]
+      },
+      "shield": {
+        "counts": {
+          "keys": 2296,
+          "changed_votes": 102,
+          "voted": 102,
+          "ally_votes": 126,
+          "changed_exile": 0,
+          "mafia_exit": 1568,
+          "police_exit": 352
+        },
+        "hunts": {
+          "joint": {
+            "wins": 722,
+            "gain": 0,
+            "loss": 0,
+            "police": 1790,
+            "knife_changed": 4,
+            "saved": 3,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 3,
+            "recipient": 20,
+            "recipient_base": 21
+          },
+          "second": {
+            "wins": 720,
+            "gain": 0,
+            "loss": 0,
+            "police": 1806,
+            "knife_changed": 4,
+            "saved": 3,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 3,
+            "recipient": 18,
+            "recipient_base": 19
+          },
+          "late": {
+            "wins": 808,
+            "gain": 2,
+            "loss": 16,
+            "police": 1632,
+            "knife_changed": 38,
+            "saved": 35,
+            "extra": 1,
+            "actor": 4,
+            "actor_base": 40,
+            "recipient": 4,
+            "recipient_base": 8
+          },
+          "trail": {
+            "wins": 711,
+            "gain": 0,
+            "loss": 0,
+            "police": 1893,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 23,
+            "recipient_base": 23
+          },
+          "watch": {
+            "wins": 733,
+            "gain": 17,
+            "loss": 8,
+            "police": 1821,
+            "knife_changed": 95,
+            "saved": 0,
+            "extra": 54,
+            "actor": 95,
+            "actor_base": 2,
+            "recipient": 11,
+            "recipient_base": 18
+          },
+          "recipient": {
+            "wins": 713,
+            "gain": 1,
+            "loss": 11,
+            "police": 1832,
+            "knife_changed": 77,
+            "saved": 0,
+            "extra": 53,
+            "actor": 14,
+            "actor_base": 2,
+            "recipient": 96,
+            "recipient_base": 20
+          }
+        },
+        "examples": [
+          339000053,
+          339000108,
+          339000151
+        ]
+      },
+      "noise": {
+        "counts": {
+          "keys": 2297,
+          "changed_votes": 9,
+          "voted": 9,
+          "ally_votes": 9,
+          "changed_exile": 0,
+          "mafia_exit": 1568,
+          "police_exit": 352
+        },
+        "hunts": {
+          "joint": {
+            "wins": 722,
+            "gain": 0,
+            "loss": 0,
+            "police": 1792,
+            "knife_changed": 1,
+            "saved": 1,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "second": {
+            "wins": 720,
+            "gain": 0,
+            "loss": 0,
+            "police": 1808,
+            "knife_changed": 1,
+            "saved": 1,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 2,
+            "recipient_base": 2
+          },
+          "late": {
+            "wins": 822,
+            "gain": 0,
+            "loss": 0,
+            "police": 1666,
+            "knife_changed": 1,
+            "saved": 0,
+            "extra": 0,
+            "actor": 1,
+            "actor_base": 2,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "trail": {
+            "wins": 711,
+            "gain": 0,
+            "loss": 0,
+            "police": 1893,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 1,
+            "recipient_base": 1
+          },
+          "watch": {
+            "wins": 725,
+            "gain": 1,
+            "loss": 0,
+            "police": 1773,
+            "knife_changed": 8,
+            "saved": 0,
+            "extra": 6,
+            "actor": 9,
+            "actor_base": 1,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "recipient": {
+            "wins": 721,
+            "gain": 0,
+            "loss": 2,
+            "police": 1785,
+            "knife_changed": 9,
+            "saved": 0,
+            "extra": 6,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 9,
+            "recipient_base": 0
+          }
+        },
+        "examples": [
+          339000265,
+          339000490,
+          339001022
+        ]
+      }
+    },
+    "matrix": [
+      [
+        0.23502604166666666,
+        0.234375,
+        0.267578125,
+        0.2314453125,
+        0.23567708333333334,
+        0.2353515625
+      ],
+      [
+        0.23502604166666666,
+        0.234375,
+        0.267578125,
+        0.2314453125,
+        0.23567708333333334,
+        0.2353515625
+      ],
+      [
+        0.23502604166666666,
+        0.234375,
+        0.2633463541666667,
+        0.2314453125,
+        0.23860677083333334,
+        0.23209635416666666
+      ],
+      [
+        0.23502604166666666,
+        0.234375,
+        0.2630208333333333,
+        0.2314453125,
+        0.23860677083333334,
+        0.23209635416666666
+      ],
+      [
+        0.23502604166666666,
+        0.234375,
+        0.267578125,
+        0.2314453125,
+        0.23600260416666666,
+        0.23470052083333334
+      ]
+    ],
+    "scores": {
+      "average": {
+        "value": 0.23554840066734192,
+        "rows": [
+          0.2357159140948253,
+          0.2357159140948253,
+          0.23533309764682878,
+          0.23531875182812004,
+          0.23563619233667338
+        ],
+        "cols": [
+          0.23502604166666663,
+          0.234375,
+          0.26587195122868024,
+          0.2314453125,
+          0.23688028272689063,
+          0.23395624087987124
+        ],
+        "lower": 0.2314453125,
+        "upper": 0.2357159140948253,
+        "gap": 0.004270601594825313
+      },
+      "final": {
+        "value": 0.23432699236721477,
+        "rows": [
+          0.23448677580453647,
+          0.23448677580453647,
+          0.23411952330359406,
+          0.23411396829735973,
+          0.23439627813265143
+        ],
+        "cols": [
+          0.23502604166666666,
+          0.234375,
+          0.2659001266864328,
+          0.2314453125,
+          0.23686230412707987,
+          0.23397554527223863
+        ],
+        "lower": 0.2314453125,
+        "upper": 0.23448677580453647,
+        "gap": 0.0030414633045364736
+      },
+      "initial": {
+        "value": 0.23958333333333331,
+        "rows": [
+          0.23990885416666666,
+          0.23990885416666666,
+          0.23914930555555555,
+          0.23909505208333331,
+          0.23985460069444442
+        ],
+        "cols": [
+          0.23502604166666663,
+          0.23437499999999997,
+          0.2658203125,
+          0.2314453125,
+          0.2369140625,
+          0.2339192708333333
+        ],
+        "lower": 0.2314453125,
+        "upper": 0.23990885416666666,
+        "gap": 0.008463541666666657
+      }
+    }
+  },
+  "test": {
+    "n": 4096,
+    "groups": {
+      "protect": {
+        "counts": {
+          "keys": 3087,
+          "changed_votes": 0,
+          "voted": 0,
+          "ally_votes": 0,
+          "changed_exile": 0,
+          "mafia_exit": 2088,
+          "police_exit": 451
+        },
+        "hunts": {
+          "joint": {
+            "wins": 986,
+            "gain": 0,
+            "loss": 0,
+            "police": 2403,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "second": {
+            "wins": 974,
+            "gain": 0,
+            "loss": 0,
+            "police": 2431,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "late": {
+            "wins": 1090,
+            "gain": 0,
+            "loss": 0,
+            "police": 2191,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "trail": {
+            "wins": 977,
+            "gain": 0,
+            "loss": 0,
+            "police": 2538,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "watch": {
+            "wins": 988,
+            "gain": 0,
+            "loss": 0,
+            "police": 2377,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "recipient": {
+            "wins": 992,
+            "gain": 0,
+            "loss": 0,
+            "police": 2388,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          }
+        },
+        "examples": []
+      },
+      "raw": {
+        "counts": {
+          "keys": 3087,
+          "changed_votes": 52,
+          "voted": 52,
+          "ally_votes": 53,
+          "changed_exile": 0,
+          "mafia_exit": 2088,
+          "police_exit": 451
+        },
+        "hunts": {
+          "joint": {
+            "wins": 986,
+            "gain": 0,
+            "loss": 0,
+            "police": 2403,
+            "knife_changed": 1,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 47,
+            "recipient_base": 47
+          },
+          "second": {
+            "wins": 974,
+            "gain": 0,
+            "loss": 0,
+            "police": 2431,
+            "knife_changed": 1,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 47,
+            "recipient_base": 47
+          },
+          "late": {
+            "wins": 1092,
+            "gain": 2,
+            "loss": 0,
+            "police": 2189,
+            "knife_changed": 3,
+            "saved": 2,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 3,
+            "recipient": 50,
+            "recipient_base": 49
+          },
+          "trail": {
+            "wins": 977,
+            "gain": 0,
+            "loss": 0,
+            "police": 2538,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 47,
+            "recipient_base": 47
+          },
+          "watch": {
+            "wins": 987,
+            "gain": 0,
+            "loss": 1,
+            "police": 2378,
+            "knife_changed": 5,
+            "saved": 0,
+            "extra": 1,
+            "actor": 4,
+            "actor_base": 1,
+            "recipient": 47,
+            "recipient_base": 47
+          },
+          "recipient": {
+            "wins": 992,
+            "gain": 0,
+            "loss": 0,
+            "police": 2389,
+            "knife_changed": 5,
+            "saved": 0,
+            "extra": 1,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 51,
+            "recipient_base": 47
+          }
+        },
+        "examples": [
+          340000124,
+          340000161,
+          340000208
+        ]
+      },
+      "sealed": {
+        "counts": {
+          "keys": 3087,
+          "changed_votes": 125,
+          "voted": 125,
+          "ally_votes": 154,
+          "changed_exile": 0,
+          "mafia_exit": 2088,
+          "police_exit": 451
+        },
+        "hunts": {
+          "joint": {
+            "wins": 986,
+            "gain": 0,
+            "loss": 0,
+            "police": 2400,
+            "knife_changed": 4,
+            "saved": 3,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 4,
+            "recipient": 30,
+            "recipient_base": 31
+          },
+          "second": {
+            "wins": 974,
+            "gain": 0,
+            "loss": 0,
+            "police": 2428,
+            "knife_changed": 4,
+            "saved": 3,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 4,
+            "recipient": 33,
+            "recipient_base": 34
+          },
+          "late": {
+            "wins": 1081,
+            "gain": 5,
+            "loss": 14,
+            "police": 2157,
+            "knife_changed": 35,
+            "saved": 34,
+            "extra": 0,
+            "actor": 6,
+            "actor_base": 41,
+            "recipient": 7,
+            "recipient_base": 9
+          },
+          "trail": {
+            "wins": 977,
+            "gain": 0,
+            "loss": 0,
+            "police": 2538,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 30,
+            "recipient_base": 30
+          },
+          "watch": {
+            "wins": 978,
+            "gain": 15,
+            "loss": 25,
+            "police": 2441,
+            "knife_changed": 112,
+            "saved": 0,
+            "extra": 64,
+            "actor": 115,
+            "actor_base": 4,
+            "recipient": 13,
+            "recipient_base": 25
+          },
+          "recipient": {
+            "wins": 968,
+            "gain": 0,
+            "loss": 24,
+            "police": 2451,
+            "knife_changed": 92,
+            "saved": 0,
+            "extra": 63,
+            "actor": 14,
+            "actor_base": 5,
+            "recipient": 116,
+            "recipient_base": 27
+          }
+        },
+        "examples": [
+          340000040,
+          340000123,
+          340000143
+        ]
+      },
+      "shield": {
+        "counts": {
+          "keys": 3086,
+          "changed_votes": 139,
+          "voted": 139,
+          "ally_votes": 174,
+          "changed_exile": 5,
+          "mafia_exit": 2083,
+          "police_exit": 451
+        },
+        "hunts": {
+          "joint": {
+            "wins": 985,
+            "gain": 0,
+            "loss": 1,
+            "police": 2398,
+            "knife_changed": 6,
+            "saved": 5,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 5,
+            "recipient": 32,
+            "recipient_base": 35
+          },
+          "second": {
+            "wins": 974,
+            "gain": 0,
+            "loss": 0,
+            "police": 2426,
+            "knife_changed": 6,
+            "saved": 5,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 5,
+            "recipient": 37,
+            "recipient_base": 40
+          },
+          "late": {
+            "wins": 1081,
+            "gain": 5,
+            "loss": 14,
+            "police": 2151,
+            "knife_changed": 44,
+            "saved": 41,
+            "extra": 1,
+            "actor": 7,
+            "actor_base": 49,
+            "recipient": 8,
+            "recipient_base": 11
+          },
+          "trail": {
+            "wins": 976,
+            "gain": 0,
+            "loss": 1,
+            "police": 2538,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 32,
+            "recipient_base": 32
+          },
+          "watch": {
+            "wins": 977,
+            "gain": 15,
+            "loss": 26,
+            "police": 2448,
+            "knife_changed": 127,
+            "saved": 1,
+            "extra": 72,
+            "actor": 128,
+            "actor_base": 5,
+            "recipient": 14,
+            "recipient_base": 29
+          },
+          "recipient": {
+            "wins": 966,
+            "gain": 0,
+            "loss": 26,
+            "police": 2458,
+            "knife_changed": 103,
+            "saved": 1,
+            "extra": 71,
+            "actor": 18,
+            "actor_base": 6,
+            "recipient": 129,
+            "recipient_base": 31
+          }
+        },
+        "examples": [
+          340000006,
+          340000040,
+          340000123
+        ]
+      },
+      "noise": {
+        "counts": {
+          "keys": 3087,
+          "changed_votes": 19,
+          "voted": 19,
+          "ally_votes": 20,
+          "changed_exile": 1,
+          "mafia_exit": 2087,
+          "police_exit": 451
+        },
+        "hunts": {
+          "joint": {
+            "wins": 986,
+            "gain": 0,
+            "loss": 0,
+            "police": 2402,
+            "knife_changed": 1,
+            "saved": 1,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 3,
+            "recipient_base": 3
+          },
+          "second": {
+            "wins": 974,
+            "gain": 0,
+            "loss": 0,
+            "police": 2430,
+            "knife_changed": 1,
+            "saved": 1,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 1,
+            "recipient": 3,
+            "recipient_base": 3
+          },
+          "late": {
+            "wins": 1089,
+            "gain": 1,
+            "loss": 2,
+            "police": 2187,
+            "knife_changed": 5,
+            "saved": 4,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 5,
+            "recipient": 0,
+            "recipient_base": 1
+          },
+          "trail": {
+            "wins": 977,
+            "gain": 0,
+            "loss": 0,
+            "police": 2538,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 5,
+            "recipient_base": 5
+          },
+          "watch": {
+            "wins": 988,
+            "gain": 2,
+            "loss": 2,
+            "police": 2386,
+            "knife_changed": 17,
+            "saved": 0,
+            "extra": 9,
+            "actor": 18,
+            "actor_base": 1,
+            "recipient": 0,
+            "recipient_base": 3
+          },
+          "recipient": {
+            "wins": 989,
+            "gain": 0,
+            "loss": 3,
+            "police": 2397,
+            "knife_changed": 15,
+            "saved": 0,
+            "extra": 9,
+            "actor": 1,
+            "actor_base": 1,
+            "recipient": 18,
+            "recipient_base": 3
+          }
+        },
+        "examples": [
+          340000006,
+          340000377,
+          340000461
+        ]
+      }
+    },
+    "matrix": [
+      [
+        0.24072265625,
+        0.23779296875,
+        0.26611328125,
+        0.238525390625,
+        0.2412109375,
+        0.2421875
+      ],
+      [
+        0.24072265625,
+        0.23779296875,
+        0.2666015625,
+        0.238525390625,
+        0.240966796875,
+        0.2421875
+      ],
+      [
+        0.24072265625,
+        0.23779296875,
+        0.263916015625,
+        0.238525390625,
+        0.23876953125,
+        0.236328125
+      ],
+      [
+        0.240478515625,
+        0.23779296875,
+        0.263916015625,
+        0.23828125,
+        0.238525390625,
+        0.23583984375
+      ],
+      [
+        0.24072265625,
+        0.23779296875,
+        0.265869140625,
+        0.238525390625,
+        0.2412109375,
+        0.241455078125
+      ]
+    ],
+    "scores": {
+      "average": {
+        "value": 0.2404260157478646,
+        "rows": [
+          0.24114660982929675,
+          0.2411301995599892,
+          0.2394978417874917,
+          0.239264330011834,
+          0.24098926999128834
+        ],
+        "cols": [
+          0.24067527621877421,
+          0.23779296875,
+          0.2653109306599034,
+          0.23847801059377421,
+          0.24016564814718924,
+          0.23966990675525932
+        ],
+        "lower": 0.23779296875,
+        "upper": 0.24114660982929675,
+        "gap": 0.003353641079296754
+      },
+      "final": {
+        "value": 0.23962415027923686,
+        "rows": [
+          0.2402789945671553,
+          0.24025780502534505,
+          0.23877753410254937,
+          0.23853404325935487,
+          0.2401287353548662
+        ],
+        "cols": [
+          0.24067611220324764,
+          0.23779296875,
+          0.265325408954179,
+          0.23847884657824764,
+          0.2401815989662547,
+          0.23970734697174012
+        ],
+        "lower": 0.23779296875,
+        "upper": 0.2402789945671553,
+        "gap": 0.0024860258171552907
+      },
+      "initial": {
+        "value": 0.24366048177083327,
+        "rows": [
+          0.24442545572916663,
+          0.24446614583333331,
+          0.24267578124999997,
+          0.24247233072916666,
+          0.24426269531249997
+        ],
+        "cols": [
+          0.240673828125,
+          0.23779296874999997,
+          0.265283203125,
+          0.2384765625,
+          0.24013671874999998,
+          0.23959960937499997
+        ],
+        "lower": 0.23779296874999997,
+        "upper": 0.24446614583333331,
+        "gap": 0.006673177083333343
+      }
+    }
+  },
+  "stress": {
+    "n": 3072,
+    "groups": {
+      "protect": {
+        "counts": {
+          "keys": 3904,
+          "changed_votes": 0,
+          "voted": 0,
+          "ally_votes": 0,
+          "changed_exile": 0,
+          "mafia_exit": 980,
+          "police_exit": 266
+        },
+        "hunts": {
+          "joint": {
+            "wins": 278,
+            "gain": 0,
+            "loss": 0,
+            "police": 828,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "second": {
+            "wins": 268,
+            "gain": 0,
+            "loss": 0,
+            "police": 861,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "late": {
+            "wins": 314,
+            "gain": 0,
+            "loss": 0,
+            "police": 689,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "trail": {
+            "wins": 321,
+            "gain": 0,
+            "loss": 0,
+            "police": 891,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "watch": {
+            "wins": 272,
+            "gain": 0,
+            "loss": 0,
+            "police": 768,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "recipient": {
+            "wins": 266,
+            "gain": 0,
+            "loss": 0,
+            "police": 816,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          }
+        },
+        "examples": []
+      },
+      "raw": {
+        "counts": {
+          "keys": 3904,
+          "changed_votes": 20,
+          "voted": 20,
+          "ally_votes": 20,
+          "changed_exile": 0,
+          "mafia_exit": 980,
+          "police_exit": 266
+        },
+        "hunts": {
+          "joint": {
+            "wins": 281,
+            "gain": 3,
+            "loss": 0,
+            "police": 827,
+            "knife_changed": 3,
+            "saved": 1,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 3,
+            "recipient": 2,
+            "recipient_base": 0
+          },
+          "second": {
+            "wins": 271,
+            "gain": 3,
+            "loss": 0,
+            "police": 860,
+            "knife_changed": 3,
+            "saved": 1,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 3,
+            "recipient": 2,
+            "recipient_base": 0
+          },
+          "late": {
+            "wins": 319,
+            "gain": 5,
+            "loss": 0,
+            "police": 679,
+            "knife_changed": 11,
+            "saved": 10,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 11,
+            "recipient": 7,
+            "recipient_base": 6
+          },
+          "trail": {
+            "wins": 321,
+            "gain": 0,
+            "loss": 0,
+            "police": 891,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "watch": {
+            "wins": 271,
+            "gain": 0,
+            "loss": 1,
+            "police": 778,
+            "knife_changed": 17,
+            "saved": 0,
+            "extra": 10,
+            "actor": 20,
+            "actor_base": 3,
+            "recipient": 0,
+            "recipient_base": 0
+          },
+          "recipient": {
+            "wins": 267,
+            "gain": 2,
+            "loss": 1,
+            "police": 826,
+            "knife_changed": 20,
+            "saved": 0,
+            "extra": 10,
+            "actor": 0,
+            "actor_base": 3,
+            "recipient": 20,
+            "recipient_base": 0
+          }
+        },
+        "examples": [
+          341002024,
+          341002765,
+          341004832
+        ]
+      },
+      "sealed": {
+        "counts": {
+          "keys": 3904,
+          "changed_votes": 704,
+          "voted": 704,
+          "ally_votes": 898,
+          "changed_exile": 0,
+          "mafia_exit": 980,
+          "police_exit": 266
+        },
+        "hunts": {
+          "joint": {
+            "wins": 268,
+            "gain": 3,
+            "loss": 13,
+            "police": 796,
+            "knife_changed": 34,
+            "saved": 32,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 34,
+            "recipient": 91,
+            "recipient_base": 92
+          },
+          "second": {
+            "wins": 258,
+            "gain": 3,
+            "loss": 13,
+            "police": 829,
+            "knife_changed": 34,
+            "saved": 32,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 34,
+            "recipient": 89,
+            "recipient_base": 90
+          },
+          "late": {
+            "wins": 310,
+            "gain": 8,
+            "loss": 12,
+            "police": 578,
+            "knife_changed": 129,
+            "saved": 111,
+            "extra": 0,
+            "actor": 59,
+            "actor_base": 187,
+            "recipient": 51,
+            "recipient_base": 66
+          },
+          "trail": {
+            "wins": 321,
+            "gain": 0,
+            "loss": 0,
+            "police": 891,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 81,
+            "recipient_base": 81
+          },
+          "watch": {
+            "wins": 167,
+            "gain": 24,
+            "loss": 129,
+            "police": 1244,
+            "knife_changed": 636,
+            "saved": 0,
+            "extra": 476,
+            "actor": 661,
+            "actor_base": 30,
+            "recipient": 96,
+            "recipient_base": 77
+          },
+          "recipient": {
+            "wins": 121,
+            "gain": 4,
+            "loss": 149,
+            "police": 1273,
+            "knife_changed": 593,
+            "saved": 0,
+            "extra": 457,
+            "actor": 110,
+            "actor_base": 45,
+            "recipient": 666,
+            "recipient_base": 90
+          }
+        },
+        "examples": [
+          341000061,
+          341000075,
+          341000078
+        ]
+      },
+      "shield": {
+        "counts": {
+          "keys": 3897,
+          "changed_votes": 792,
+          "voted": 792,
+          "ally_votes": 1035,
+          "changed_exile": 20,
+          "mafia_exit": 960,
+          "police_exit": 266
+        },
+        "hunts": {
+          "joint": {
+            "wins": 263,
+            "gain": 3,
+            "loss": 18,
+            "police": 775,
+            "knife_changed": 61,
+            "saved": 53,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 54,
+            "recipient": 95,
+            "recipient_base": 111
+          },
+          "second": {
+            "wins": 253,
+            "gain": 3,
+            "loss": 18,
+            "police": 808,
+            "knife_changed": 61,
+            "saved": 53,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 54,
+            "recipient": 95,
+            "recipient_base": 111
+          },
+          "late": {
+            "wins": 312,
+            "gain": 10,
+            "loss": 12,
+            "police": 548,
+            "knife_changed": 175,
+            "saved": 145,
+            "extra": 4,
+            "actor": 76,
+            "actor_base": 237,
+            "recipient": 56,
+            "recipient_base": 81
+          },
+          "trail": {
+            "wins": 316,
+            "gain": 0,
+            "loss": 5,
+            "police": 891,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 86,
+            "recipient_base": 86
+          },
+          "watch": {
+            "wins": 158,
+            "gain": 24,
+            "loss": 138,
+            "police": 1295,
+            "knife_changed": 711,
+            "saved": 2,
+            "extra": 529,
+            "actor": 742,
+            "actor_base": 49,
+            "recipient": 127,
+            "recipient_base": 94
+          },
+          "recipient": {
+            "wins": 112,
+            "gain": 4,
+            "loss": 158,
+            "police": 1324,
+            "knife_changed": 674,
+            "saved": 2,
+            "extra": 510,
+            "actor": 146,
+            "actor_base": 64,
+            "recipient": 747,
+            "recipient_base": 107
+          }
+        },
+        "examples": [
+          341000061,
+          341000075,
+          341000078
+        ]
+      },
+      "noise": {
+        "counts": {
+          "keys": 3903,
+          "changed_votes": 103,
+          "voted": 103,
+          "ally_votes": 109,
+          "changed_exile": 0,
+          "mafia_exit": 980,
+          "police_exit": 266
+        },
+        "hunts": {
+          "joint": {
+            "wins": 276,
+            "gain": 0,
+            "loss": 2,
+            "police": 823,
+            "knife_changed": 9,
+            "saved": 5,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 8,
+            "recipient": 11,
+            "recipient_base": 9
+          },
+          "second": {
+            "wins": 266,
+            "gain": 0,
+            "loss": 2,
+            "police": 856,
+            "knife_changed": 9,
+            "saved": 5,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 8,
+            "recipient": 10,
+            "recipient_base": 8
+          },
+          "late": {
+            "wins": 317,
+            "gain": 3,
+            "loss": 0,
+            "police": 677,
+            "knife_changed": 16,
+            "saved": 13,
+            "extra": 1,
+            "actor": 8,
+            "actor_base": 22,
+            "recipient": 8,
+            "recipient_base": 9
+          },
+          "trail": {
+            "wins": 321,
+            "gain": 0,
+            "loss": 0,
+            "police": 891,
+            "knife_changed": 0,
+            "saved": 0,
+            "extra": 0,
+            "actor": 0,
+            "actor_base": 0,
+            "recipient": 9,
+            "recipient_base": 9
+          },
+          "watch": {
+            "wins": 253,
+            "gain": 1,
+            "loss": 20,
+            "police": 842,
+            "knife_changed": 90,
+            "saved": 1,
+            "extra": 75,
+            "actor": 96,
+            "actor_base": 8,
+            "recipient": 2,
+            "recipient_base": 6
+          },
+          "recipient": {
+            "wins": 243,
+            "gain": 0,
+            "loss": 23,
+            "police": 888,
+            "knife_changed": 92,
+            "saved": 1,
+            "extra": 73,
+            "actor": 4,
+            "actor_base": 11,
+            "recipient": 97,
+            "recipient_base": 7
+          }
+        },
+        "examples": [
+          341000078,
+          341000230,
+          341000303
+        ]
+      }
+    },
+    "matrix": [
+      [
+        0.09049479166666667,
+        0.08723958333333333,
+        0.10221354166666667,
+        0.1044921875,
+        0.08854166666666667,
+        0.08658854166666667
+      ],
+      [
+        0.09147135416666667,
+        0.08821614583333333,
+        0.10384114583333333,
+        0.1044921875,
+        0.08821614583333333,
+        0.0869140625
+      ],
+      [
+        0.08723958333333333,
+        0.083984375,
+        0.10091145833333333,
+        0.1044921875,
+        0.054361979166666664,
+        0.039388020833333336
+      ],
+      [
+        0.08561197916666667,
+        0.08235677083333333,
+        0.1015625,
+        0.10286458333333333,
+        0.051432291666666664,
+        0.036458333333333336
+      ],
+      [
+        0.08984375,
+        0.08658854166666667,
+        0.10319010416666667,
+        0.1044921875,
+        0.08235677083333333,
+        0.0791015625
+      ]
+    ],
+    "scores": {
+      "average": {
+        "value": 0.08526462473340213,
+        "rows": [
+          0.09232953148275408,
+          0.09278918898930773,
+          0.07627127959025291,
+          0.07428122065927849,
+          0.08966442047227365
+        ],
+        "cols": [
+          0.08898370108184236,
+          0.08572849274850902,
+          0.10236505909210844,
+          0.10417632062516155,
+          0.07338700513862129,
+          0.06624894258766105
+        ],
+        "lower": 0.06624894258766105,
+        "upper": 0.09278918898930773,
+        "gap": 0.026540246401646678
+      },
+      "final": {
+        "value": 0.08702818194248732,
+        "rows": [
+          0.09344714254467637,
+          0.09384261125277583,
+          0.07873653517170282,
+          0.0767306442956124,
+          0.09099443678383902
+        ],
+        "cols": [
+          0.08901056739286739,
+          0.08575535905953405,
+          0.10237673811024844,
+          0.10418189385498432,
+          0.07360058179258165,
+          0.06654408583704817
+        ],
+        "lower": 0.06654408583704817,
+        "upper": 0.09384261125277583,
+        "gap": 0.027298525415727665
+      },
+      "initial": {
+        "value": 0.08663194444444443,
+        "rows": [
+          0.09326171875,
+          0.09385850694444443,
+          0.0783962673611111,
+          0.07671440972222221,
+          0.09092881944444445
+        ],
+        "cols": [
+          0.08893229166666666,
+          0.08567708333333332,
+          0.10234375,
+          0.10416666666666666,
+          0.07298177083333332,
+          0.06569010416666667
+        ],
+        "lower": 0.06569010416666667,
+        "upper": 0.09385850694444443,
+        "gap": 0.028168402777777768
+      }
+    }
+  }
+}

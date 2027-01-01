@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560" role="img">
+<title>同一张队友票，匪方改变追刀方式后谁会中刀？</title>
+<desc>固定首日放逐对象，比较 337 个投队友的局面。每条横轴均从 0 到 100%。</desc>
+<rect width="960" height="560" fill="#FAFBFC" rx="12"/>
+<g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<text x="32" y="41" font-size="24" fill="#182F46" font-weight="650">同一张队友票，匪方改变追刀方式后谁会中刀？</text>
+<text x="32" y="72" font-size="16" fill="#41576B" font-weight="400">固定首日放逐对象，比较 337 个投队友的局面。每条横轴均从 0 到 100%。</text>
+<rect x="34" y="96" width="13" height="13" fill="#297F83" rx="2"/>
+<text x="57" y="108" font-size="16" fill="#182F46" font-weight="400">出手警察被刀</text>
+<rect x="334" y="96" width="13" height="13" fill="#B44D39" rx="2"/>
+<text x="357" y="108" font-size="16" fill="#182F46" font-weight="400">被投警察被刀</text>
+<rect x="634" y="96" width="13" height="13" fill="#546CA0" rx="2"/>
+<text x="657" y="108" font-size="16" fill="#182F46" font-weight="400">任意警察被刀</text>
+<text x="34" y="187" font-size="17" fill="#182F46" font-weight="600">联合追刀</text>
+<rect x="223" y="130" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="130" width="0.00" height="21" rx="3" fill="#297F83"/>
+<text x="774" y="146" font-size="15" fill="#182F46" font-weight="400">0/337   0.0%</text>
+<rect x="223" y="162" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="162" width="74.61" height="21" rx="3" fill="#B44D39"/>
+<text x="774" y="178" font-size="15" fill="#182F46" font-weight="400">47/337   13.9%</text>
+<rect x="223" y="194" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="194" width="157.17" height="21" rx="3" fill="#546CA0"/>
+<text x="774" y="210" font-size="15" fill="#182F46" font-weight="400">99/337   29.4%</text>
+<text x="34" y="315" font-size="17" fill="#182F46" font-weight="600">追投票者</text>
+<rect x="223" y="258" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="258" width="490.55" height="21" rx="3" fill="#297F83"/>
+<text x="774" y="274" font-size="15" fill="#182F46" font-weight="400">309/337   91.7%</text>
+<rect x="223" y="290" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="290" width="0.00" height="21" rx="3" fill="#B44D39"/>
+<text x="774" y="306" font-size="15" fill="#182F46" font-weight="400">0/337   0.0%</text>
+<rect x="223" y="322" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="322" width="490.55" height="21" rx="3" fill="#546CA0"/>
+<text x="774" y="338" font-size="15" fill="#182F46" font-weight="400">309/337   91.7%</text>
+<text x="34" y="443" font-size="17" fill="#182F46" font-weight="600">追被投者</text>
+<rect x="223" y="386" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="386" width="6.35" height="21" rx="3" fill="#297F83"/>
+<text x="774" y="402" font-size="15" fill="#182F46" font-weight="400">4/337   1.2%</text>
+<rect x="223" y="418" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="418" width="496.90" height="21" rx="3" fill="#B44D39"/>
+<text x="774" y="434" font-size="15" fill="#182F46" font-weight="400">313/337   92.9%</text>
+<rect x="223" y="450" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="450" width="506.42" height="21" rx="3" fill="#546CA0"/>
+<text x="774" y="466" font-size="15" fill="#182F46" font-weight="400">319/337   94.7%</text>
+<text x="32" y="535" font-size="15" fill="#41576B" font-weight="400">第三项包含前两项和其他警察。该组取自首死警且首验匪的开局，不能代表所有牌局。</text>
+</g>
+</svg>

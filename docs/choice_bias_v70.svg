@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="688" viewBox="0 0 960 688" role="img">
+<title>换序造成的选择变化有多大？</title>
+<desc>每次只改变一项，按实际选择的座位比较。每条横轴均从 0 到 100%。</desc>
+<rect width="960" height="688" fill="#FAFBFC" rx="12"/>
+<g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+<text x="32" y="41" font-size="24" fill="#182F46" font-weight="650">换序造成的选择变化有多大？</text>
+<text x="32" y="72" font-size="16" fill="#41576B" font-weight="400">每次只改变一项，按实际选择的座位比较。每条横轴均从 0 到 100%。</text>
+<rect x="34" y="96" width="13" height="13" fill="#297F83" rx="2"/>
+<text x="57" y="108" font-size="16" fill="#182F46" font-weight="400">同提示重复时不同</text>
+<rect x="334" y="96" width="13" height="13" fill="#B44D39" rx="2"/>
+<text x="357" y="108" font-size="16" fill="#182F46" font-weight="400">交换候选时不同</text>
+<rect x="634" y="96" width="13" height="13" fill="#546CA0" rx="2"/>
+<text x="657" y="108" font-size="16" fill="#182F46" font-weight="400">展示前票时不同</text>
+<text x="34" y="187" font-size="17" fill="#182F46" font-weight="600">Gemini · 字母</text>
+<rect x="223" y="130" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="130" width="44.58" height="21" rx="3" fill="#297F83"/>
+<text x="774" y="146" font-size="15" fill="#182F46" font-weight="400">5/60   8.3%</text>
+<rect x="223" y="162" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="162" width="329.92" height="21" rx="3" fill="#B44D39"/>
+<text x="774" y="178" font-size="15" fill="#182F46" font-weight="400">37/60   61.7%</text>
+<rect x="223" y="194" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="194" width="133.75" height="21" rx="3" fill="#546CA0"/>
+<text x="774" y="210" font-size="15" fill="#182F46" font-weight="400">15/60   25.0%</text>
+<text x="34" y="315" font-size="17" fill="#182F46" font-weight="600">Gemini · 座号</text>
+<rect x="223" y="258" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="258" width="26.75" height="21" rx="3" fill="#297F83"/>
+<text x="774" y="274" font-size="15" fill="#182F46" font-weight="400">3/60   5.0%</text>
+<rect x="223" y="290" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="290" width="115.92" height="21" rx="3" fill="#B44D39"/>
+<text x="774" y="306" font-size="15" fill="#182F46" font-weight="400">13/60   21.7%</text>
+<rect x="223" y="322" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="322" width="62.42" height="21" rx="3" fill="#546CA0"/>
+<text x="774" y="338" font-size="15" fill="#182F46" font-weight="400">7/60   11.7%</text>
+<text x="34" y="443" font-size="17" fill="#182F46" font-weight="600">DeepSeek · 字母</text>
+<rect x="223" y="386" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="386" width="10.29" height="21" rx="3" fill="#297F83"/>
+<text x="774" y="402" font-size="15" fill="#182F46" font-weight="400">1/52   1.9%</text>
+<rect x="223" y="418" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="418" width="524.71" height="21" rx="3" fill="#B44D39"/>
+<text x="774" y="434" font-size="15" fill="#182F46" font-weight="400">51/52   98.1%</text>
+<rect x="223" y="450" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="450" width="10.29" height="21" rx="3" fill="#546CA0"/>
+<text x="774" y="466" font-size="15" fill="#182F46" font-weight="400">1/52   1.9%</text>
+<text x="34" y="571" font-size="17" fill="#182F46" font-weight="600">DeepSeek · 座号</text>
+<rect x="223" y="514" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="514" width="30.87" height="21" rx="3" fill="#297F83"/>
+<text x="774" y="530" font-size="15" fill="#182F46" font-weight="400">3/52   5.8%</text>
+<rect x="223" y="546" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="546" width="298.37" height="21" rx="3" fill="#B44D39"/>
+<text x="774" y="562" font-size="15" fill="#182F46" font-weight="400">29/52   55.8%</text>
+<rect x="223" y="578" width="535" height="21" rx="3" fill="#E8EEF2"/>
+<rect x="223" y="578" width="30.87" height="21" rx="3" fill="#546CA0"/>
+<text x="774" y="594" font-size="15" fill="#182F46" font-weight="400">3/52   5.8%</text>
+<text x="32" y="663" font-size="15" fill="#41576B" font-weight="400">每局贡献四次配对。字母组同时交换了座位与字母的对应关系，座号组只交换显示次序。</text>
+</g>
+</svg>
