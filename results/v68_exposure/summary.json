@@ -1,0 +1,68 @@
+{
+  "c": {
+    "n": 4096,
+    "acts": 39,
+    "wins": 1577,
+    "changed": 12,
+    "history": {
+      "pivot_actor": 0,
+      "pivot_police": 0,
+      "guard_actor": 3,
+      "guard_police": 19,
+      "new_actor": 0,
+      "gain": 4,
+      "loss": 4
+    },
+    "trail": {
+      "pivot_actor": 0,
+      "pivot_police": 0,
+      "guard_actor": 0,
+      "guard_police": 0,
+      "new_actor": 0,
+      "gain": 4,
+      "loss": 0
+    },
+    "joint": {
+      "pivot_actor": 0,
+      "pivot_police": 0,
+      "guard_actor": 0,
+      "guard_police": 0,
+      "new_actor": 0,
+      "gain": 4,
+      "loss": 0
+    }
+  },
+  "p": {
+    "n": 4096,
+    "acts": 306,
+    "wins": 313,
+    "changed": 112,
+    "history": {
+      "pivot_actor": 244,
+      "pivot_police": 244,
+      "guard_actor": 4,
+      "guard_police": 40,
+      "new_actor": 243,
+      "gain": 15,
+      "loss": 5
+    },
+    "trail": {
+      "pivot_actor": 0,
+      "pivot_police": 0,
+      "guard_actor": 0,
+      "guard_police": 0,
+      "new_actor": 0,
+      "gain": 51,
+      "loss": 0
+    },
+    "joint": {
+      "pivot_actor": 244,
+      "pivot_police": 244,
+      "guard_actor": 0,
+      "guard_police": 2,
+      "new_actor": 244,
+      "gain": 15,
+      "loss": 5
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "parent":"7dc22b468fad560af17d940d69e034b7569a03f6",
+ "smoke":320000000,
+ "history":[321000000,4096],
+ "test":[322000000,1024],
+ "natural":[323000000,1024],
+ "diagnostic":[324000000,2048],
+ "styles":["base","crowd","credit","guard","second","pivot"],
+ "attacks":["normal","imitate","delay"],
+ "arms":["trail","joint","chase","minority"],
+ "block":256,"explore":0.2,"prior":12,"noise":10
+}

@@ -4,7 +4,7 @@
 
 **项目总览** · [规则、策略机制与主要结果（英文，截至 v50）](docs/rules_and_evidence_v50.md)
 
-**跨版型协调研究** · [v67 部分伪装、匪方学习与双轮模型共脑](docs/partial_results_v67.md) · [v66 查杀与金水、噪声下的反制和共脑四项测量](docs/adaptation_results_v66.md) · [v65 追刀下的跳警时机与重复补跳](docs/disclosure_results_v65.md) · [v64 反投反转、翻牌使用方与夜刀协调](docs/mechanisms_results_v64.md) · [v64 冻结协议](docs/mechanisms_protocol_v64.md) · [v63 警民混合发言、强基线下的翻牌与同步投票、224 和 336 迁移](docs/coordination_results_v63.md) · [v63 冻结协议](docs/coordination_protocol_v63.md) · [v62 模型提议与 PASS 反制](docs/proposals_v62.md) · [v61 共同抽签、分票与死亡翻牌](docs/coordination_results_v61.md) · [此前公开反投研究的复现说明](workshop/countervotes/REPRODUCE.md) · [使用 R 复算三图六表](workshop/countervotes/artwork_r/README.md)
+**跨版型协调研究** · [v68 来源信用、关键警票、跨局追刀与模型复议](docs/credibility_results_v68.md) · [v67 部分伪装、匪方学习与双轮模型共脑](docs/partial_results_v67.md) · [v66 查杀与金水、噪声下的反制和共脑四项测量](docs/adaptation_results_v66.md) · [v65 追刀下的跳警时机与重复补跳](docs/disclosure_results_v65.md) · [v64 反投反转、翻牌使用方与夜刀协调](docs/mechanisms_results_v64.md) · [v64 冻结协议](docs/mechanisms_protocol_v64.md) · [v63 警民混合发言、强基线下的翻牌与同步投票、224 和 336 迁移](docs/coordination_results_v63.md) · [v63 冻结协议](docs/coordination_protocol_v63.md) · [v62 模型提议与 PASS 反制](docs/proposals_v62.md) · [v61 共同抽签、分票与死亡翻牌](docs/coordination_results_v61.md) · [此前公开反投研究的复现说明](workshop/countervotes/REPRODUCE.md) · [使用 R 复算三图六表](workshop/countervotes/artwork_r/README.md)
 
 **2026-11-24历史更新：** [v50 反推出票代价与当天支持](docs/response_cost_results_v50.md)。2,743个合格新种子各七组。匪可反推时，新增证据净增胜179→35；保护当前领先只挡住5次。当天支持的第三人改归覆盖531局，未获得平民实票。459项测试通过。
 

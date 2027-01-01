@@ -1,0 +1,3 @@
+# v68 exploratory exposure check after the unfiltered audit
+
+Starting at 326000000, take the first 4,096 openings per stratum (civilian or police first death, mafia checked). Normal mafia, other rules unchanged. Use the frozen history policy. Compare pivot to guard. If pivot never fires, guard is identical by construction. On every intervention replay both policies against fixed trail and fixed joint as well. Audit the actor's Night 2 death, whether the whole team lost an extra officer that night, whether the first exile changed, and final town wins. Distinguish switching victims from killing an additional police officer. No fitting, no provider calls. Comparisons across strata are descriptive and cannot isolate the causal effect of a last message.

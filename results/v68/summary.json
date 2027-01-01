@@ -1,0 +1,1319 @@
+{
+  "stages": [
+    {
+      "prior": 0,
+      "actions": {
+        "0-0": "trail",
+        "0-1": "trail",
+        "0-2": "trail",
+        "1-0": "trail",
+        "1-1": "trail",
+        "1-2": "trail"
+      },
+      "used": {
+        "chase": 56,
+        "trail": 73,
+        "minority": 68,
+        "joint": 59
+      },
+      "mafia_wins": 191
+    },
+    {
+      "prior": 256,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "chase",
+        "0-2": "chase",
+        "1-0": "chase",
+        "1-1": "chase",
+        "1-2": "chase"
+      },
+      "used": {
+        "chase": 213,
+        "minority": 13,
+        "trail": 21,
+        "joint": 9
+      },
+      "mafia_wins": 193
+    },
+    {
+      "prior": 512,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "minority",
+        "0-2": "trail",
+        "1-0": "trail",
+        "1-1": "minority",
+        "1-2": "chase"
+      },
+      "used": {
+        "minority": 51,
+        "chase": 172,
+        "trail": 23,
+        "joint": 10
+      },
+      "mafia_wins": 172
+    },
+    {
+      "prior": 768,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "trail",
+        "0-2": "trail",
+        "1-0": "trail",
+        "1-1": "trail",
+        "1-2": "chase"
+      },
+      "used": {
+        "chase": 177,
+        "trail": 58,
+        "joint": 8,
+        "minority": 13
+      },
+      "mafia_wins": 183
+    },
+    {
+      "prior": 1024,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "minority",
+        "0-2": "trail",
+        "1-0": "trail",
+        "1-1": "trail",
+        "1-2": "chase"
+      },
+      "used": {
+        "chase": 167,
+        "minority": 27,
+        "joint": 10,
+        "trail": 52
+      },
+      "mafia_wins": 188
+    },
+    {
+      "prior": 1280,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "minority",
+        "0-2": "trail",
+        "1-0": "trail",
+        "1-1": "trail",
+        "1-2": "chase"
+      },
+      "used": {
+        "chase": 165,
+        "minority": 33,
+        "joint": 11,
+        "trail": 47
+      },
+      "mafia_wins": 188
+    },
+    {
+      "prior": 1536,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "trail",
+        "0-2": "chase",
+        "1-0": "trail",
+        "1-1": "minority",
+        "1-2": "chase"
+      },
+      "used": {
+        "joint": 16,
+        "chase": 175,
+        "trail": 27,
+        "minority": 38
+      },
+      "mafia_wins": 187
+    },
+    {
+      "prior": 1792,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "trail",
+        "0-2": "chase",
+        "1-0": "trail",
+        "1-1": "trail",
+        "1-2": "chase"
+      },
+      "used": {
+        "chase": 172,
+        "joint": 13,
+        "trail": 58,
+        "minority": 13
+      },
+      "mafia_wins": 193
+    },
+    {
+      "prior": 2048,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "minority",
+        "0-2": "chase",
+        "1-0": "trail",
+        "1-1": "minority",
+        "1-2": "joint"
+      },
+      "used": {
+        "chase": 18,
+        "minority": 37,
+        "joint": 185,
+        "trail": 16
+      },
+      "mafia_wins": 187
+    },
+    {
+      "prior": 2304,
+      "actions": {
+        "0-0": "joint",
+        "0-1": "minority",
+        "0-2": "chase",
+        "1-0": "trail",
+        "1-1": "minority",
+        "1-2": "chase"
+      },
+      "used": {
+        "chase": 161,
+        "minority": 53,
+        "trail": 23,
+        "joint": 19
+      },
+      "mafia_wins": 172
+    },
+    {
+      "prior": 2560,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "minority",
+        "0-2": "chase",
+        "1-0": "trail",
+        "1-1": "trail",
+        "1-2": "chase"
+      },
+      "used": {
+        "chase": 176,
+        "trail": 47,
+        "joint": 12,
+        "minority": 21
+      },
+      "mafia_wins": 181
+    },
+    {
+      "prior": 2816,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "joint",
+        "0-2": "chase",
+        "1-0": "trail",
+        "1-1": "trail",
+        "1-2": "joint"
+      },
+      "used": {
+        "joint": 176,
+        "trail": 47,
+        "minority": 16,
+        "chase": 17
+      },
+      "mafia_wins": 196
+    },
+    {
+      "prior": 3072,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "minority",
+        "0-2": "chase",
+        "1-0": "chase",
+        "1-1": "trail",
+        "1-2": "joint"
+      },
+      "used": {
+        "trail": 40,
+        "chase": 15,
+        "joint": 172,
+        "minority": 29
+      },
+      "mafia_wins": 204
+    },
+    {
+      "prior": 3328,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "chase",
+        "0-2": "joint",
+        "1-0": "chase",
+        "1-1": "trail",
+        "1-2": "joint"
+      },
+      "used": {
+        "joint": 159,
+        "chase": 33,
+        "trail": 48,
+        "minority": 16
+      },
+      "mafia_wins": 182
+    },
+    {
+      "prior": 3584,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "joint",
+        "0-2": "chase",
+        "1-0": "chase",
+        "1-1": "trail",
+        "1-2": "joint"
+      },
+      "used": {
+        "joint": 180,
+        "trail": 40,
+        "minority": 15,
+        "chase": 21
+      },
+      "mafia_wins": 199
+    },
+    {
+      "prior": 3840,
+      "actions": {
+        "0-0": "chase",
+        "0-1": "joint",
+        "0-2": "chase",
+        "1-0": "chase",
+        "1-1": "trail",
+        "1-2": "joint"
+      },
+      "used": {
+        "joint": 188,
+        "chase": 22,
+        "minority": 19,
+        "trail": 27
+      },
+      "mafia_wins": 189
+    }
+  ],
+  "test": {
+    "normal": {
+      "arms": {
+        "base": {
+          "mafia_exit": 0,
+          "police_exit": 231,
+          "check_exit": 0,
+          "n2_hit": 509,
+          "wins": 381,
+          "trail_wins": 385,
+          "civil_move": 0,
+          "intervene": 0,
+          "arms": {
+            "chase": 133,
+            "trail": 631,
+            "joint": 260
+          }
+        },
+        "crowd": {
+          "mafia_exit": 110,
+          "police_exit": 121,
+          "check_exit": 110,
+          "n2_hit": 512,
+          "wins": 382,
+          "trail_wins": 386,
+          "civil_move": 228,
+          "intervene": 0,
+          "arms": {
+            "chase": 137,
+            "trail": 625,
+            "joint": 262
+          }
+        },
+        "credit": {
+          "mafia_exit": 110,
+          "police_exit": 121,
+          "check_exit": 110,
+          "n2_hit": 512,
+          "wins": 382,
+          "trail_wins": 386,
+          "civil_move": 228,
+          "intervene": 0,
+          "arms": {
+            "chase": 137,
+            "trail": 625,
+            "joint": 262
+          }
+        },
+        "guard": {
+          "mafia_exit": 57,
+          "police_exit": 174,
+          "check_exit": 57,
+          "n2_hit": 511,
+          "wins": 381,
+          "trail_wins": 385,
+          "civil_move": 166,
+          "intervene": 0,
+          "arms": {
+            "chase": 136,
+            "trail": 627,
+            "joint": 261
+          }
+        },
+        "second": {
+          "mafia_exit": 57,
+          "police_exit": 174,
+          "check_exit": 57,
+          "n2_hit": 507,
+          "wins": 383,
+          "trail_wins": 385,
+          "civil_move": 172,
+          "intervene": 29,
+          "exit_changed": 0,
+          "wins_flipped": 8,
+          "trigger_killed": 0,
+          "passed": 3,
+          "arms": {
+            "chase": 114,
+            "trail": 625,
+            "joint": 285
+          }
+        },
+        "pivot": {
+          "mafia_exit": 59,
+          "police_exit": 174,
+          "check_exit": 59,
+          "n2_hit": 509,
+          "wins": 383,
+          "trail_wins": 387,
+          "civil_move": 173,
+          "intervene": 7,
+          "exit_changed": 2,
+          "wins_flipped": 2,
+          "trigger_killed": 0,
+          "passed": 7,
+          "arms": {
+            "chase": 131,
+            "trail": 626,
+            "joint": 267
+          }
+        }
+      },
+      "tests": {
+        "credit-crowd": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ],
+          "adjusted": 1.0
+        },
+        "guard-credit": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 1,
+          "delta": -0.0009765625,
+          "ci95": [
+            -0.007233246779164041,
+            0.006943916907997479
+          ],
+          "adjusted": 1.0
+        },
+        "pivot-guard": {
+          "n": 1024,
+          "gain": 2,
+          "loss": 0,
+          "delta": 0.001953125,
+          "ci95": [
+            -0.006471866923718251,
+            0.009024334042605968
+          ],
+          "adjusted": 1.0
+        },
+        "pivot-second": {
+          "n": 1024,
+          "gain": 4,
+          "loss": 4,
+          "delta": 0.0,
+          "ci95": [
+            -0.012735592292530282,
+            0.012735592292530282
+          ],
+          "adjusted": 1.0
+        },
+        "history-trail": {
+          "n": 1024,
+          "gain": 11,
+          "loss": 15,
+          "delta": -0.00390625,
+          "ci95": [
+            -0.02240214700839716,
+            0.01141103927282576
+          ],
+          "adjusted": 1.0
+        }
+      },
+      "pairs": {
+        "pairs": 269,
+        "forged": 0,
+        "both_mafia": 0,
+        "flagged": 105,
+        "flag_mafia": 0,
+        "flag_command": 0,
+        "flag_other": 105,
+        "flag_contradiction": 0,
+        "flag_common": 52,
+        "flag_adjacent": 53,
+        "target_mafia": 259,
+        "flag_target_mafia": 102
+      }
+    },
+    "imitate": {
+      "arms": {
+        "base": {
+          "mafia_exit": 0,
+          "police_exit": 231,
+          "check_exit": 0,
+          "n2_hit": 487,
+          "wins": 386,
+          "trail_wins": 385,
+          "civil_move": 0,
+          "intervene": 0,
+          "arms": {
+            "joint": 340,
+            "trail": 631,
+            "chase": 53
+          }
+        },
+        "crowd": {
+          "mafia_exit": 115,
+          "police_exit": 118,
+          "check_exit": 115,
+          "n2_hit": 533,
+          "wins": 302,
+          "trail_wins": 299,
+          "civil_move": 883,
+          "intervene": 0,
+          "arms": {
+            "trail": 248,
+            "chase": 479,
+            "joint": 297
+          }
+        },
+        "credit": {
+          "mafia_exit": 148,
+          "police_exit": 84,
+          "check_exit": 148,
+          "n2_hit": 494,
+          "wins": 386,
+          "trail_wins": 385,
+          "civil_move": 255,
+          "intervene": 0,
+          "arms": {
+            "joint": 340,
+            "trail": 608,
+            "chase": 76
+          }
+        },
+        "guard": {
+          "mafia_exit": 94,
+          "police_exit": 137,
+          "check_exit": 94,
+          "n2_hit": 493,
+          "wins": 384,
+          "trail_wins": 383,
+          "civil_move": 188,
+          "intervene": 0,
+          "arms": {
+            "joint": 339,
+            "trail": 615,
+            "chase": 70
+          }
+        },
+        "second": {
+          "mafia_exit": 95,
+          "police_exit": 137,
+          "check_exit": 95,
+          "n2_hit": 493,
+          "wins": 384,
+          "trail_wins": 383,
+          "civil_move": 192,
+          "intervene": 19,
+          "exit_changed": 1,
+          "wins_flipped": 0,
+          "trigger_killed": 0,
+          "passed": 2,
+          "arms": {
+            "joint": 341,
+            "trail": 613,
+            "chase": 70
+          }
+        },
+        "pivot": {
+          "mafia_exit": 98,
+          "police_exit": 137,
+          "check_exit": 98,
+          "n2_hit": 493,
+          "wins": 386,
+          "trail_wins": 385,
+          "civil_move": 194,
+          "intervene": 6,
+          "exit_changed": 4,
+          "wins_flipped": 2,
+          "trigger_killed": 0,
+          "passed": 6,
+          "arms": {
+            "joint": 340,
+            "trail": 614,
+            "chase": 70
+          }
+        }
+      },
+      "tests": {
+        "credit-crowd": {
+          "n": 1024,
+          "gain": 100,
+          "loss": 16,
+          "delta": 0.08203125,
+          "ci95": [
+            0.05026140346119265,
+            0.11887198556563693
+          ],
+          "adjusted": 7.437958156308577e-15
+        },
+        "guard-credit": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 2,
+          "delta": -0.001953125,
+          "ci95": [
+            -0.009024334042605968,
+            0.006471866923718251
+          ],
+          "adjusted": 1.0
+        },
+        "pivot-guard": {
+          "n": 1024,
+          "gain": 2,
+          "loss": 0,
+          "delta": 0.001953125,
+          "ci95": [
+            -0.006471866923718251,
+            0.009024334042605968
+          ],
+          "adjusted": 1.0
+        },
+        "pivot-second": {
+          "n": 1024,
+          "gain": 2,
+          "loss": 0,
+          "delta": 0.001953125,
+          "ci95": [
+            -0.006471866923718251,
+            0.009024334042605968
+          ],
+          "adjusted": 1.0
+        },
+        "history-trail": {
+          "n": 1024,
+          "gain": 2,
+          "loss": 1,
+          "delta": 0.0009765625,
+          "ci95": [
+            -0.008883719585094239,
+            0.010535175208311372
+          ],
+          "adjusted": 1.0
+        }
+      },
+      "pairs": {
+        "pairs": 1024,
+        "forged": 830,
+        "both_mafia": 830,
+        "flagged": 945,
+        "flag_mafia": 830,
+        "flag_command": 830,
+        "flag_other": 115,
+        "flag_contradiction": 859,
+        "flag_common": 48,
+        "flag_adjacent": 193,
+        "target_mafia": 158,
+        "flag_target_mafia": 83
+      }
+    },
+    "delay": {
+      "arms": {
+        "base": {
+          "mafia_exit": 0,
+          "police_exit": 231,
+          "check_exit": 0,
+          "n2_hit": 487,
+          "wins": 386,
+          "trail_wins": 385,
+          "civil_move": 0,
+          "intervene": 0,
+          "arms": {
+            "joint": 340,
+            "trail": 631,
+            "chase": 53
+          }
+        },
+        "crowd": {
+          "mafia_exit": 150,
+          "police_exit": 83,
+          "check_exit": 150,
+          "n2_hit": 492,
+          "wins": 388,
+          "trail_wins": 387,
+          "civil_move": 243,
+          "intervene": 0,
+          "arms": {
+            "joint": 340,
+            "trail": 615,
+            "chase": 69
+          }
+        },
+        "credit": {
+          "mafia_exit": 150,
+          "police_exit": 83,
+          "check_exit": 150,
+          "n2_hit": 492,
+          "wins": 388,
+          "trail_wins": 387,
+          "civil_move": 243,
+          "intervene": 0,
+          "arms": {
+            "joint": 340,
+            "trail": 615,
+            "chase": 69
+          }
+        },
+        "guard": {
+          "mafia_exit": 95,
+          "police_exit": 137,
+          "check_exit": 95,
+          "n2_hit": 491,
+          "wins": 386,
+          "trail_wins": 385,
+          "civil_move": 179,
+          "intervene": 0,
+          "arms": {
+            "joint": 339,
+            "trail": 619,
+            "chase": 66
+          }
+        },
+        "second": {
+          "mafia_exit": 96,
+          "police_exit": 137,
+          "check_exit": 96,
+          "n2_hit": 491,
+          "wins": 386,
+          "trail_wins": 385,
+          "civil_move": 185,
+          "intervene": 29,
+          "exit_changed": 1,
+          "wins_flipped": 0,
+          "trigger_killed": 0,
+          "passed": 3,
+          "arms": {
+            "joint": 341,
+            "trail": 617,
+            "chase": 66
+          }
+        },
+        "pivot": {
+          "mafia_exit": 99,
+          "police_exit": 137,
+          "check_exit": 99,
+          "n2_hit": 491,
+          "wins": 388,
+          "trail_wins": 387,
+          "civil_move": 186,
+          "intervene": 7,
+          "exit_changed": 4,
+          "wins_flipped": 2,
+          "trigger_killed": 0,
+          "passed": 7,
+          "arms": {
+            "joint": 340,
+            "trail": 618,
+            "chase": 66
+          }
+        }
+      },
+      "tests": {
+        "credit-crowd": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ],
+          "adjusted": 1.0
+        },
+        "guard-credit": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 2,
+          "delta": -0.001953125,
+          "ci95": [
+            -0.009024334042605968,
+            0.006471866923718251
+          ],
+          "adjusted": 1.0
+        },
+        "pivot-guard": {
+          "n": 1024,
+          "gain": 2,
+          "loss": 0,
+          "delta": 0.001953125,
+          "ci95": [
+            -0.006471866923718251,
+            0.009024334042605968
+          ],
+          "adjusted": 1.0
+        },
+        "pivot-second": {
+          "n": 1024,
+          "gain": 2,
+          "loss": 0,
+          "delta": 0.001953125,
+          "ci95": [
+            -0.006471866923718251,
+            0.009024334042605968
+          ],
+          "adjusted": 1.0
+        },
+        "history-trail": {
+          "n": 1024,
+          "gain": 2,
+          "loss": 1,
+          "delta": 0.0009765625,
+          "ci95": [
+            -0.008883719585094239,
+            0.010535175208311372
+          ],
+          "adjusted": 1.0
+        }
+      },
+      "pairs": {
+        "pairs": 1024,
+        "forged": 717,
+        "both_mafia": 717,
+        "flagged": 511,
+        "flag_mafia": 400,
+        "flag_command": 400,
+        "flag_other": 111,
+        "flag_contradiction": 0,
+        "flag_common": 52,
+        "flag_adjacent": 459,
+        "target_mafia": 258,
+        "flag_target_mafia": 102
+      }
+    }
+  },
+  "natural": {
+    "normal": {
+      "arms": {
+        "base": {
+          "mafia_exit": 400,
+          "police_exit": 231,
+          "check_exit": 20,
+          "n2_hit": 675,
+          "wins": 211,
+          "trail_wins": 214,
+          "civil_move": 0,
+          "intervene": 0,
+          "arms": {
+            "joint": 780,
+            "trail": 179,
+            "chase": 65
+          }
+        },
+        "crowd": {
+          "mafia_exit": 542,
+          "police_exit": 104,
+          "check_exit": 54,
+          "n2_hit": 679,
+          "wins": 232,
+          "trail_wins": 237,
+          "civil_move": 347,
+          "intervene": 0,
+          "arms": {
+            "joint": 777,
+            "trail": 181,
+            "chase": 66
+          }
+        },
+        "credit": {
+          "mafia_exit": 542,
+          "police_exit": 104,
+          "check_exit": 54,
+          "n2_hit": 679,
+          "wins": 232,
+          "trail_wins": 237,
+          "civil_move": 347,
+          "intervene": 0,
+          "arms": {
+            "joint": 777,
+            "trail": 181,
+            "chase": 66
+          }
+        },
+        "guard": {
+          "mafia_exit": 516,
+          "police_exit": 130,
+          "check_exit": 43,
+          "n2_hit": 677,
+          "wins": 228,
+          "trail_wins": 232,
+          "civil_move": 324,
+          "intervene": 0,
+          "arms": {
+            "joint": 779,
+            "trail": 180,
+            "chase": 65
+          }
+        },
+        "second": {
+          "mafia_exit": 522,
+          "police_exit": 130,
+          "check_exit": 49,
+          "n2_hit": 685,
+          "wins": 228,
+          "trail_wins": 232,
+          "civil_move": 336,
+          "intervene": 27,
+          "exit_changed": 6,
+          "wins_flipped": 2,
+          "trigger_killed": 12,
+          "passed": 11,
+          "arms": {
+            "joint": 796,
+            "trail": 177,
+            "chase": 51
+          }
+        },
+        "pivot": {
+          "mafia_exit": 522,
+          "police_exit": 130,
+          "check_exit": 49,
+          "n2_hit": 684,
+          "wins": 228,
+          "trail_wins": 232,
+          "civil_move": 340,
+          "intervene": 17,
+          "exit_changed": 6,
+          "wins_flipped": 0,
+          "trigger_killed": 10,
+          "passed": 17,
+          "arms": {
+            "joint": 788,
+            "trail": 177,
+            "chase": 59
+          }
+        }
+      },
+      "tests": {
+        "credit-crowd": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ]
+        },
+        "guard-credit": {
+          "n": 1024,
+          "gain": 1,
+          "loss": 5,
+          "delta": -0.00390625,
+          "ci95": [
+            -0.01511832242274467,
+            0.004817837550255619
+          ]
+        },
+        "pivot-guard": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ]
+        },
+        "pivot-second": {
+          "n": 1024,
+          "gain": 1,
+          "loss": 1,
+          "delta": 0.0,
+          "ci95": [
+            -0.008842935789608044,
+            0.008842935789608045
+          ]
+        },
+        "history-trail": {
+          "n": 1024,
+          "gain": 9,
+          "loss": 13,
+          "delta": -0.00390625,
+          "ci95": [
+            -0.02166176783233766,
+            0.010511973782712408
+          ]
+        }
+      },
+      "pairs": {
+        "pairs": 593,
+        "forged": 0,
+        "both_mafia": 1,
+        "flagged": 258,
+        "flag_mafia": 1,
+        "flag_command": 0,
+        "flag_other": 257,
+        "flag_contradiction": 1,
+        "flag_common": 6,
+        "flag_adjacent": 251,
+        "target_mafia": 588,
+        "flag_target_mafia": 254
+      }
+    },
+    "imitate": {
+      "arms": {
+        "base": {
+          "mafia_exit": 409,
+          "police_exit": 223,
+          "check_exit": 20,
+          "n2_hit": 664,
+          "wins": 221,
+          "trail_wins": 218,
+          "civil_move": 0,
+          "intervene": 0,
+          "arms": {
+            "joint": 827,
+            "trail": 179,
+            "chase": 18
+          }
+        },
+        "crowd": {
+          "mafia_exit": 564,
+          "police_exit": 74,
+          "check_exit": 59,
+          "n2_hit": 673,
+          "wins": 214,
+          "trail_wins": 215,
+          "civil_move": 642,
+          "intervene": 0,
+          "arms": {
+            "joint": 734,
+            "trail": 149,
+            "chase": 141
+          }
+        },
+        "credit": {
+          "mafia_exit": 585,
+          "police_exit": 66,
+          "check_exit": 67,
+          "n2_hit": 671,
+          "wins": 241,
+          "trail_wins": 240,
+          "civil_move": 365,
+          "intervene": 0,
+          "arms": {
+            "joint": 817,
+            "trail": 181,
+            "chase": 26
+          }
+        },
+        "guard": {
+          "mafia_exit": 564,
+          "police_exit": 87,
+          "check_exit": 57,
+          "n2_hit": 668,
+          "wins": 239,
+          "trail_wins": 238,
+          "civil_move": 339,
+          "intervene": 0,
+          "arms": {
+            "joint": 818,
+            "trail": 182,
+            "chase": 24
+          }
+        },
+        "second": {
+          "mafia_exit": 570,
+          "police_exit": 87,
+          "check_exit": 63,
+          "n2_hit": 677,
+          "wins": 239,
+          "trail_wins": 238,
+          "civil_move": 347,
+          "intervene": 18,
+          "exit_changed": 6,
+          "wins_flipped": 0,
+          "trigger_killed": 9,
+          "passed": 8,
+          "arms": {
+            "joint": 821,
+            "trail": 179,
+            "chase": 24
+          }
+        },
+        "pivot": {
+          "mafia_exit": 572,
+          "police_exit": 87,
+          "check_exit": 65,
+          "n2_hit": 675,
+          "wins": 239,
+          "trail_wins": 239,
+          "civil_move": 351,
+          "intervene": 12,
+          "exit_changed": 8,
+          "wins_flipped": 0,
+          "trigger_killed": 7,
+          "passed": 12,
+          "arms": {
+            "joint": 820,
+            "trail": 180,
+            "chase": 24
+          }
+        }
+      },
+      "tests": {
+        "credit-crowd": {
+          "n": 1024,
+          "gain": 33,
+          "loss": 6,
+          "delta": 0.0263671875,
+          "ci95": [
+            0.009134949173823115,
+            0.04999579134173984
+          ]
+        },
+        "guard-credit": {
+          "n": 1024,
+          "gain": 1,
+          "loss": 3,
+          "delta": -0.001953125,
+          "ci95": [
+            -0.01212399975552949,
+            0.00785210746511885
+          ]
+        },
+        "pivot-guard": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ]
+        },
+        "pivot-second": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ]
+        },
+        "history-trail": {
+          "n": 1024,
+          "gain": 7,
+          "loss": 7,
+          "delta": 0.0,
+          "ci95": [
+            -0.014536038525927284,
+            0.014536038525927284
+          ]
+        }
+      },
+      "pairs": {
+        "pairs": 811,
+        "forged": 366,
+        "both_mafia": 366,
+        "flagged": 635,
+        "flag_mafia": 366,
+        "flag_command": 366,
+        "flag_other": 269,
+        "flag_contradiction": 386,
+        "flag_common": 6,
+        "flag_adjacent": 316,
+        "target_mafia": 421,
+        "flag_target_mafia": 246
+      }
+    },
+    "delay": {
+      "arms": {
+        "base": {
+          "mafia_exit": 409,
+          "police_exit": 223,
+          "check_exit": 20,
+          "n2_hit": 664,
+          "wins": 221,
+          "trail_wins": 218,
+          "civil_move": 0,
+          "intervene": 0,
+          "arms": {
+            "joint": 827,
+            "trail": 179,
+            "chase": 18
+          }
+        },
+        "crowd": {
+          "mafia_exit": 585,
+          "police_exit": 66,
+          "check_exit": 67,
+          "n2_hit": 668,
+          "wins": 242,
+          "trail_wins": 241,
+          "civil_move": 359,
+          "intervene": 0,
+          "arms": {
+            "joint": 820,
+            "trail": 178,
+            "chase": 26
+          }
+        },
+        "credit": {
+          "mafia_exit": 585,
+          "police_exit": 66,
+          "check_exit": 67,
+          "n2_hit": 668,
+          "wins": 242,
+          "trail_wins": 241,
+          "civil_move": 359,
+          "intervene": 0,
+          "arms": {
+            "joint": 820,
+            "trail": 178,
+            "chase": 26
+          }
+        },
+        "guard": {
+          "mafia_exit": 564,
+          "police_exit": 88,
+          "check_exit": 57,
+          "n2_hit": 666,
+          "wins": 240,
+          "trail_wins": 239,
+          "civil_move": 336,
+          "intervene": 0,
+          "arms": {
+            "joint": 822,
+            "trail": 177,
+            "chase": 25
+          }
+        },
+        "second": {
+          "mafia_exit": 572,
+          "police_exit": 88,
+          "check_exit": 65,
+          "n2_hit": 678,
+          "wins": 240,
+          "trail_wins": 239,
+          "civil_move": 348,
+          "intervene": 27,
+          "exit_changed": 8,
+          "wins_flipped": 0,
+          "trigger_killed": 12,
+          "passed": 11,
+          "arms": {
+            "joint": 826,
+            "trail": 173,
+            "chase": 25
+          }
+        },
+        "pivot": {
+          "mafia_exit": 574,
+          "police_exit": 88,
+          "check_exit": 67,
+          "n2_hit": 676,
+          "wins": 240,
+          "trail_wins": 240,
+          "civil_move": 351,
+          "intervene": 17,
+          "exit_changed": 10,
+          "wins_flipped": 0,
+          "trigger_killed": 10,
+          "passed": 17,
+          "arms": {
+            "joint": 826,
+            "trail": 173,
+            "chase": 25
+          }
+        }
+      },
+      "tests": {
+        "credit-crowd": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ]
+        },
+        "guard-credit": {
+          "n": 1024,
+          "gain": 1,
+          "loss": 3,
+          "delta": -0.001953125,
+          "ci95": [
+            -0.01212399975552949,
+            0.00785210746511885
+          ]
+        },
+        "pivot-guard": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ]
+        },
+        "pivot-second": {
+          "n": 1024,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0.0,
+          "ci95": [
+            -0.0051607752578890385,
+            0.0051607752578890385
+          ]
+        },
+        "history-trail": {
+          "n": 1024,
+          "gain": 7,
+          "loss": 7,
+          "delta": 0.0,
+          "ci95": [
+            -0.014536038525927284,
+            0.014536038525927284
+          ]
+        }
+      },
+      "pairs": {
+        "pairs": 811,
+        "forged": 203,
+        "both_mafia": 204,
+        "flagged": 353,
+        "flag_mafia": 93,
+        "flag_command": 92,
+        "flag_other": 260,
+        "flag_contradiction": 1,
+        "flag_common": 9,
+        "flag_adjacent": 343,
+        "target_mafia": 583,
+        "flag_target_mafia": 254
+      }
+    }
+  }
+}

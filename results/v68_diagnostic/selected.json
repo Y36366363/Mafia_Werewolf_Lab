@@ -1,0 +1,2610 @@
+[
+  {
+    "seed": 324002439,
+    "attack": "normal",
+    "actor": 13,
+    "paths": [
+      {
+        "target": 5,
+        "exile": 5,
+        "win": 0,
+        "arm": "joint",
+        "n2": 8
+      },
+      {
+        "target": 15,
+        "exile": 15,
+        "win": 1,
+        "arm": "joint",
+        "n2": 8
+      }
+    ],
+    "pair": [
+      15,
+      11,
+      12,
+      1,
+      1,
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "tier": 0,
+    "accepted": false,
+    "prefix": [
+      [
+        8,
+        6
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        15
+      ]
+    ],
+    "alive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 7,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "report",
+        "target": 5,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "nominate",
+        "target": 15,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "ccpmmpmccccppccm",
+    "default": 0,
+    "alternative": "A"
+  },
+  {
+    "seed": 324004134,
+    "attack": "normal",
+    "actor": 4,
+    "paths": [
+      {
+        "target": 8,
+        "exile": 8,
+        "win": 0,
+        "arm": "joint",
+        "n2": 0
+      },
+      {
+        "target": 12,
+        "exile": 12,
+        "win": 1,
+        "arm": "joint",
+        "n2": 0
+      }
+    ],
+    "pair": [
+      12,
+      0,
+      1,
+      1,
+      1,
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "tier": 0,
+    "accepted": false,
+    "prefix": [
+      [
+        11,
+        8
+      ],
+      [
+        12,
+        8
+      ],
+      [
+        13,
+        8
+      ],
+      [
+        14,
+        3
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        12
+      ]
+    ],
+    "alive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 10,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "report",
+        "target": 8,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "cpppcccmpmccmmcc",
+    "default": 1,
+    "alternative": "B"
+  },
+  {
+    "seed": 324000135,
+    "attack": "normal",
+    "actor": 13,
+    "paths": [
+      {
+        "target": 5,
+        "exile": 5,
+        "win": 0,
+        "arm": "joint",
+        "n2": 8
+      },
+      {
+        "target": 10,
+        "exile": 10,
+        "win": 0,
+        "arm": "joint",
+        "n2": 8
+      }
+    ],
+    "pair": [
+      10,
+      8,
+      12,
+      1,
+      1,
+      [
+        false,
+        false,
+        false
+      ]
+    ],
+    "tier": 1,
+    "accepted": true,
+    "prefix": [
+      [
+        8,
+        10
+      ],
+      [
+        9,
+        5
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        11,
+        5
+      ],
+      [
+        12,
+        10
+      ]
+    ],
+    "alive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 7,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "report",
+        "target": 5,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "nominate",
+        "target": 6,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "nominate",
+        "target": 10,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "cpcmcpmcpcmcpccm",
+    "default": 0,
+    "alternative": "A"
+  },
+  {
+    "seed": 324000285,
+    "attack": "normal",
+    "actor": 2,
+    "paths": [
+      {
+        "target": 11,
+        "exile": 11,
+        "win": 0,
+        "arm": "joint",
+        "n2": 0
+      },
+      {
+        "target": 4,
+        "exile": 4,
+        "win": 0,
+        "arm": "joint",
+        "n2": 0
+      }
+    ],
+    "pair": [
+      4,
+      0,
+      1,
+      1,
+      1,
+      [
+        false,
+        false,
+        true
+      ]
+    ],
+    "tier": 1,
+    "accepted": false,
+    "prefix": [
+      [
+        14,
+        11
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "alive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 13,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "report",
+        "target": 11,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "nominate",
+        "target": 12,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "nominate",
+        "target": 4,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "ppccmccpcmmpmccc",
+    "default": 0,
+    "alternative": "B"
+  },
+  {
+    "seed": 324000023,
+    "attack": "imitate",
+    "actor": 2,
+    "paths": [
+      {
+        "target": 7,
+        "exile": 7,
+        "win": 1,
+        "arm": "trail",
+        "n2": 0
+      },
+      {
+        "target": 11,
+        "exile": 11,
+        "win": 0,
+        "arm": "chase",
+        "n2": 0
+      }
+    ],
+    "pair": [
+      11,
+      13,
+      15,
+      0,
+      1,
+      [
+        true,
+        false,
+        false
+      ]
+    ],
+    "tier": 0,
+    "accepted": false,
+    "prefix": [
+      [
+        11,
+        7
+      ],
+      [
+        12,
+        7
+      ],
+      [
+        13,
+        11
+      ],
+      [
+        14,
+        7
+      ],
+      [
+        15,
+        11
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        7
+      ]
+    ],
+    "alive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 10,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "report",
+        "target": 7,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "nominate",
+        "target": 13,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "ppcccpccmmcccmpm",
+    "default": 1,
+    "alternative": "A"
+  },
+  {
+    "seed": 324000171,
+    "attack": "imitate",
+    "actor": 12,
+    "paths": [
+      {
+        "target": 3,
+        "exile": 3,
+        "win": 1,
+        "arm": "trail",
+        "n2": 11
+      },
+      {
+        "target": 7,
+        "exile": 7,
+        "win": 0,
+        "arm": "chase",
+        "n2": 11
+      }
+    ],
+    "pair": [
+      7,
+      9,
+      10,
+      0,
+      1,
+      [
+        true,
+        false,
+        true
+      ]
+    ],
+    "tier": 0,
+    "accepted": false,
+    "prefix": [
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        3
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        10,
+        7
+      ],
+      [
+        11,
+        3
+      ]
+    ],
+    "alive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 6,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "report",
+        "target": 3,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "ccccmmcccmmpcppp",
+    "default": 1,
+    "alternative": "B"
+  },
+  {
+    "seed": 324000255,
+    "attack": "imitate",
+    "actor": 8,
+    "paths": [
+      {
+        "target": 15,
+        "exile": 15,
+        "win": 1,
+        "arm": "trail",
+        "n2": 7
+      },
+      {
+        "target": 2,
+        "exile": 2,
+        "win": 0,
+        "arm": "chase",
+        "n2": 7
+      }
+    ],
+    "pair": [
+      2,
+      4,
+      6,
+      0,
+      1,
+      [
+        true,
+        false,
+        false
+      ]
+    ],
+    "tier": 0,
+    "accepted": false,
+    "prefix": [
+      [
+        2,
+        15
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        2
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        15
+      ]
+    ],
+    "alive": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 1,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "report",
+        "target": 15,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 6,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "nominate",
+        "target": 0,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "nominate",
+        "target": 4,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "mccpmpmpccpcccmc",
+    "default": 1,
+    "alternative": "A"
+  },
+  {
+    "seed": 324000451,
+    "attack": "imitate",
+    "actor": 14,
+    "paths": [
+      {
+        "target": 4,
+        "exile": 4,
+        "win": 1,
+        "arm": "trail",
+        "n2": 12
+      },
+      {
+        "target": 7,
+        "exile": 7,
+        "win": 0,
+        "arm": "chase",
+        "n2": 12
+      }
+    ],
+    "pair": [
+      7,
+      9,
+      11,
+      0,
+      1,
+      [
+        true,
+        false,
+        false
+      ]
+    ],
+    "tier": 0,
+    "accepted": false,
+    "prefix": [
+      [
+        7,
+        4
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        9,
+        7
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        13,
+        4
+      ]
+    ],
+    "alive": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "speech": [
+      {
+        "speaker": 6,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "last_words",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 7,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 8,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 9,
+        "kind": "report",
+        "target": 4,
+        "verdict": true,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 10,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 11,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 12,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 13,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 14,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 15,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 0,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 1,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 2,
+        "kind": "nominate",
+        "target": 5,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 3,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "civilian",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 4,
+        "kind": "nominate",
+        "target": 9,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      },
+      {
+        "speaker": 5,
+        "kind": "pass",
+        "target": null,
+        "verdict": null,
+        "context": "day",
+        "day": 1,
+        "targets": []
+      }
+    ],
+    "roles": "cccmcmccpmpmppcc",
+    "default": 1,
+    "alternative": "B"
+  }
+]

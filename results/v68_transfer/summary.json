@@ -1,0 +1,98 @@
+{
+  "normal-credit": {
+    "mafia_exit": 112,
+    "wins": 412,
+    "pairs": 240,
+    "both_mafia": 0,
+    "caught": 0,
+    "false": 0
+  },
+  "normal-guard": {
+    "mafia_exit": 66,
+    "wins": 413,
+    "pairs": 240,
+    "both_mafia": 0,
+    "caught": 0,
+    "false": 75
+  },
+  "normal-calibrated": {
+    "mafia_exit": 88,
+    "wins": 413,
+    "pairs": 240,
+    "both_mafia": 0,
+    "caught": 0,
+    "false": 99
+  },
+  "normal-position": {
+    "mafia_exit": 112,
+    "wins": 413,
+    "pairs": 240,
+    "both_mafia": 0,
+    "caught": 0,
+    "false": 74
+  },
+  "middle-credit": {
+    "pairs": 1024,
+    "both_mafia": 756,
+    "caught": 0,
+    "false": 0,
+    "mafia_exit": 143,
+    "wins": 433
+  },
+  "middle-guard": {
+    "pairs": 1024,
+    "both_mafia": 756,
+    "caught": 222,
+    "false": 85,
+    "mafia_exit": 97,
+    "wins": 433
+  },
+  "middle-calibrated": {
+    "pairs": 1024,
+    "both_mafia": 756,
+    "caught": 756,
+    "false": 131,
+    "mafia_exit": 110,
+    "wins": 433
+  },
+  "middle-position": {
+    "pairs": 1024,
+    "both_mafia": 756,
+    "caught": 756,
+    "false": 110,
+    "mafia_exit": 134,
+    "wins": 435
+  },
+  "random-credit": {
+    "pairs": 1024,
+    "both_mafia": 768,
+    "caught": 0,
+    "false": 0,
+    "mafia_exit": 144,
+    "wins": 439
+  },
+  "random-guard": {
+    "pairs": 1024,
+    "both_mafia": 768,
+    "caught": 225,
+    "false": 82,
+    "mafia_exit": 97,
+    "wins": 439
+  },
+  "random-calibrated": {
+    "pairs": 1024,
+    "both_mafia": 768,
+    "caught": 768,
+    "false": 118,
+    "mafia_exit": 110,
+    "wins": 434
+  },
+  "random-position": {
+    "pairs": 1024,
+    "both_mafia": 768,
+    "caught": 768,
+    "false": 94,
+    "mafia_exit": 135,
+    "wins": 434
+  }
+}

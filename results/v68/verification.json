@@ -1,0 +1,254 @@
+{
+  "games": {
+    "test": [
+      322000006,
+      322002145,
+      322004347
+    ],
+    "test-normal-pivot": {
+      "cases": 7,
+      "killed_only_after": 0,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 2,
+      "winner_changed": 2
+    },
+    "test-normal-second": {
+      "cases": 29,
+      "killed_only_after": 0,
+      "killed_only_before": 1,
+      "killed_in_both": 0,
+      "exile_changed": 0,
+      "winner_changed": 8
+    },
+    "test-imitate-pivot": {
+      "cases": 6,
+      "killed_only_after": 0,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 4,
+      "winner_changed": 2
+    },
+    "test-imitate-second": {
+      "cases": 19,
+      "killed_only_after": 0,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 1,
+      "winner_changed": 0
+    },
+    "test-delay-pivot": {
+      "cases": 7,
+      "killed_only_after": 0,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 4,
+      "winner_changed": 2
+    },
+    "test-delay-second": {
+      "cases": 29,
+      "killed_only_after": 0,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 1,
+      "winner_changed": 0
+    },
+    "natural": [
+      323000000,
+      323000512,
+      323001023
+    ],
+    "natural-normal-pivot": {
+      "cases": 17,
+      "killed_only_after": 10,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 6,
+      "winner_changed": 0
+    },
+    "natural-normal-second": {
+      "cases": 27,
+      "killed_only_after": 12,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 6,
+      "winner_changed": 2
+    },
+    "natural-imitate-pivot": {
+      "cases": 12,
+      "killed_only_after": 7,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 8,
+      "winner_changed": 0
+    },
+    "natural-imitate-second": {
+      "cases": 18,
+      "killed_only_after": 9,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 6,
+      "winner_changed": 0
+    },
+    "natural-delay-pivot": {
+      "cases": 17,
+      "killed_only_after": 10,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 10,
+      "winner_changed": 0
+    },
+    "natural-delay-second": {
+      "cases": 27,
+      "killed_only_after": 12,
+      "killed_only_before": 0,
+      "killed_in_both": 0,
+      "exile_changed": 8,
+      "winner_changed": 0
+    }
+  },
+  "signal": {
+    "c": {
+      "n": 39,
+      "last_report_same": 0,
+      "first_survives": 39,
+      "first_vote_mismatch": 39,
+      "actor_vote_mismatch": 39,
+      "actor_outranks_first": 0,
+      "joint_hits_first": 37,
+      "joint_hits_actor": 0,
+      "joint_hits_other": 2
+    },
+    "p": {
+      "n": 306,
+      "last_report_same": 306,
+      "first_survives": 306,
+      "first_vote_mismatch": 43,
+      "actor_vote_mismatch": 306,
+      "actor_outranks_first": 263,
+      "joint_hits_first": 41,
+      "joint_hits_actor": 244,
+      "joint_hits_other": 21
+    }
+  },
+  "diagnostics": {
+    "normal": {
+      "n": 425,
+      "tiers": [
+        2,
+        83,
+        0,
+        340
+      ],
+      "gain": 2,
+      "loss": 0
+    },
+    "imitate": {
+      "n": 1003,
+      "tiers": [
+        34,
+        66,
+        14,
+        889
+      ],
+      "gain": 3,
+      "loss": 45
+    },
+    "delay": {
+      "n": 0,
+      "tiers": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "gain": 0,
+      "loss": 0
+    }
+  },
+  "models": {
+    "calls": {
+      "gemini": 16,
+      "deepseek": 16
+    },
+    "statuses": {
+      "gemini": {
+        "received": 8,
+        "ProxyError": 5,
+        "ConnectionError": 2,
+        "SSLError": 1
+      },
+      "deepseek": {
+        "received": 8,
+        "ProxyError": 4,
+        "ConnectionError": 2,
+        "SSLError": 2
+      }
+    },
+    "hybrid": {
+      "gemini": {
+        "credit": {
+          "valid": 1,
+          "visible_used": 1,
+          "win": 0,
+          "mafia_exit": 0,
+          "gain": 0,
+          "loss": 1
+        },
+        "guard": {
+          "valid": 1,
+          "visible_used": 0,
+          "win": 1,
+          "mafia_exit": 1,
+          "gain": 0,
+          "loss": 0
+        }
+      },
+      "deepseek": {
+        "credit": {
+          "valid": 1,
+          "visible_used": 1,
+          "win": 0,
+          "mafia_exit": 0,
+          "gain": 0,
+          "loss": 1
+        },
+        "guard": {
+          "valid": 1,
+          "visible_used": 0,
+          "win": 1,
+          "mafia_exit": 1,
+          "gain": 0,
+          "loss": 0
+        }
+      }
+    }
+  },
+  "hashes": {
+    "results/v68/freeze.json": "e1d41382ba3a158e70eefed721863cb712dff864417821a703078e77e42519df",
+    "results/v68/history.jsonl.gz": "969560d60441bf828fdc8e25e6b584c27b6e03b5eab64ef394a1e5a1bdf124ab",
+    "results/v68/learned.json": "747064744dc745643f26936aaa95694ffc439c300c1dec424a92d7fea8f65d78",
+    "results/v68/manifest.json": "671b731349c8e695aacc966c7fbae22d5c257cd729186ba19339fa0ded2995ed",
+    "results/v68/natural.jsonl.gz": "190f9c4f75f103f143dc8cc47c71fd24535d7bfd07d3bb420d62dc0a273cfc1c",
+    "results/v68/summary.json": "df6a79dcb4b70884cde31b503af36cd8c0dcfd756da2bb03f9535d2b134dcccf",
+    "results/v68/test.jsonl.gz": "42946062f957552053d03701576d4af092b0ff8b6b49c75d483c33c4131958e9",
+    "results/v68_deliberation/calls.jsonl": "8f96287e8de0d2138e3242d81a85eeda54cad35194feb582bc8694284f3a683e",
+    "results/v68_deliberation/freeze.json": "e63c5589a2241ee24b829f3ef1de3da570685bef41d588e8f0e8f958af872ae2",
+    "results/v68_deliberation/summary.json": "39e6166d6d26672640f98f3810a05cd2f72d25b77157d4e75c2a5e420dc91d6b",
+    "results/v68_diagnostic/cases.jsonl.gz": "a164e41a3e3cadcb8ae30498efa0fa76e0e1fec9614826c69397558e1a14eabd",
+    "results/v68_diagnostic/freeze.json": "5167cd40dc1d1750cf891e8d23f0dd81dd048cfe4012180164404ec032d1f29c",
+    "results/v68_diagnostic/manifest.json": "77be8e9ebdee9ede27a2ed6b09aa9de4c073e139a337013f7a887f25c33d0483",
+    "results/v68_diagnostic/selected.json": "f7a2b561fc7abd2f624c14682899aae8ca60277d3693ce3156ea85eb64c11e7d",
+    "results/v68_exposure/exposure.jsonl.gz": "e9685aef788204f07c55e4e4093d29dd3eb26dbe2367cb085b23b5b90348634f",
+    "results/v68_exposure/freeze.json": "6e39e91dea0cdb249a3def04e64cd14b07756faa16b77e16a63322941f8be0d7",
+    "results/v68_exposure/manifest.json": "ff37f0c4b67e10a15ca8b41d4aad6047e3cc9694453232b96e6d01aaf7c5f73b",
+    "results/v68_exposure/summary.json": "b6a678adb907952b14614160bd657eb8258a618090aaa4dbfff546f7fb3a6f8d",
+    "results/v68_transfer/freeze.json": "4477c2608949a1de63f8c1b7caa86c248614a0fc26cb3ce7a2aed6d130aa4fb6",
+    "results/v68_transfer/manifest.json": "23543418573552ad3f887aaa507272f9bf27cd40846a5114bd5ca68bc0adc8cd",
+    "results/v68_transfer/summary.json": "842c86b36da5680f410b6b1dcd8e623a4f44ec83f58b1236839ee3d5288e9223",
+    "results/v68_transfer/transfer.jsonl.gz": "d203201aede35bbb6d1086d6c6ee5e36507db90e5d74654bc5249c647f258974",
+    "scripts/analyze_credibility_v68.py": "82d2ee52949cb4e45b0b977364d5fb5ed6acbc2f80f7668f003f0cc81c6ece2b",
+    "scripts/verify_credibility_v68.py": "68cd94b7ca63eb1e28d76216c81b1793a2aef8e6ffedce6bacf9c032b2857731",
+    "tests/test_credibility_v68.py": "65f24133775ed5b14395ffb32bccbfda27ac0a653e8d30485ef523dd198fbc55"
+  }
+}
