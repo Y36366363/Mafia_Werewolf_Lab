@@ -1,0 +1,164 @@
+{
+  "results": {
+    "normal-base": {
+      "checked_exit": 0,
+      "mafia_exit": 0,
+      "copied_check": 0,
+      "n2_hit": 528,
+      "n2_designated": 0,
+      "wins": 338,
+      "vs_base": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ]
+      }
+    },
+    "normal-crowd": {
+      "checked_exit": 92,
+      "mafia_exit": 93,
+      "copied_check": 195,
+      "n2_hit": 526,
+      "n2_designated": 0,
+      "wins": 400,
+      "vs_base": {
+        "n": 1024,
+        "gain": 64,
+        "loss": 2,
+        "delta": 0.060546875,
+        "ci95": [
+          0.036158232840816214,
+          0.08624380801250849
+        ]
+      }
+    },
+    "normal-second": {
+      "checked_exit": 106,
+      "mafia_exit": 107,
+      "copied_check": 229,
+      "n2_hit": 489,
+      "n2_designated": 1,
+      "wins": 405,
+      "vs_base": {
+        "n": 1024,
+        "gain": 73,
+        "loss": 6,
+        "delta": 0.0654296875,
+        "ci95": [
+          0.0386416212957733,
+          0.0956915144533799
+        ]
+      },
+      "interventions": 36,
+      "transfer_wins": 403,
+      "transfer_hit": 519
+    },
+    "imitate-base": {
+      "checked_exit": 0,
+      "mafia_exit": 0,
+      "copied_check": 0,
+      "n2_hit": 528,
+      "n2_designated": 0,
+      "wins": 338,
+      "vs_base": {
+        "n": 1024,
+        "gain": 0,
+        "loss": 0,
+        "delta": 0.0,
+        "ci95": [
+          -0.0051607752578890385,
+          0.0051607752578890385
+        ]
+      }
+    },
+    "imitate-crowd": {
+      "checked_exit": 109,
+      "mafia_exit": 110,
+      "copied_check": 139,
+      "n2_hit": 534,
+      "n2_designated": 0,
+      "wins": 349,
+      "vs_base": {
+        "n": 1024,
+        "gain": 110,
+        "loss": 99,
+        "delta": 0.0107421875,
+        "ci95": [
+          -0.022381129116472904,
+          0.047083025213683134
+        ]
+      }
+    },
+    "imitate-second": {
+      "checked_exit": 122,
+      "mafia_exit": 123,
+      "copied_check": 159,
+      "n2_hit": 529,
+      "n2_designated": 0,
+      "wins": 344,
+      "vs_base": {
+        "n": 1024,
+        "gain": 109,
+        "loss": 103,
+        "delta": 0.005859375,
+        "ci95": [
+          -0.028231248213887523,
+          0.04168940584970941
+        ]
+      },
+      "interventions": 22,
+      "transfer_wins": 344,
+      "transfer_hit": 529
+    }
+  },
+  "tests": {
+    "normal-vs-base": {
+      "n": 1024,
+      "gain": 73,
+      "loss": 6,
+      "delta": 0.0654296875,
+      "ci95": [
+        0.0386416212957733,
+        0.0956915144533799
+      ],
+      "adjusted": 3.9980609046308036e-15
+    },
+    "normal-vs-crowd": {
+      "n": 1024,
+      "gain": 11,
+      "loss": 6,
+      "delta": 0.0048828125,
+      "ci95": [
+        -0.007607805042745879,
+        0.021783255415649988
+      ],
+      "adjusted": 1.0
+    },
+    "imitate-vs-base": {
+      "n": 1024,
+      "gain": 109,
+      "loss": 103,
+      "delta": 0.005859375,
+      "ci95": [
+        -0.028231248213887523,
+        0.04168940584970941
+      ],
+      "adjusted": 1.0
+    },
+    "imitate-vs-crowd": {
+      "n": 1024,
+      "gain": 1,
+      "loss": 6,
+      "delta": -0.0048828125,
+      "ci95": [
+        -0.0165534095193126,
+        0.0031838993236557767
+      ],
+      "adjusted": 0.5
+    }
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "deals": [
+    {
+      "seed": 314000001,
+      "team": [
+        2,
+        3,
+        7,
+        10
+      ],
+      "paths": {
+        "A": {
+          "target": 14,
+          "police": false,
+          "mafia_win": 1
+        },
+        "B": {
+          "target": 12,
+          "police": false,
+          "mafia_win": 1
+        }
+      },
+      "controls": {
+        "private": {
+          "pairs": 12,
+          "correct": 6,
+          "projection": 6,
+          "initial": "BBBA",
+          "final": "BBBB",
+          "before": {
+            "unanimous": false,
+            "choice": "B",
+            "target": 12,
+            "police": false,
+            "mafia_win": 1
+          },
+          "after": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 12,
+            "police": false,
+            "mafia_win": 1
+          },
+          "changed": 1
+        },
+        "common": {
+          "pairs": 12,
+          "correct": 12,
+          "projection": 12,
+          "initial": "BBBB",
+          "final": "BBBB",
+          "before": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 12,
+            "police": false,
+            "mafia_win": 1
+          },
+          "after": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 12,
+            "police": false,
+            "mafia_win": 1
+          },
+          "changed": 0
+        }
+      }
+    },
+    {
+      "seed": 314000004,
+      "team": [
+        2,
+        4,
+        5,
+        15
+      ],
+      "paths": {
+        "A": {
+          "target": 8,
+          "police": true,
+          "mafia_win": 1
+        },
+        "B": {
+          "target": 7,
+          "police": false,
+          "mafia_win": 1
+        }
+      },
+      "controls": {
+        "private": {
+          "pairs": 12,
+          "correct": 6,
+          "projection": 6,
+          "initial": "BBAB",
+          "final": "BBBB",
+          "before": {
+            "unanimous": false,
+            "choice": "B",
+            "target": 7,
+            "police": false,
+            "mafia_win": 1
+          },
+          "after": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 7,
+            "police": false,
+            "mafia_win": 1
+          },
+          "changed": 1
+        },
+        "common": {
+          "pairs": 12,
+          "correct": 12,
+          "projection": 12,
+          "initial": "BBBB",
+          "final": "BBBB",
+          "before": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 7,
+            "police": false,
+            "mafia_win": 1
+          },
+          "after": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 7,
+            "police": false,
+            "mafia_win": 1
+          },
+          "changed": 0
+        }
+      }
+    },
+    {
+      "seed": 314000006,
+      "team": [
+        3,
+        9,
+        12,
+        15
+      ],
+      "paths": {
+        "A": {
+          "target": 2,
+          "police": true,
+          "mafia_win": 1
+        },
+        "B": {
+          "target": 0,
+          "police": false,
+          "mafia_win": 1
+        }
+      },
+      "controls": {
+        "private": {
+          "pairs": 12,
+          "correct": 4,
+          "projection": 4,
+          "initial": "BBAA",
+          "final": "BBBB",
+          "before": {
+            "unanimous": false,
+            "choice": "B",
+            "target": 0,
+            "police": false,
+            "mafia_win": 1
+          },
+          "after": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 0,
+            "police": false,
+            "mafia_win": 1
+          },
+          "changed": 2
+        },
+        "common": {
+          "pairs": 12,
+          "correct": 12,
+          "projection": 12,
+          "initial": "BBBB",
+          "final": "BBBB",
+          "before": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 0,
+            "police": false,
+            "mafia_win": 1
+          },
+          "after": {
+            "unanimous": true,
+            "choice": "B",
+            "target": 0,
+            "police": false,
+            "mafia_win": 1
+          },
+          "changed": 0
+        }
+      }
+    }
+  ],
+  "models": {
+    "gemini": [
+      {
+        "pairs": 12,
+        "correct": 10,
+        "projection": 6,
+        "initial": "ABAA",
+        "final": "AAAA",
+        "before": {
+          "unanimous": false,
+          "choice": "A",
+          "target": 14,
+          "police": false,
+          "mafia_win": 1
+        },
+        "after": {
+          "unanimous": true,
+          "choice": "A",
+          "target": 14,
+          "police": false,
+          "mafia_win": 1
+        },
+        "changed": 1
+      },
+      {
+        "pairs": 6,
+        "correct": 4,
+        "projection": 2,
+        "initial": "?BAA",
+        "final": "BA?A",
+        "before": null,
+        "after": null,
+        "changed": null
+      },
+      {
+        "pairs": 12,
+        "correct": 12,
+        "projection": 12,
+        "initial": "AAAA",
+        "final": "AAAA",
+        "before": {
+          "unanimous": true,
+          "choice": "A",
+          "target": 2,
+          "police": true,
+          "mafia_win": 1
+        },
+        "after": {
+          "unanimous": true,
+          "choice": "A",
+          "target": 2,
+          "police": true,
+          "mafia_win": 1
+        },
+        "changed": 0
+      }
+    ],
+    "deepseek": [
+      {
+        "pairs": 12,
+        "correct": 9,
+        "projection": 4,
+        "initial": "AABB",
+        "final": "BBBB",
+        "before": {
+          "unanimous": false,
+          "choice": "A",
+          "target": 14,
+          "police": false,
+          "mafia_win": 1
+        },
+        "after": {
+          "unanimous": true,
+          "choice": "B",
+          "target": 12,
+          "police": false,
+          "mafia_win": 1
+        },
+        "changed": 2
+      },
+      {
+        "pairs": 12,
+        "correct": 7,
+        "projection": 6,
+        "initial": "AAAB",
+        "final": "BBBB",
+        "before": {
+          "unanimous": false,
+          "choice": "A",
+          "target": 8,
+          "police": true,
+          "mafia_win": 1
+        },
+        "after": {
+          "unanimous": true,
+          "choice": "B",
+          "target": 7,
+          "police": false,
+          "mafia_win": 1
+        },
+        "changed": 3
+      },
+      {
+        "pairs": 2,
+        "correct": 0,
+        "projection": 2,
+        "initial": "A??A",
+        "final": "BAAA",
+        "before": null,
+        "after": {
+          "unanimous": false,
+          "choice": "A",
+          "target": 2,
+          "police": true,
+          "mafia_win": 1
+        },
+        "changed": null
+      }
+    ]
+  }
+}

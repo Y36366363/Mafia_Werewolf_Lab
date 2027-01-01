@@ -1,0 +1,13 @@
+{
+  "parent":"51f42dbd22d68c0326c58cdd36b0cf83b01a417c",
+  "smoke":310000000,
+  "train":[311000000,1024],
+  "validation":[312000000,512],
+  "test":[313000000,2048],
+  "noise":10,
+  "variants":["full","quarter","half","support","reach","hit","private"],
+  "keep":{"full":0,"quarter":0.25,"half":0.5,"private":1},
+  "hunters":["trail","joint","chase","old","fit"],
+  "tree":{"max_depth":6,"min_samples_leaf":40,"random_state":67},
+  "primary":["quarter","half","support","reach","hit","private"]
+}

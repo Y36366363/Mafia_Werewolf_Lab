@@ -1,0 +1,63 @@
+{
+  "wins": {
+    "full": {
+      "trail": 113,
+      "joint": 115,
+      "chase": 132,
+      "old": 93,
+      "fit": 93
+    },
+    "quarter": {
+      "trail": 85,
+      "joint": 86,
+      "chase": 132,
+      "old": 87,
+      "fit": 65
+    },
+    "half": {
+      "trail": 57,
+      "joint": 55,
+      "chase": 132,
+      "old": 79,
+      "fit": 43
+    },
+    "support": {
+      "trail": 113,
+      "joint": 115,
+      "chase": 132,
+      "old": 94,
+      "fit": 98
+    },
+    "reach": {
+      "trail": 57,
+      "joint": 62,
+      "chase": 132,
+      "old": 63,
+      "fit": 47
+    },
+    "hit": {
+      "trail": 54,
+      "joint": 58,
+      "chase": 132,
+      "old": 43,
+      "fit": 48
+    },
+    "private": {
+      "trail": 40,
+      "joint": 25,
+      "chase": 130,
+      "old": 38,
+      "fit": 11
+    }
+  },
+  "replies": {
+    "full": "old",
+    "quarter": "fit",
+    "half": "fit",
+    "support": "old",
+    "reach": "fit",
+    "hit": "old",
+    "private": "fit"
+  },
+  "chosen": "support"
+}

@@ -1,0 +1,56 @@
+{
+  "quarter": {
+    "deals": 271,
+    "eligible": 395,
+    "before": 32,
+    "after": 239,
+    "up": 395,
+    "down": 0,
+    "shift": 170.15911179067416
+  },
+  "half": {
+    "deals": 395,
+    "eligible": 766,
+    "before": 65,
+    "after": 341,
+    "up": 766,
+    "down": 0,
+    "shift": 473.76774524799515
+  },
+  "support": {
+    "deals": 72,
+    "eligible": 35,
+    "before": 1,
+    "after": 0,
+    "up": 35,
+    "down": 0,
+    "shift": 8.03869721136913
+  },
+  "reach": {
+    "deals": 382,
+    "eligible": 1020,
+    "before": 61,
+    "after": 374,
+    "up": 1020,
+    "down": 0,
+    "shift": 859.7713936774645
+  },
+  "hit": {
+    "deals": 441,
+    "eligible": 1536,
+    "before": 163,
+    "after": 375,
+    "up": 1536,
+    "down": 0,
+    "shift": 1071.6049431855433
+  },
+  "private": {
+    "deals": 441,
+    "eligible": 1536,
+    "before": 134,
+    "after": 375,
+    "up": 1536,
+    "down": 0,
+    "shift": 1515.6024396315652
+  }
+}

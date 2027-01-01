@@ -1,0 +1,5 @@
+# v67 second-vote follow-up
+
+After observing the coalition study, repeat its exact opening filter, learner and imitation control on disjoint 317000000 (512 eligible training deals) and 318000000 (1,024 eligible test deals). Compare base and crowd with second. Second uses crowd except that an officer adds the second vote for the checked mafia if one non-officer has already voted for it, no alternative has already reached two, and there is a unique conflicting public accusation in regular speech. No inference that any non-officer is civilian is needed. At most one voluntary intervention. Keep ordinary masking and the inherited team protection otherwise.
+
+Fit distinct trees under each condition. In addition, replay second under the corresponding crowd tree to separate action changes from retraining. Test second versus crowd and second versus base against each mafia behavior with matched trees. Bonferroni over four paired exact tests. Report voluntary changes, any checked exits, second night police and intervening-officer kills and terminal outcomes. Conditional deals only.

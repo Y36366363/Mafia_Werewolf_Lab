@@ -1,0 +1,39 @@
+{
+  "main_paths": 231,
+  "coalition_paths": 32,
+  "second_paths": 28,
+  "live_requests": 0,
+  "recorded": {
+    "gemini-initial-valid": 11,
+    "gemini-revision-valid": 11,
+    "gemini-initial-ProxyError": 1,
+    "gemini-revision-ProxyError": 1,
+    "deepseek-initial-valid": 10,
+    "deepseek-revision-valid": 12,
+    "deepseek-initial-SSLError": 1,
+    "deepseek-initial-ProxyError": 1
+  },
+  "checksums": {
+    "scripts/analyze_partial_v67.py": "30323c493799d63204771a0a19dc6e3b0484f1383410db9e56f21df8b9c93821",
+    "scripts/exposure_v67.py": "3e3bc3056aa8f2f8799bdce8c5af43a7b3872be537d8389e4dc9c227e3fc090f",
+    "scripts/verify_partial_v67.py": "43d84080d82ce82a540c7a4c222d56626f7eacdc757caca7c942514ab11cd1ca",
+    "results/v67/exposure.json": "6aebcf669a9660ddcd2dc332cba29378480428c245319e55c506b777f658844d",
+    "results/v67/freeze.json": "37af878c33760a337dcbdf5ea94cb03cbbc22102127cb4ae6fa95029aef10bc8",
+    "results/v67/manifest.json": "4eabf4431cdc0bd8d10016424748ec13a765f076928bb89efb352566dcef539a",
+    "results/v67/selection.json": "0391335d66a3b33366a62772db8fa5acfb8d3964ad01cba591568bc1839bf20e",
+    "results/v67/summary.json": "f610abd61e7e75791f2faf8af64d970dbf834508b56bcdc2718636ae2e0ae9f6",
+    "results/v67/trees.json": "6c85f85bffb5e4af54d799867a7d4a613dafdbcf2c08629074c26904cf0a1857",
+    "results/v67_coalition/freeze.json": "1a0915584bf09376ac147cd5e500f0f28c36da1ebc17cc0d3a5868d420254eb3",
+    "results/v67_coalition/manifest.json": "ab650704351dd195aa4614ec6d457935fd4cbc245b814a466a6db50c6938f16e",
+    "results/v67_coalition/summary.json": "5f6240877802840eb28fc87ea3bdb3c467b7fbc45c94db4c13cf3f636a027ec7",
+    "results/v67_coalition/trees.json": "6c48ab7d6e81e8f59f2d21f00c4fe5448a0f250267cdf6a26e00485c4d4c33aa",
+    "results/v67_peers/calls.jsonl": "4b3b71e58ee462ab0e67a58f2e2ee5f083d822b5cf28c28ecdbbe0848141ab93",
+    "results/v67_peers/freeze.json": "7713e3eee66b8dc56139da47de9ed9f9d16546f1de5c633e408bb1c13f71d2ad",
+    "results/v67_peers/summary.json": "a60a200a0cd2a8e542b49a05b6ecb04e70d27c120b423ec956649111ce8fbe8f",
+    "results/v67_second/freeze.json": "63add06280052a6b410489326632bb73c4b2a7119b3b8b26f8ac790a2be28ce5",
+    "results/v67_second/manifest.json": "d54ac7ef7c6b6f9d8fb2144ac38231681b59776b47a29e85ca8a01c14dcdbcf7",
+    "results/v67_second/summary.json": "439d0642781a2b6fb55f2bcdbc8013a302135e42c1170b3fee91237662fb8ea2",
+    "results/v67_second/trees.json": "e11d1604683c0b8a94636bad3162e5806665fb577caee5c8bf0a9ea4cc75dd1f",
+    "tests/test_partial_v67.py": "24bb93a8be526b004c22fc161d561172c8d55a8e2854a98c8bdd7505e202f06d"
+  }
+}
