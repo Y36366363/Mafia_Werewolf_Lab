@@ -1,0 +1,2091 @@
+{
+  "test": {
+    "uncertainty": {
+      "both": {
+        "delta": 0.0006075733962441898,
+        "se": 0.00011729620266119204,
+        "ci95": [
+          0.00037767283902825346,
+          0.0008374739534601262
+        ]
+      },
+      "police": {
+        "delta": 0.0008953132695630966,
+        "se": 0.00011147090300361711,
+        "ci95": [
+          0.000676830299676007,
+          0.001113796239450186
+        ]
+      },
+      "mafia": {
+        "delta": -0.0002843251103673751,
+        "se": 3.618956777698472e-05,
+        "ci95": [
+          -0.00035525666321026516,
+          -0.00021339355752448506
+        ]
+      }
+    },
+    "traces": {
+      "safe": {
+        "joint": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 997,
+              "hits": 218,
+              "self_hit": 255,
+              "other_hit": -37,
+              "win": -48,
+              "new_hit": 224,
+              "lost_hit": 6,
+              "new_win": 28,
+              "lost_win": 76
+            },
+            "different": {
+              "n": 52,
+              "hits": -3,
+              "self_hit": 2,
+              "other_hit": -5,
+              "win": -13,
+              "new_hit": 0,
+              "lost_hit": 3,
+              "new_win": 0,
+              "lost_win": 13
+            },
+            "outside": {
+              "n": 944,
+              "hits": 210,
+              "self_hit": 244,
+              "other_hit": -34,
+              "win": -47,
+              "new_hit": 215,
+              "lost_hit": 5,
+              "new_win": 27,
+              "lost_win": 74
+            },
+            "off_center": {
+              "n": 128,
+              "hits": -3,
+              "self_hit": -31,
+              "other_hit": 28,
+              "win": -2,
+              "new_hit": 0,
+              "lost_hit": 3,
+              "new_win": 4,
+              "lost_win": 6
+            },
+            "same": {
+              "n": 945,
+              "hits": 221,
+              "self_hit": 253,
+              "other_hit": -32,
+              "win": -35,
+              "new_hit": 224,
+              "lost_hit": 3,
+              "new_win": 28,
+              "lost_win": 63
+            },
+            "was_center": {
+              "n": 869,
+              "hits": 221,
+              "self_hit": 286,
+              "other_hit": -65,
+              "win": -46,
+              "new_hit": 224,
+              "lost_hit": 3,
+              "new_win": 24,
+              "lost_win": 70
+            },
+            "ally": {
+              "n": 53,
+              "hits": 8,
+              "self_hit": 11,
+              "other_hit": -3,
+              "win": -1,
+              "new_hit": 9,
+              "lost_hit": 1,
+              "new_win": 1,
+              "lost_win": 2
+            }
+          }
+        },
+        "prefix": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 997,
+              "hits": 218,
+              "self_hit": 258,
+              "other_hit": -40,
+              "win": -48,
+              "new_hit": 224,
+              "lost_hit": 6,
+              "new_win": 28,
+              "lost_win": 76
+            },
+            "different": {
+              "n": 52,
+              "hits": -3,
+              "self_hit": 2,
+              "other_hit": -5,
+              "win": -13,
+              "new_hit": 1,
+              "lost_hit": 4,
+              "new_win": 0,
+              "lost_win": 13
+            },
+            "outside": {
+              "n": 944,
+              "hits": 210,
+              "self_hit": 247,
+              "other_hit": -37,
+              "win": -47,
+              "new_hit": 215,
+              "lost_hit": 5,
+              "new_win": 27,
+              "lost_win": 74
+            },
+            "off_center": {
+              "n": 128,
+              "hits": -3,
+              "self_hit": -31,
+              "other_hit": 28,
+              "win": -2,
+              "new_hit": 0,
+              "lost_hit": 3,
+              "new_win": 4,
+              "lost_win": 6
+            },
+            "same": {
+              "n": 945,
+              "hits": 221,
+              "self_hit": 256,
+              "other_hit": -35,
+              "win": -35,
+              "new_hit": 223,
+              "lost_hit": 2,
+              "new_win": 28,
+              "lost_win": 63
+            },
+            "was_center": {
+              "n": 869,
+              "hits": 221,
+              "self_hit": 289,
+              "other_hit": -68,
+              "win": -46,
+              "new_hit": 224,
+              "lost_hit": 3,
+              "new_win": 24,
+              "lost_win": 70
+            },
+            "ally": {
+              "n": 53,
+              "hits": 8,
+              "self_hit": 11,
+              "other_hit": -3,
+              "win": -1,
+              "new_hit": 9,
+              "lost_hit": 1,
+              "new_win": 1,
+              "lost_win": 2
+            }
+          }
+        },
+        "trail": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 997,
+              "hits": 56,
+              "self_hit": 66,
+              "other_hit": -10,
+              "win": -49,
+              "new_hit": 82,
+              "lost_hit": 26,
+              "new_win": 19,
+              "lost_win": 68
+            },
+            "different": {
+              "n": 52,
+              "hits": -13,
+              "self_hit": -2,
+              "other_hit": -11,
+              "win": -13,
+              "new_hit": 0,
+              "lost_hit": 13,
+              "new_win": 0,
+              "lost_win": 13
+            },
+            "outside": {
+              "n": 944,
+              "hits": 53,
+              "self_hit": 64,
+              "other_hit": -11,
+              "win": -48,
+              "new_hit": 78,
+              "lost_hit": 25,
+              "new_win": 18,
+              "lost_win": 66
+            },
+            "off_center": {
+              "n": 128,
+              "hits": -7,
+              "self_hit": -31,
+              "other_hit": 24,
+              "win": -3,
+              "new_hit": 0,
+              "lost_hit": 7,
+              "new_win": 4,
+              "lost_win": 7
+            },
+            "same": {
+              "n": 945,
+              "hits": 69,
+              "self_hit": 68,
+              "other_hit": 1,
+              "win": -36,
+              "new_hit": 82,
+              "lost_hit": 13,
+              "new_win": 19,
+              "lost_win": 55
+            },
+            "was_center": {
+              "n": 869,
+              "hits": 63,
+              "self_hit": 97,
+              "other_hit": -34,
+              "win": -46,
+              "new_hit": 82,
+              "lost_hit": 19,
+              "new_win": 15,
+              "lost_win": 61
+            },
+            "ally": {
+              "n": 53,
+              "hits": 3,
+              "self_hit": 2,
+              "other_hit": 1,
+              "win": -1,
+              "new_hit": 4,
+              "lost_hit": 1,
+              "new_win": 1,
+              "lost_win": 2
+            }
+          }
+        }
+      },
+      "lock": {
+        "joint": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 249,
+              "hits": 67,
+              "self_hit": 92,
+              "other_hit": -25,
+              "win": -10,
+              "new_hit": 68,
+              "lost_hit": 1,
+              "new_win": 12,
+              "lost_win": 22
+            },
+            "same": {
+              "n": 249,
+              "hits": 67,
+              "self_hit": 92,
+              "other_hit": -25,
+              "win": -10,
+              "new_hit": 68,
+              "lost_hit": 1,
+              "new_win": 12,
+              "lost_win": 22
+            },
+            "outside": {
+              "n": 197,
+              "hits": 58,
+              "self_hit": 79,
+              "other_hit": -21,
+              "win": -9,
+              "new_hit": 58,
+              "lost_hit": 0,
+              "new_win": 10,
+              "lost_win": 19
+            },
+            "was_center": {
+              "n": 248,
+              "hits": 68,
+              "self_hit": 93,
+              "other_hit": -25,
+              "win": -10,
+              "new_hit": 68,
+              "lost_hit": 0,
+              "new_win": 12,
+              "lost_win": 22
+            },
+            "ally": {
+              "n": 52,
+              "hits": 9,
+              "self_hit": 13,
+              "other_hit": -4,
+              "win": -1,
+              "new_hit": 10,
+              "lost_hit": 1,
+              "new_win": 2,
+              "lost_win": 3
+            },
+            "off_center": {
+              "n": 1,
+              "hits": -1,
+              "self_hit": -1,
+              "other_hit": 0,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 1,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        },
+        "prefix": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 249,
+              "hits": 67,
+              "self_hit": 92,
+              "other_hit": -25,
+              "win": -10,
+              "new_hit": 68,
+              "lost_hit": 1,
+              "new_win": 12,
+              "lost_win": 22
+            },
+            "same": {
+              "n": 249,
+              "hits": 67,
+              "self_hit": 92,
+              "other_hit": -25,
+              "win": -10,
+              "new_hit": 68,
+              "lost_hit": 1,
+              "new_win": 12,
+              "lost_win": 22
+            },
+            "outside": {
+              "n": 197,
+              "hits": 58,
+              "self_hit": 79,
+              "other_hit": -21,
+              "win": -9,
+              "new_hit": 58,
+              "lost_hit": 0,
+              "new_win": 10,
+              "lost_win": 19
+            },
+            "was_center": {
+              "n": 248,
+              "hits": 68,
+              "self_hit": 93,
+              "other_hit": -25,
+              "win": -10,
+              "new_hit": 68,
+              "lost_hit": 0,
+              "new_win": 12,
+              "lost_win": 22
+            },
+            "ally": {
+              "n": 52,
+              "hits": 9,
+              "self_hit": 13,
+              "other_hit": -4,
+              "win": -1,
+              "new_hit": 10,
+              "lost_hit": 1,
+              "new_win": 2,
+              "lost_win": 3
+            },
+            "off_center": {
+              "n": 1,
+              "hits": -1,
+              "self_hit": -1,
+              "other_hit": 0,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 1,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        },
+        "trail": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 249,
+              "hits": 23,
+              "self_hit": 33,
+              "other_hit": -10,
+              "win": -14,
+              "new_hit": 23,
+              "lost_hit": 0,
+              "new_win": 3,
+              "lost_win": 17
+            },
+            "same": {
+              "n": 249,
+              "hits": 23,
+              "self_hit": 33,
+              "other_hit": -10,
+              "win": -14,
+              "new_hit": 23,
+              "lost_hit": 0,
+              "new_win": 3,
+              "lost_win": 17
+            },
+            "outside": {
+              "n": 197,
+              "hits": 22,
+              "self_hit": 33,
+              "other_hit": -11,
+              "win": -11,
+              "new_hit": 22,
+              "lost_hit": 0,
+              "new_win": 3,
+              "lost_win": 14
+            },
+            "was_center": {
+              "n": 248,
+              "hits": 23,
+              "self_hit": 34,
+              "other_hit": -11,
+              "win": -13,
+              "new_hit": 23,
+              "lost_hit": 0,
+              "new_win": 3,
+              "lost_win": 16
+            },
+            "ally": {
+              "n": 52,
+              "hits": 1,
+              "self_hit": 0,
+              "other_hit": 1,
+              "win": -3,
+              "new_hit": 1,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 3
+            },
+            "off_center": {
+              "n": 1,
+              "hits": 0,
+              "self_hit": -1,
+              "other_hit": 1,
+              "win": -1,
+              "new_hit": 0,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 1
+            }
+          }
+        }
+      },
+      "conditional": {
+        "joint": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 1689,
+              "hits": 128,
+              "self_hit": 342,
+              "other_hit": -214,
+              "win": -103,
+              "new_hit": 224,
+              "lost_hit": 96,
+              "new_win": 44,
+              "lost_win": 147
+            },
+            "different": {
+              "n": 377,
+              "hits": -52,
+              "self_hit": 139,
+              "other_hit": -191,
+              "win": -76,
+              "new_hit": 2,
+              "lost_hit": 54,
+              "new_win": 12,
+              "lost_win": 88
+            },
+            "outside": {
+              "n": 1640,
+              "hits": 120,
+              "self_hit": 331,
+              "other_hit": -211,
+              "win": -103,
+              "new_hit": 215,
+              "lost_hit": 95,
+              "new_win": 42,
+              "lost_win": 145
+            },
+            "off_center": {
+              "n": 875,
+              "hits": -93,
+              "self_hit": 63,
+              "other_hit": -156,
+              "win": -58,
+              "new_hit": 1,
+              "lost_hit": 94,
+              "new_win": 23,
+              "lost_win": 81
+            },
+            "same": {
+              "n": 1312,
+              "hits": 180,
+              "self_hit": 203,
+              "other_hit": -23,
+              "win": -27,
+              "new_hit": 222,
+              "lost_hit": 42,
+              "new_win": 32,
+              "lost_win": 59
+            },
+            "was_center": {
+              "n": 814,
+              "hits": 221,
+              "self_hit": 279,
+              "other_hit": -58,
+              "win": -45,
+              "new_hit": 223,
+              "lost_hit": 2,
+              "new_win": 21,
+              "lost_win": 66
+            },
+            "ally": {
+              "n": 49,
+              "hits": 8,
+              "self_hit": 11,
+              "other_hit": -3,
+              "win": 0,
+              "new_hit": 9,
+              "lost_hit": 1,
+              "new_win": 2,
+              "lost_win": 2
+            }
+          }
+        },
+        "prefix": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 1689,
+              "hits": 127,
+              "self_hit": 361,
+              "other_hit": -234,
+              "win": -106,
+              "new_hit": 222,
+              "lost_hit": 95,
+              "new_win": 44,
+              "lost_win": 150
+            },
+            "different": {
+              "n": 377,
+              "hits": -51,
+              "self_hit": 153,
+              "other_hit": -204,
+              "win": -76,
+              "new_hit": 2,
+              "lost_hit": 53,
+              "new_win": 12,
+              "lost_win": 88
+            },
+            "outside": {
+              "n": 1640,
+              "hits": 119,
+              "self_hit": 350,
+              "other_hit": -231,
+              "win": -106,
+              "new_hit": 213,
+              "lost_hit": 94,
+              "new_win": 42,
+              "lost_win": 148
+            },
+            "off_center": {
+              "n": 875,
+              "hits": -89,
+              "self_hit": 78,
+              "other_hit": -167,
+              "win": -58,
+              "new_hit": 1,
+              "lost_hit": 90,
+              "new_win": 23,
+              "lost_win": 81
+            },
+            "same": {
+              "n": 1312,
+              "hits": 178,
+              "self_hit": 208,
+              "other_hit": -30,
+              "win": -30,
+              "new_hit": 220,
+              "lost_hit": 42,
+              "new_win": 32,
+              "lost_win": 62
+            },
+            "was_center": {
+              "n": 814,
+              "hits": 216,
+              "self_hit": 283,
+              "other_hit": -67,
+              "win": -48,
+              "new_hit": 221,
+              "lost_hit": 5,
+              "new_win": 21,
+              "lost_win": 69
+            },
+            "ally": {
+              "n": 49,
+              "hits": 8,
+              "self_hit": 11,
+              "other_hit": -3,
+              "win": 0,
+              "new_hit": 9,
+              "lost_hit": 1,
+              "new_win": 2,
+              "lost_win": 2
+            }
+          }
+        },
+        "trail": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 1689,
+              "hits": -163,
+              "self_hit": 28,
+              "other_hit": -191,
+              "win": -103,
+              "new_hit": 79,
+              "lost_hit": 242,
+              "new_win": 40,
+              "lost_win": 143
+            },
+            "different": {
+              "n": 377,
+              "hits": -132,
+              "self_hit": 56,
+              "other_hit": -188,
+              "win": -76,
+              "new_hit": 2,
+              "lost_hit": 134,
+              "new_win": 12,
+              "lost_win": 88
+            },
+            "outside": {
+              "n": 1640,
+              "hits": -162,
+              "self_hit": 30,
+              "other_hit": -192,
+              "win": -102,
+              "new_hit": 78,
+              "lost_hit": 240,
+              "new_win": 39,
+              "lost_win": 141
+            },
+            "off_center": {
+              "n": 875,
+              "hits": -215,
+              "self_hit": -61,
+              "other_hit": -154,
+              "win": -59,
+              "new_hit": 2,
+              "lost_hit": 217,
+              "new_win": 23,
+              "lost_win": 82
+            },
+            "same": {
+              "n": 1312,
+              "hits": -31,
+              "self_hit": -28,
+              "other_hit": -3,
+              "win": -27,
+              "new_hit": 77,
+              "lost_hit": 108,
+              "new_win": 28,
+              "lost_win": 55
+            },
+            "was_center": {
+              "n": 814,
+              "hits": 52,
+              "self_hit": 89,
+              "other_hit": -37,
+              "win": -44,
+              "new_hit": 77,
+              "lost_hit": 25,
+              "new_win": 17,
+              "lost_win": 61
+            },
+            "ally": {
+              "n": 49,
+              "hits": -1,
+              "self_hit": -2,
+              "other_hit": 1,
+              "win": -1,
+              "new_hit": 1,
+              "lost_hit": 2,
+              "new_win": 1,
+              "lost_win": 2
+            }
+          }
+        }
+      },
+      "copy": {
+        "joint": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 1823,
+              "hits": -323,
+              "self_hit": 5,
+              "other_hit": -328,
+              "win": -137,
+              "new_hit": 243,
+              "lost_hit": 566,
+              "new_win": 40,
+              "lost_win": 177
+            },
+            "different": {
+              "n": 419,
+              "hits": -268,
+              "self_hit": 16,
+              "other_hit": -284,
+              "win": -108,
+              "new_hit": 0,
+              "lost_hit": 268,
+              "new_win": 0,
+              "lost_win": 108
+            },
+            "outside": {
+              "n": 710,
+              "hits": 197,
+              "self_hit": 255,
+              "other_hit": -58,
+              "win": -38,
+              "new_hit": 202,
+              "lost_hit": 5,
+              "new_win": 23,
+              "lost_win": 61
+            },
+            "off_center": {
+              "n": 900,
+              "hits": -561,
+              "self_hit": -307,
+              "other_hit": -254,
+              "win": -86,
+              "new_hit": 0,
+              "lost_hit": 561,
+              "new_win": 15,
+              "lost_win": 101
+            },
+            "same": {
+              "n": 1404,
+              "hits": -55,
+              "self_hit": -11,
+              "other_hit": -44,
+              "win": -29,
+              "new_hit": 243,
+              "lost_hit": 298,
+              "new_win": 40,
+              "lost_win": 69
+            },
+            "was_center": {
+              "n": 923,
+              "hits": 238,
+              "self_hit": 312,
+              "other_hit": -74,
+              "win": -51,
+              "new_hit": 243,
+              "lost_hit": 5,
+              "new_win": 25,
+              "lost_win": 76
+            },
+            "ally": {
+              "n": 1113,
+              "hits": -520,
+              "self_hit": -250,
+              "other_hit": -270,
+              "win": -99,
+              "new_hit": 41,
+              "lost_hit": 561,
+              "new_win": 17,
+              "lost_win": 116
+            }
+          }
+        },
+        "prefix": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 1823,
+              "hits": -326,
+              "self_hit": 14,
+              "other_hit": -340,
+              "win": -137,
+              "new_hit": 242,
+              "lost_hit": 568,
+              "new_win": 40,
+              "lost_win": 177
+            },
+            "different": {
+              "n": 419,
+              "hits": -270,
+              "self_hit": 22,
+              "other_hit": -292,
+              "win": -108,
+              "new_hit": 1,
+              "lost_hit": 271,
+              "new_win": 0,
+              "lost_win": 108
+            },
+            "outside": {
+              "n": 710,
+              "hits": 197,
+              "self_hit": 259,
+              "other_hit": -62,
+              "win": -38,
+              "new_hit": 202,
+              "lost_hit": 5,
+              "new_win": 23,
+              "lost_win": 61
+            },
+            "off_center": {
+              "n": 900,
+              "hits": -561,
+              "self_hit": -302,
+              "other_hit": -259,
+              "win": -86,
+              "new_hit": 0,
+              "lost_hit": 561,
+              "new_win": 15,
+              "lost_win": 101
+            },
+            "same": {
+              "n": 1404,
+              "hits": -56,
+              "self_hit": -8,
+              "other_hit": -48,
+              "win": -29,
+              "new_hit": 241,
+              "lost_hit": 297,
+              "new_win": 40,
+              "lost_win": 69
+            },
+            "was_center": {
+              "n": 923,
+              "hits": 235,
+              "self_hit": 316,
+              "other_hit": -81,
+              "win": -51,
+              "new_hit": 242,
+              "lost_hit": 7,
+              "new_win": 25,
+              "lost_win": 76
+            },
+            "ally": {
+              "n": 1113,
+              "hits": -523,
+              "self_hit": -245,
+              "other_hit": -278,
+              "win": -99,
+              "new_hit": 40,
+              "lost_hit": 563,
+              "new_win": 17,
+              "lost_win": 116
+            }
+          }
+        },
+        "trail": {
+          "example": {
+            "seed": 347000002,
+            "voter": 0,
+            "old": 3,
+            "center": 3,
+            "new": 4,
+            "knife_before": 6,
+            "exile": 3
+          },
+          "totals": {
+            "all": {
+              "n": 1823,
+              "hits": -453,
+              "self_hit": -160,
+              "other_hit": -293,
+              "win": -138,
+              "new_hit": 82,
+              "lost_hit": 535,
+              "new_win": 32,
+              "lost_win": 170
+            },
+            "different": {
+              "n": 419,
+              "hits": -260,
+              "self_hit": 18,
+              "other_hit": -278,
+              "win": -108,
+              "new_hit": 0,
+              "lost_hit": 260,
+              "new_win": 0,
+              "lost_win": 108
+            },
+            "outside": {
+              "n": 710,
+              "hits": 60,
+              "self_hit": 86,
+              "other_hit": -26,
+              "win": -38,
+              "new_hit": 76,
+              "lost_hit": 16,
+              "new_win": 15,
+              "lost_win": 53
+            },
+            "off_center": {
+              "n": 900,
+              "hits": -511,
+              "self_hit": -253,
+              "other_hit": -258,
+              "win": -87,
+              "new_hit": 0,
+              "lost_hit": 511,
+              "new_win": 15,
+              "lost_win": 102
+            },
+            "same": {
+              "n": 1404,
+              "hits": -193,
+              "self_hit": -178,
+              "other_hit": -15,
+              "win": -30,
+              "new_hit": 82,
+              "lost_hit": 275,
+              "new_win": 32,
+              "lost_win": 62
+            },
+            "was_center": {
+              "n": 923,
+              "hits": 58,
+              "self_hit": 93,
+              "other_hit": -35,
+              "win": -51,
+              "new_hit": 82,
+              "lost_hit": 24,
+              "new_win": 17,
+              "lost_win": 68
+            },
+            "ally": {
+              "n": 1113,
+              "hits": -513,
+              "self_hit": -246,
+              "other_hit": -267,
+              "win": -100,
+              "new_hit": 6,
+              "lost_hit": 519,
+              "new_win": 17,
+              "lost_win": 117
+            }
+          }
+        }
+      }
+    }
+  },
+  "stress": {
+    "uncertainty": {
+      "both": {
+        "delta": 0.00016744325327495505,
+        "se": 6.0231538285348776e-05,
+        "ci95": [
+          4.938943823567145e-05,
+          0.00028549706831423866
+        ]
+      },
+      "police": {
+        "delta": 0.0001817966826936992,
+        "se": 3.863379692429328e-05,
+        "ci95": [
+          0.00010607444072208437,
+          0.000257518924665314
+        ]
+      },
+      "mafia": {
+        "delta": -1.1393138583825838e-05,
+        "se": 4.8915539944093405e-05,
+        "ci95": [
+          -0.00010726759687424892,
+          8.448131970659723e-05
+        ]
+      }
+    },
+    "traces": {
+      "safe": {
+        "joint": {
+          "example": {
+            "seed": 348000360,
+            "voter": 15,
+            "old": 6,
+            "center": 6,
+            "new": 14,
+            "knife_before": 5,
+            "exile": 6
+          },
+          "totals": {
+            "all": {
+              "n": 704,
+              "hits": 220,
+              "self_hit": 238,
+              "other_hit": -18,
+              "win": -11,
+              "new_hit": 236,
+              "lost_hit": 16,
+              "new_win": 3,
+              "lost_win": 14
+            },
+            "same": {
+              "n": 677,
+              "hits": 220,
+              "self_hit": 244,
+              "other_hit": -24,
+              "win": -11,
+              "new_hit": 234,
+              "lost_hit": 14,
+              "new_win": 1,
+              "lost_win": 12
+            },
+            "outside": {
+              "n": 673,
+              "hits": 209,
+              "self_hit": 224,
+              "other_hit": -15,
+              "win": -10,
+              "new_hit": 225,
+              "lost_hit": 16,
+              "new_win": 3,
+              "lost_win": 13
+            },
+            "was_center": {
+              "n": 644,
+              "hits": 228,
+              "self_hit": 269,
+              "other_hit": -41,
+              "win": -11,
+              "new_hit": 236,
+              "lost_hit": 8,
+              "new_win": 3,
+              "lost_win": 14
+            },
+            "off_center": {
+              "n": 60,
+              "hits": -8,
+              "self_hit": -31,
+              "other_hit": 23,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 8,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "different": {
+              "n": 27,
+              "hits": 0,
+              "self_hit": -6,
+              "other_hit": 6,
+              "win": 0,
+              "new_hit": 2,
+              "lost_hit": 2,
+              "new_win": 2,
+              "lost_win": 2
+            },
+            "ally": {
+              "n": 31,
+              "hits": 11,
+              "self_hit": 14,
+              "other_hit": -3,
+              "win": -1,
+              "new_hit": 11,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 1
+            }
+          }
+        },
+        "prefix": {
+          "example": {
+            "seed": 348000360,
+            "voter": 15,
+            "old": 6,
+            "center": 6,
+            "new": 14,
+            "knife_before": 10,
+            "exile": 6
+          },
+          "totals": {
+            "all": {
+              "n": 704,
+              "hits": 236,
+              "self_hit": 260,
+              "other_hit": -24,
+              "win": -14,
+              "new_hit": 244,
+              "lost_hit": 8,
+              "new_win": 1,
+              "lost_win": 15
+            },
+            "same": {
+              "n": 677,
+              "hits": 230,
+              "self_hit": 259,
+              "other_hit": -29,
+              "win": -14,
+              "new_hit": 237,
+              "lost_hit": 7,
+              "new_win": 0,
+              "lost_win": 14
+            },
+            "outside": {
+              "n": 673,
+              "hits": 225,
+              "self_hit": 246,
+              "other_hit": -21,
+              "win": -14,
+              "new_hit": 233,
+              "lost_hit": 8,
+              "new_win": 1,
+              "lost_win": 15
+            },
+            "was_center": {
+              "n": 644,
+              "hits": 244,
+              "self_hit": 291,
+              "other_hit": -47,
+              "win": -14,
+              "new_hit": 244,
+              "lost_hit": 0,
+              "new_win": 1,
+              "lost_win": 15
+            },
+            "off_center": {
+              "n": 60,
+              "hits": -8,
+              "self_hit": -31,
+              "other_hit": 23,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 8,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "different": {
+              "n": 27,
+              "hits": 6,
+              "self_hit": 1,
+              "other_hit": 5,
+              "win": 0,
+              "new_hit": 7,
+              "lost_hit": 1,
+              "new_win": 1,
+              "lost_win": 1
+            },
+            "ally": {
+              "n": 31,
+              "hits": 11,
+              "self_hit": 14,
+              "other_hit": -3,
+              "win": 0,
+              "new_hit": 11,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        },
+        "trail": {
+          "example": null,
+          "totals": {
+            "all": {
+              "n": 704,
+              "hits": 61,
+              "self_hit": 55,
+              "other_hit": 6,
+              "win": 10,
+              "new_hit": 81,
+              "lost_hit": 20,
+              "new_win": 12,
+              "lost_win": 2
+            },
+            "same": {
+              "n": 677,
+              "hits": 62,
+              "self_hit": 59,
+              "other_hit": 3,
+              "win": 8,
+              "new_hit": 81,
+              "lost_hit": 19,
+              "new_win": 9,
+              "lost_win": 1
+            },
+            "outside": {
+              "n": 673,
+              "hits": 61,
+              "self_hit": 55,
+              "other_hit": 6,
+              "win": 10,
+              "new_hit": 81,
+              "lost_hit": 20,
+              "new_win": 12,
+              "lost_win": 2
+            },
+            "was_center": {
+              "n": 644,
+              "hits": 67,
+              "self_hit": 79,
+              "other_hit": -12,
+              "win": 10,
+              "new_hit": 81,
+              "lost_hit": 14,
+              "new_win": 12,
+              "lost_win": 2
+            },
+            "off_center": {
+              "n": 60,
+              "hits": -6,
+              "self_hit": -24,
+              "other_hit": 18,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 6,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "different": {
+              "n": 27,
+              "hits": -1,
+              "self_hit": -4,
+              "other_hit": 3,
+              "win": 2,
+              "new_hit": 0,
+              "lost_hit": 1,
+              "new_win": 3,
+              "lost_win": 1
+            },
+            "ally": {
+              "n": 31,
+              "hits": 0,
+              "self_hit": 0,
+              "other_hit": 0,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        }
+      },
+      "lock": {
+        "joint": {
+          "example": null,
+          "totals": {
+            "all": {
+              "n": 189,
+              "hits": 69,
+              "self_hit": 88,
+              "other_hit": -19,
+              "win": 0,
+              "new_hit": 69,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "same": {
+              "n": 189,
+              "hits": 69,
+              "self_hit": 88,
+              "other_hit": -19,
+              "win": 0,
+              "new_hit": 69,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "outside": {
+              "n": 161,
+              "hits": 58,
+              "self_hit": 73,
+              "other_hit": -15,
+              "win": 0,
+              "new_hit": 58,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "was_center": {
+              "n": 189,
+              "hits": 69,
+              "self_hit": 88,
+              "other_hit": -19,
+              "win": 0,
+              "new_hit": 69,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "ally": {
+              "n": 28,
+              "hits": 11,
+              "self_hit": 15,
+              "other_hit": -4,
+              "win": 0,
+              "new_hit": 11,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        },
+        "prefix": {
+          "example": null,
+          "totals": {
+            "all": {
+              "n": 189,
+              "hits": 72,
+              "self_hit": 93,
+              "other_hit": -21,
+              "win": -1,
+              "new_hit": 72,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 1
+            },
+            "same": {
+              "n": 189,
+              "hits": 72,
+              "self_hit": 93,
+              "other_hit": -21,
+              "win": -1,
+              "new_hit": 72,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 1
+            },
+            "outside": {
+              "n": 161,
+              "hits": 61,
+              "self_hit": 78,
+              "other_hit": -17,
+              "win": -1,
+              "new_hit": 61,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 1
+            },
+            "was_center": {
+              "n": 189,
+              "hits": 72,
+              "self_hit": 93,
+              "other_hit": -21,
+              "win": -1,
+              "new_hit": 72,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 1
+            },
+            "ally": {
+              "n": 28,
+              "hits": 11,
+              "self_hit": 15,
+              "other_hit": -4,
+              "win": 0,
+              "new_hit": 11,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        },
+        "trail": {
+          "example": null,
+          "totals": {
+            "all": {
+              "n": 189,
+              "hits": 19,
+              "self_hit": 26,
+              "other_hit": -7,
+              "win": 0,
+              "new_hit": 19,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "same": {
+              "n": 189,
+              "hits": 19,
+              "self_hit": 26,
+              "other_hit": -7,
+              "win": 0,
+              "new_hit": 19,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "outside": {
+              "n": 161,
+              "hits": 19,
+              "self_hit": 26,
+              "other_hit": -7,
+              "win": 0,
+              "new_hit": 19,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "was_center": {
+              "n": 189,
+              "hits": 19,
+              "self_hit": 26,
+              "other_hit": -7,
+              "win": 0,
+              "new_hit": 19,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            },
+            "ally": {
+              "n": 28,
+              "hits": 0,
+              "self_hit": 0,
+              "other_hit": 0,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        }
+      },
+      "conditional": {
+        "joint": {
+          "example": {
+            "seed": 348000360,
+            "voter": 15,
+            "old": 6,
+            "center": 6,
+            "new": 14,
+            "knife_before": 5,
+            "exile": 6
+          },
+          "totals": {
+            "all": {
+              "n": 1017,
+              "hits": 178,
+              "self_hit": 202,
+              "other_hit": -24,
+              "win": -19,
+              "new_hit": 268,
+              "lost_hit": 90,
+              "new_win": 3,
+              "lost_win": 22
+            },
+            "different": {
+              "n": 92,
+              "hits": -15,
+              "self_hit": -21,
+              "other_hit": 6,
+              "win": -4,
+              "new_hit": 3,
+              "lost_hit": 18,
+              "new_win": 1,
+              "lost_win": 5
+            },
+            "outside": {
+              "n": 986,
+              "hits": 167,
+              "self_hit": 188,
+              "other_hit": -21,
+              "win": -18,
+              "new_hit": 257,
+              "lost_hit": 90,
+              "new_win": 3,
+              "lost_win": 21
+            },
+            "off_center": {
+              "n": 384,
+              "hits": -84,
+              "self_hit": -106,
+              "other_hit": 22,
+              "win": -1,
+              "new_hit": 1,
+              "lost_hit": 85,
+              "new_win": 1,
+              "lost_win": 2
+            },
+            "same": {
+              "n": 925,
+              "hits": 193,
+              "self_hit": 223,
+              "other_hit": -30,
+              "win": -15,
+              "new_hit": 265,
+              "lost_hit": 72,
+              "new_win": 2,
+              "lost_win": 17
+            },
+            "was_center": {
+              "n": 633,
+              "hits": 262,
+              "self_hit": 308,
+              "other_hit": -46,
+              "win": -18,
+              "new_hit": 267,
+              "lost_hit": 5,
+              "new_win": 2,
+              "lost_win": 20
+            },
+            "ally": {
+              "n": 31,
+              "hits": 11,
+              "self_hit": 14,
+              "other_hit": -3,
+              "win": -1,
+              "new_hit": 11,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 1
+            }
+          }
+        },
+        "prefix": {
+          "example": {
+            "seed": 348000360,
+            "voter": 15,
+            "old": 6,
+            "center": 6,
+            "new": 14,
+            "knife_before": 10,
+            "exile": 6
+          },
+          "totals": {
+            "all": {
+              "n": 1017,
+              "hits": 203,
+              "self_hit": 233,
+              "other_hit": -30,
+              "win": -20,
+              "new_hit": 279,
+              "lost_hit": 76,
+              "new_win": 0,
+              "lost_win": 20
+            },
+            "different": {
+              "n": 92,
+              "hits": -8,
+              "self_hit": -12,
+              "other_hit": 4,
+              "win": -4,
+              "new_hit": 8,
+              "lost_hit": 16,
+              "new_win": 0,
+              "lost_win": 4
+            },
+            "outside": {
+              "n": 986,
+              "hits": 192,
+              "self_hit": 219,
+              "other_hit": -27,
+              "win": -20,
+              "new_hit": 268,
+              "lost_hit": 76,
+              "new_win": 0,
+              "lost_win": 20
+            },
+            "off_center": {
+              "n": 384,
+              "hits": -76,
+              "self_hit": -96,
+              "other_hit": 20,
+              "win": -2,
+              "new_hit": 0,
+              "lost_hit": 76,
+              "new_win": 0,
+              "lost_win": 2
+            },
+            "same": {
+              "n": 925,
+              "hits": 211,
+              "self_hit": 245,
+              "other_hit": -34,
+              "win": -16,
+              "new_hit": 271,
+              "lost_hit": 60,
+              "new_win": 0,
+              "lost_win": 16
+            },
+            "was_center": {
+              "n": 633,
+              "hits": 279,
+              "self_hit": 329,
+              "other_hit": -50,
+              "win": -18,
+              "new_hit": 279,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 18
+            },
+            "ally": {
+              "n": 31,
+              "hits": 11,
+              "self_hit": 14,
+              "other_hit": -3,
+              "win": 0,
+              "new_hit": 11,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        },
+        "trail": {
+          "example": null,
+          "totals": {
+            "all": {
+              "n": 1017,
+              "hits": -54,
+              "self_hit": -47,
+              "other_hit": -7,
+              "win": 2,
+              "new_hit": 85,
+              "lost_hit": 139,
+              "new_win": 8,
+              "lost_win": 6
+            },
+            "different": {
+              "n": 92,
+              "hits": -16,
+              "self_hit": -18,
+              "other_hit": 2,
+              "win": -4,
+              "new_hit": 0,
+              "lost_hit": 16,
+              "new_win": 1,
+              "lost_win": 5
+            },
+            "outside": {
+              "n": 986,
+              "hits": -54,
+              "self_hit": -47,
+              "other_hit": -7,
+              "win": 2,
+              "new_hit": 85,
+              "lost_hit": 139,
+              "new_win": 8,
+              "lost_win": 6
+            },
+            "off_center": {
+              "n": 384,
+              "hits": -126,
+              "self_hit": -139,
+              "other_hit": 13,
+              "win": -2,
+              "new_hit": 0,
+              "lost_hit": 126,
+              "new_win": 1,
+              "lost_win": 3
+            },
+            "same": {
+              "n": 925,
+              "hits": -38,
+              "self_hit": -29,
+              "other_hit": -9,
+              "win": 6,
+              "new_hit": 85,
+              "lost_hit": 123,
+              "new_win": 7,
+              "lost_win": 1
+            },
+            "was_center": {
+              "n": 633,
+              "hits": 72,
+              "self_hit": 92,
+              "other_hit": -20,
+              "win": 4,
+              "new_hit": 85,
+              "lost_hit": 13,
+              "new_win": 7,
+              "lost_win": 3
+            },
+            "ally": {
+              "n": 31,
+              "hits": 0,
+              "self_hit": 0,
+              "other_hit": 0,
+              "win": 0,
+              "new_hit": 0,
+              "lost_hit": 0,
+              "new_win": 0,
+              "lost_win": 0
+            }
+          }
+        }
+      },
+      "copy": {
+        "joint": {
+          "example": {
+            "seed": 348000360,
+            "voter": 15,
+            "old": 6,
+            "center": 6,
+            "new": 14,
+            "knife_before": 5,
+            "exile": 6
+          },
+          "totals": {
+            "all": {
+              "n": 1094,
+              "hits": -36,
+              "self_hit": -4,
+              "other_hit": -32,
+              "win": -13,
+              "new_hit": 265,
+              "lost_hit": 301,
+              "new_win": 4,
+              "lost_win": 17
+            },
+            "different": {
+              "n": 102,
+              "hits": -60,
+              "self_hit": -63,
+              "other_hit": 3,
+              "win": -2,
+              "new_hit": 2,
+              "lost_hit": 62,
+              "new_win": 2,
+              "lost_win": 4
+            },
+            "ally": {
+              "n": 530,
+              "hits": -240,
+              "self_hit": -246,
+              "other_hit": 6,
+              "win": -3,
+              "new_hit": 49,
+              "lost_hit": 289,
+              "new_win": 1,
+              "lost_win": 4
+            },
+            "off_center": {
+              "n": 400,
+              "hits": -293,
+              "self_hit": -305,
+              "other_hit": 12,
+              "win": -1,
+              "new_hit": 0,
+              "lost_hit": 293,
+              "new_win": 1,
+              "lost_win": 2
+            },
+            "same": {
+              "n": 992,
+              "hits": 24,
+              "self_hit": 59,
+              "other_hit": -35,
+              "win": -11,
+              "new_hit": 263,
+              "lost_hit": 239,
+              "new_win": 2,
+              "lost_win": 13
+            },
+            "outside": {
+              "n": 564,
+              "hits": 204,
+              "self_hit": 242,
+              "other_hit": -38,
+              "win": -10,
+              "new_hit": 216,
+              "lost_hit": 12,
+              "new_win": 3,
+              "lost_win": 13
+            },
+            "was_center": {
+              "n": 694,
+              "hits": 257,
+              "self_hit": 301,
+              "other_hit": -44,
+              "win": -12,
+              "new_hit": 265,
+              "lost_hit": 8,
+              "new_win": 3,
+              "lost_win": 15
+            }
+          }
+        },
+        "prefix": {
+          "example": {
+            "seed": 348000360,
+            "voter": 15,
+            "old": 6,
+            "center": 6,
+            "new": 14,
+            "knife_before": 10,
+            "exile": 6
+          },
+          "totals": {
+            "all": {
+              "n": 1094,
+              "hits": -21,
+              "self_hit": 18,
+              "other_hit": -39,
+              "win": -13,
+              "new_hit": 275,
+              "lost_hit": 296,
+              "new_win": 4,
+              "lost_win": 17
+            },
+            "different": {
+              "n": 102,
+              "hits": -54,
+              "self_hit": -55,
+              "other_hit": 1,
+              "win": -2,
+              "new_hit": 7,
+              "lost_hit": 61,
+              "new_win": 1,
+              "lost_win": 3
+            },
+            "ally": {
+              "n": 530,
+              "hits": -242,
+              "self_hit": -244,
+              "other_hit": 2,
+              "win": 1,
+              "new_hit": 49,
+              "lost_hit": 291,
+              "new_win": 3,
+              "lost_win": 2
+            },
+            "off_center": {
+              "n": 400,
+              "hits": -296,
+              "self_hit": -306,
+              "other_hit": 10,
+              "win": 1,
+              "new_hit": 0,
+              "lost_hit": 296,
+              "new_win": 3,
+              "lost_win": 2
+            },
+            "same": {
+              "n": 992,
+              "hits": 33,
+              "self_hit": 73,
+              "other_hit": -40,
+              "win": -11,
+              "new_hit": 268,
+              "lost_hit": 235,
+              "new_win": 3,
+              "lost_win": 14
+            },
+            "outside": {
+              "n": 564,
+              "hits": 221,
+              "self_hit": 262,
+              "other_hit": -41,
+              "win": -14,
+              "new_hit": 226,
+              "lost_hit": 5,
+              "new_win": 1,
+              "lost_win": 15
+            },
+            "was_center": {
+              "n": 694,
+              "hits": 275,
+              "self_hit": 324,
+              "other_hit": -49,
+              "win": -14,
+              "new_hit": 275,
+              "lost_hit": 0,
+              "new_win": 1,
+              "lost_win": 15
+            }
+          }
+        },
+        "trail": {
+          "example": null,
+          "totals": {
+            "all": {
+              "n": 1094,
+              "hits": -182,
+              "self_hit": -174,
+              "other_hit": -8,
+              "win": 13,
+              "new_hit": 81,
+              "lost_hit": 263,
+              "new_win": 18,
+              "lost_win": 5
+            },
+            "different": {
+              "n": 102,
+              "hits": -34,
+              "self_hit": -34,
+              "other_hit": 0,
+              "win": -1,
+              "new_hit": 0,
+              "lost_hit": 34,
+              "new_win": 3,
+              "lost_win": 4
+            },
+            "ally": {
+              "n": 530,
+              "hits": -246,
+              "self_hit": -250,
+              "other_hit": 4,
+              "win": 3,
+              "new_hit": 1,
+              "lost_hit": 247,
+              "new_win": 6,
+              "lost_win": 3
+            },
+            "off_center": {
+              "n": 400,
+              "hits": -244,
+              "self_hit": -247,
+              "other_hit": 3,
+              "win": 1,
+              "new_hit": 0,
+              "lost_hit": 244,
+              "new_win": 4,
+              "lost_win": 3
+            },
+            "same": {
+              "n": 992,
+              "hits": -148,
+              "self_hit": -140,
+              "other_hit": -8,
+              "win": 14,
+              "new_hit": 81,
+              "lost_hit": 229,
+              "new_win": 15,
+              "lost_win": 1
+            },
+            "outside": {
+              "n": 564,
+              "hits": 64,
+              "self_hit": 76,
+              "other_hit": -12,
+              "win": 10,
+              "new_hit": 80,
+              "lost_hit": 16,
+              "new_win": 12,
+              "lost_win": 2
+            },
+            "was_center": {
+              "n": 694,
+              "hits": 62,
+              "self_hit": 73,
+              "other_hit": -11,
+              "win": 12,
+              "new_hit": 81,
+              "lost_hit": 19,
+              "new_win": 14,
+              "lost_win": 2
+            }
+          }
+        }
+      }
+    }
+  }
+}

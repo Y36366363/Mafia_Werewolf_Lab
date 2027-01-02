@@ -1,0 +1,30 @@
+{
+  "test": {
+    "deals": 4096,
+    "same_vote": 2315,
+    "same_knife_each_row": 1936,
+    "police_can_change_winner": 313,
+    "mafia_can_change_winner": 370,
+    "constant": 3558,
+    "civilian_replay": {
+      "votes": 3729,
+      "guard": 1041,
+      "noisy": 331,
+      "mismatch": 0
+    }
+  },
+  "stress": {
+    "deals": 3072,
+    "same_vote": 1999,
+    "same_knife_each_row": 915,
+    "police_can_change_winner": 84,
+    "mafia_can_change_winner": 340,
+    "constant": 2731,
+    "civilian_replay": {
+      "votes": 4096,
+      "guard": 986,
+      "noisy": 374,
+      "mismatch": 0
+    }
+  }
+}

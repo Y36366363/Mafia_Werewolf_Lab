@@ -1,0 +1,3 @@
+# v71 follow-up after the natural test
+
+The initial test suggested extra hits mostly when the first altered vote had already matched its civilian center. Freeze a prospective test on 3,072 new consecutive deals from 349000000 and 2,048 police first death and positive first check deals from 350000000. Do not reuse either as training. Keep the same 448 engine and hunters. Compare protect and safe to repair (apply safe only when the protected ballot differs from the current public center) and sealed_repair (apply lock only then). Retain private interventions as before. Preselect repair versus protect for joint hits and town wins in the two splits (four paired exact tests, Bonferroni). Report opportunities and descriptive contrasts for other hunters. No retuning.

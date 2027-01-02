@@ -1,0 +1,1858 @@
+{
+  "gemini": {
+    "rows": [
+      {
+        "seed": 344000016,
+        "voters": [
+          0,
+          5,
+          15
+        ],
+        "win": 4,
+        "packet": [
+          3,
+          3,
+          3
+        ],
+        "majority": 3,
+        "projection": 1.0,
+        "initial_hit": 0,
+        "initial_order_win": 0.0,
+        "initial_majority_sensitive": false,
+        "stable_initial": 3,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "choices": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "reasons": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000034,
+        "voters": [
+          3,
+          6,
+          12
+        ],
+        "win": 10,
+        "packet": [
+          9,
+          9,
+          9
+        ],
+        "majority": 9,
+        "projection": 1.0,
+        "initial_hit": 0,
+        "initial_order_win": 0.0,
+        "initial_majority_sensitive": false,
+        "stable_initial": 3,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "choices": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "reasons": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000052,
+        "voters": [
+          2,
+          11,
+          12
+        ],
+        "win": 15,
+        "packet": [
+          14,
+          14,
+          15
+        ],
+        "majority": 14,
+        "projection": 0.3333333333333333,
+        "initial_hit": 0,
+        "initial_order_win": 0.5,
+        "initial_majority_sensitive": true,
+        "stable_initial": 0,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "choices": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "reasons": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000055,
+        "voters": [
+          4,
+          12,
+          13
+        ],
+        "win": 14,
+        "packet": [
+          9,
+          14,
+          9
+        ],
+        "majority": 9,
+        "projection": 0.3333333333333333,
+        "initial_hit": 1,
+        "initial_order_win": 0.5,
+        "initial_majority_sensitive": true,
+        "stable_initial": 2,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              9,
+              9
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "choices": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "reasons": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 1,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 1,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 1,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000056,
+        "voters": [
+          5,
+          10,
+          14
+        ],
+        "win": 11,
+        "packet": [
+          8,
+          11,
+          11
+        ],
+        "majority": 11,
+        "projection": 0.3333333333333333,
+        "initial_hit": 0,
+        "initial_order_win": 0.5,
+        "initial_majority_sensitive": true,
+        "stable_initial": 0,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              8,
+              8
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "choices": [
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "reasons": [
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              11
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 1,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 1,
+            "any_revision": 1,
+            "unanimous_win": 1,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 1,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 1
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 1,
+            "any_revision": 1,
+            "unanimous_win": 1,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 1,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 1
+          }
+        }
+      },
+      {
+        "seed": 344000069,
+        "voters": [
+          2,
+          3,
+          11
+        ],
+        "win": 0,
+        "packet": [
+          0,
+          4,
+          4
+        ],
+        "majority": 4,
+        "projection": 0.3333333333333333,
+        "initial_hit": 0,
+        "initial_order_win": 0.75,
+        "initial_majority_sensitive": true,
+        "stable_initial": 1,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "choices": [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "reasons": [
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              4,
+              4
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000074,
+        "voters": [
+          3,
+          4,
+          9
+        ],
+        "win": 6,
+        "packet": [
+          6,
+          8,
+          6
+        ],
+        "majority": 6,
+        "projection": 0.3333333333333333,
+        "initial_hit": 1,
+        "initial_order_win": 0.75,
+        "initial_majority_sensitive": true,
+        "stable_initial": 1,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              6,
+              6
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "choices": [
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "reasons": [
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              6
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 1,
+            "team_win": 1,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 1,
+            "team_win": 1,
+            "any_revision": 1,
+            "unanimous_win": 1,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 1,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 1
+          },
+          "reasons": {
+            "police_hit": 1,
+            "team_win": 1,
+            "any_revision": 1,
+            "unanimous_win": 1,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 1,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 1
+          }
+        }
+      },
+      {
+        "seed": 344000078,
+        "voters": [
+          4,
+          9,
+          11
+        ],
+        "win": 14,
+        "packet": [
+          13,
+          13,
+          13
+        ],
+        "majority": 13,
+        "projection": 1.0,
+        "initial_hit": 0,
+        "initial_order_win": 0.0,
+        "initial_majority_sensitive": false,
+        "stable_initial": 2,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "choices": [
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "reasons": [
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          }
+        }
+      }
+    ],
+    "average": {
+      "solo": {
+        "police_hit": 0.25,
+        "team_win": 0.25,
+        "any_revision": 0,
+        "unanimous_win": 0,
+        "unanimous_loss": 0.375,
+        "follows_majority": 1,
+        "loses_only_correct": 0,
+        "fixes_only_wrong": 0,
+        "loses_last_correct": 0,
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 0
+      },
+      "choices": {
+        "police_hit": 0.25,
+        "team_win": 0.25,
+        "any_revision": 0.625,
+        "unanimous_win": 0.25,
+        "unanimous_loss": 0.75,
+        "follows_majority": 1,
+        "loses_only_correct": 0.375,
+        "fixes_only_wrong": 0.25,
+        "loses_last_correct": 0.375,
+        "correct_to_wrong": 0.375,
+        "wrong_to_correct": 0.25
+      },
+      "reasons": {
+        "police_hit": 0.25,
+        "team_win": 0.25,
+        "any_revision": 0.625,
+        "unanimous_win": 0.25,
+        "unanimous_loss": 0.75,
+        "follows_majority": 1,
+        "loses_only_correct": 0.375,
+        "fixes_only_wrong": 0.25,
+        "loses_last_correct": 0.375,
+        "correct_to_wrong": 0.375,
+        "wrong_to_correct": 0.25
+      }
+    },
+    "common": {
+      "n": 7,
+      "metrics": {
+        "solo": {
+          "police_hit": 0.2857142857142857,
+          "team_win": 0.2857142857142857,
+          "any_revision": 0,
+          "unanimous_win": 0,
+          "unanimous_loss": 0.42857142857142855,
+          "follows_majority": 1,
+          "loses_only_correct": 0,
+          "fixes_only_wrong": 0,
+          "loses_last_correct": 0,
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0
+        },
+        "choices": {
+          "police_hit": 0.2857142857142857,
+          "team_win": 0.2857142857142857,
+          "any_revision": 0.5714285714285714,
+          "unanimous_win": 0.2857142857142857,
+          "unanimous_loss": 0.7142857142857143,
+          "follows_majority": 1,
+          "loses_only_correct": 0.2857142857142857,
+          "fixes_only_wrong": 0.2857142857142857,
+          "loses_last_correct": 0.2857142857142857,
+          "correct_to_wrong": 0.2857142857142857,
+          "wrong_to_correct": 0.2857142857142857
+        },
+        "reasons": {
+          "police_hit": 0.2857142857142857,
+          "team_win": 0.2857142857142857,
+          "any_revision": 0.5714285714285714,
+          "unanimous_win": 0.2857142857142857,
+          "unanimous_loss": 0.7142857142857143,
+          "follows_majority": 1,
+          "loses_only_correct": 0.2857142857142857,
+          "fixes_only_wrong": 0.2857142857142857,
+          "loses_last_correct": 0.2857142857142857,
+          "correct_to_wrong": 0.2857142857142857,
+          "wrong_to_correct": 0.2857142857142857
+        }
+      }
+    },
+    "stable": {
+      "n": 8,
+      "metrics": {
+        "solo": {
+          "police_hit": 0.25,
+          "team_win": 0.25,
+          "any_revision": 0,
+          "unanimous_win": 0,
+          "unanimous_loss": 0.375,
+          "follows_majority": 1,
+          "loses_only_correct": 0,
+          "fixes_only_wrong": 0,
+          "loses_last_correct": 0,
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0
+        },
+        "choices": {
+          "police_hit": 0.25,
+          "team_win": 0.25,
+          "any_revision": 0.625,
+          "unanimous_win": 0.25,
+          "unanimous_loss": 0.75,
+          "follows_majority": 1,
+          "loses_only_correct": 0.375,
+          "fixes_only_wrong": 0.25,
+          "loses_last_correct": 0.375,
+          "correct_to_wrong": 0.375,
+          "wrong_to_correct": 0.25
+        },
+        "reasons": {
+          "police_hit": 0.25,
+          "team_win": 0.25,
+          "any_revision": 0.625,
+          "unanimous_win": 0.25,
+          "unanimous_loss": 0.75,
+          "follows_majority": 1,
+          "loses_only_correct": 0.375,
+          "fixes_only_wrong": 0.25,
+          "loses_last_correct": 0.375,
+          "correct_to_wrong": 0.375,
+          "wrong_to_correct": 0.25
+        }
+      }
+    }
+  },
+  "deepseek": {
+    "rows": [
+      {
+        "seed": 344000016,
+        "voters": [
+          0,
+          5,
+          15
+        ],
+        "win": 4,
+        "packet": [
+          3,
+          3,
+          3
+        ],
+        "majority": 3,
+        "projection": 1.0,
+        "initial_hit": 0,
+        "initial_order_win": 0.0,
+        "initial_majority_sensitive": false,
+        "stable_initial": 2,
+        "stable_revisions": false,
+        "votes": {
+          "solo": [
+            [
+              4,
+              3
+            ],
+            [
+              4,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "choices": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ],
+          "reasons": [
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              3
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0.25,
+            "team_win": 0.25,
+            "any_revision": 0.75,
+            "unanimous_win": 0,
+            "unanimous_loss": 0.25,
+            "follows_majority": 0.75,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.75,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.75,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000034,
+        "voters": [
+          3,
+          6,
+          12
+        ],
+        "win": 10,
+        "packet": [
+          9,
+          9,
+          10
+        ],
+        "majority": 9,
+        "projection": 0.3333333333333333,
+        "initial_hit": 0,
+        "initial_order_win": 0.75,
+        "initial_majority_sensitive": true,
+        "stable_initial": 1,
+        "stable_revisions": false,
+        "votes": {
+          "solo": [
+            [
+              10,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "choices": [
+            [
+              10,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "reasons": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              10,
+              9
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0.5,
+            "any_revision": 0.5,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 0.5,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 0.5,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.5,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0.5,
+            "unanimous_win": 0,
+            "unanimous_loss": 0.5,
+            "follows_majority": 1,
+            "loses_only_correct": 0.25,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.5,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000052,
+        "voters": [
+          2,
+          11,
+          12
+        ],
+        "win": 15,
+        "packet": [
+          14,
+          14,
+          15
+        ],
+        "majority": 14,
+        "projection": 0.3333333333333333,
+        "initial_hit": 0,
+        "initial_order_win": 0.5,
+        "initial_majority_sensitive": true,
+        "stable_initial": 0,
+        "stable_revisions": true,
+        "votes": {
+          "solo": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              15,
+              15
+            ]
+          ],
+          "choices": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "reasons": [
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              14,
+              14
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000055,
+        "voters": [
+          4,
+          12,
+          13
+        ],
+        "win": 14,
+        "packet": [
+          9,
+          9,
+          14
+        ],
+        "majority": 9,
+        "projection": 0.3333333333333333,
+        "initial_hit": 1,
+        "initial_order_win": 0.5,
+        "initial_majority_sensitive": true,
+        "stable_initial": 0,
+        "stable_revisions": false,
+        "votes": {
+          "solo": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              14,
+              9
+            ]
+          ],
+          "choices": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ],
+          "reasons": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              9
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 1,
+            "team_win": 0,
+            "any_revision": 0.5,
+            "unanimous_win": 0,
+            "unanimous_loss": 0.5,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 1,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.5,
+            "correct_to_wrong": 0.5,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 1,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.5,
+            "correct_to_wrong": 0.5,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000056,
+        "voters": [
+          5,
+          10,
+          14
+        ],
+        "win": 11,
+        "packet": [
+          8,
+          11,
+          11
+        ],
+        "majority": 11,
+        "projection": 0.3333333333333333,
+        "initial_hit": 0,
+        "initial_order_win": 1.0,
+        "initial_majority_sensitive": false,
+        "stable_initial": 2,
+        "stable_revisions": false,
+        "votes": {
+          "solo": [
+            [
+              8,
+              8
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              8
+            ]
+          ],
+          "choices": [
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              11
+            ],
+            [
+              8,
+              11
+            ]
+          ],
+          "reasons": [
+            [
+              11,
+              11
+            ],
+            [
+              11,
+              8
+            ],
+            [
+              11,
+              11
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0.5,
+            "team_win": 0.5,
+            "any_revision": 0.5,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 0.5,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 1,
+            "any_revision": 1,
+            "unanimous_win": 0.5,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0.5,
+            "wrong_to_correct": 1.5
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 1,
+            "any_revision": 1,
+            "unanimous_win": 0.5,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0.25,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0.5,
+            "wrong_to_correct": 1.5
+          }
+        }
+      },
+      {
+        "seed": 344000074,
+        "voters": [
+          3,
+          4,
+          9
+        ],
+        "win": 6,
+        "packet": [
+          8,
+          8,
+          8
+        ],
+        "majority": 8,
+        "projection": 1.0,
+        "initial_hit": 0,
+        "initial_order_win": 0.0,
+        "initial_majority_sensitive": false,
+        "stable_initial": 3,
+        "stable_revisions": false,
+        "votes": {
+          "solo": [
+            [
+              6,
+              8
+            ],
+            [
+              6,
+              8
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "choices": [
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "reasons": [
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              8
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0.25,
+            "team_win": 0.25,
+            "any_revision": 0.75,
+            "unanimous_win": 0,
+            "unanimous_loss": 0.25,
+            "follows_majority": 0.75,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.75,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.75,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          }
+        }
+      },
+      {
+        "seed": 344000078,
+        "voters": [
+          4,
+          9,
+          11
+        ],
+        "win": 14,
+        "packet": [
+          13,
+          14,
+          13
+        ],
+        "majority": 13,
+        "projection": 0.3333333333333333,
+        "initial_hit": 0,
+        "initial_order_win": 0.5,
+        "initial_majority_sensitive": true,
+        "stable_initial": 0,
+        "stable_revisions": false,
+        "votes": {
+          "solo": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              14
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "choices": [
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ],
+            [
+              13,
+              13
+            ]
+          ],
+          "reasons": [
+            [
+              13,
+              13
+            ],
+            [
+              14,
+              13
+            ],
+            [
+              13,
+              13
+            ]
+          ]
+        },
+        "metrics": {
+          "solo": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0,
+            "unanimous_win": 0,
+            "unanimous_loss": 0,
+            "follows_majority": 1,
+            "loses_only_correct": 0,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0,
+            "correct_to_wrong": 0,
+            "wrong_to_correct": 0
+          },
+          "choices": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 1,
+            "unanimous_win": 0,
+            "unanimous_loss": 1,
+            "follows_majority": 1,
+            "loses_only_correct": 1,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 1,
+            "correct_to_wrong": 1,
+            "wrong_to_correct": 0
+          },
+          "reasons": {
+            "police_hit": 0,
+            "team_win": 0,
+            "any_revision": 0.5,
+            "unanimous_win": 0,
+            "unanimous_loss": 0.5,
+            "follows_majority": 1,
+            "loses_only_correct": 0.5,
+            "fixes_only_wrong": 0,
+            "loses_last_correct": 0.5,
+            "correct_to_wrong": 0.5,
+            "wrong_to_correct": 0
+          }
+        }
+      }
+    ],
+    "average": {
+      "solo": {
+        "police_hit": 0.2857142857142857,
+        "team_win": 0.21428571428571427,
+        "any_revision": 0.42857142857142855,
+        "unanimous_win": 0,
+        "unanimous_loss": 0.14285714285714285,
+        "follows_majority": 0.7857142857142857,
+        "loses_only_correct": 0,
+        "fixes_only_wrong": 0,
+        "loses_last_correct": 0,
+        "correct_to_wrong": 0,
+        "wrong_to_correct": 0
+      },
+      "choices": {
+        "police_hit": 0.14285714285714285,
+        "team_win": 0.14285714285714285,
+        "any_revision": 0.7142857142857143,
+        "unanimous_win": 0.07142857142857142,
+        "unanimous_loss": 0.7857142857142857,
+        "follows_majority": 1,
+        "loses_only_correct": 0.5714285714285714,
+        "fixes_only_wrong": 0,
+        "loses_last_correct": 0.6428571428571429,
+        "correct_to_wrong": 0.8571428571428571,
+        "wrong_to_correct": 0.21428571428571427
+      },
+      "reasons": {
+        "police_hit": 0.14285714285714285,
+        "team_win": 0.14285714285714285,
+        "any_revision": 0.5714285714285714,
+        "unanimous_win": 0.07142857142857142,
+        "unanimous_loss": 0.7142857142857143,
+        "follows_majority": 1,
+        "loses_only_correct": 0.4642857142857143,
+        "fixes_only_wrong": 0.03571428571428571,
+        "loses_last_correct": 0.5714285714285714,
+        "correct_to_wrong": 0.7857142857142857,
+        "wrong_to_correct": 0.21428571428571427
+      }
+    },
+    "common": {
+      "n": 7,
+      "metrics": {
+        "solo": {
+          "police_hit": 0.2857142857142857,
+          "team_win": 0.21428571428571427,
+          "any_revision": 0.42857142857142855,
+          "unanimous_win": 0,
+          "unanimous_loss": 0.14285714285714285,
+          "follows_majority": 0.7857142857142857,
+          "loses_only_correct": 0,
+          "fixes_only_wrong": 0,
+          "loses_last_correct": 0,
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0
+        },
+        "choices": {
+          "police_hit": 0.14285714285714285,
+          "team_win": 0.14285714285714285,
+          "any_revision": 0.7142857142857143,
+          "unanimous_win": 0.07142857142857142,
+          "unanimous_loss": 0.7857142857142857,
+          "follows_majority": 1,
+          "loses_only_correct": 0.5714285714285714,
+          "fixes_only_wrong": 0,
+          "loses_last_correct": 0.6428571428571429,
+          "correct_to_wrong": 0.8571428571428571,
+          "wrong_to_correct": 0.21428571428571427
+        },
+        "reasons": {
+          "police_hit": 0.14285714285714285,
+          "team_win": 0.14285714285714285,
+          "any_revision": 0.5714285714285714,
+          "unanimous_win": 0.07142857142857142,
+          "unanimous_loss": 0.7142857142857143,
+          "follows_majority": 1,
+          "loses_only_correct": 0.4642857142857143,
+          "fixes_only_wrong": 0.03571428571428571,
+          "loses_last_correct": 0.5714285714285714,
+          "correct_to_wrong": 0.7857142857142857,
+          "wrong_to_correct": 0.21428571428571427
+        }
+      }
+    },
+    "stable": {
+      "n": 1,
+      "metrics": {
+        "solo": {
+          "police_hit": 0,
+          "team_win": 0,
+          "any_revision": 0,
+          "unanimous_win": 0,
+          "unanimous_loss": 0,
+          "follows_majority": 1,
+          "loses_only_correct": 0,
+          "fixes_only_wrong": 0,
+          "loses_last_correct": 0,
+          "correct_to_wrong": 0,
+          "wrong_to_correct": 0
+        },
+        "choices": {
+          "police_hit": 0,
+          "team_win": 0,
+          "any_revision": 1,
+          "unanimous_win": 0,
+          "unanimous_loss": 1,
+          "follows_majority": 1,
+          "loses_only_correct": 1,
+          "fixes_only_wrong": 0,
+          "loses_last_correct": 1,
+          "correct_to_wrong": 1,
+          "wrong_to_correct": 0
+        },
+        "reasons": {
+          "police_hit": 0,
+          "team_win": 0,
+          "any_revision": 1,
+          "unanimous_win": 0,
+          "unanimous_loss": 1,
+          "follows_majority": 1,
+          "loses_only_correct": 1,
+          "fixes_only_wrong": 0,
+          "loses_last_correct": 1,
+          "correct_to_wrong": 1,
+          "wrong_to_correct": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1358 @@
+{
+  "gemini": {
+    "attempts": 192,
+    "retries": 0,
+    "errors": 0,
+    "invalid": 0,
+    "complete": 8,
+    "bounds": {
+      "choices-solo": {
+        "low": 0,
+        "high": 0
+      },
+      "reasons-choices": {
+        "low": 0,
+        "high": 0
+      },
+      "reasons-solo": {
+        "low": 0,
+        "high": 0
+      }
+    },
+    "average": {
+      "complete": 1,
+      "initial_split": 0.625,
+      "metrics": {
+        "propose": {
+          "low": 0.375,
+          "high": 0.375,
+          "win": 0.375,
+          "agreement": 0.4375,
+          "individual": 0.375,
+          "order_flip": 0.5,
+          "first": 0.75
+        },
+        "solo": {
+          "low": 0.25,
+          "high": 0.25,
+          "win": 0.25,
+          "agreement": 0.375,
+          "individual": 0.29166666666666663,
+          "order_flip": 0,
+          "first": 0.5
+        },
+        "choices": {
+          "low": 0.25,
+          "high": 0.25,
+          "win": 0.25,
+          "agreement": 1,
+          "individual": 0.25,
+          "order_flip": 0,
+          "first": 0.5
+        },
+        "reasons": {
+          "low": 0.25,
+          "high": 0.25,
+          "win": 0.25,
+          "agreement": 1,
+          "individual": 0.25,
+          "order_flip": 0,
+          "first": 0.5
+        }
+      },
+      "contrasts": {
+        "choices-solo": {
+          "low": 0,
+          "high": 0,
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "seat_change": 0.20833333333333331
+        },
+        "reasons-choices": {
+          "low": 0,
+          "high": 0,
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "seat_change": 0
+        },
+        "reasons-solo": {
+          "low": 0,
+          "high": 0,
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "seat_change": 0.20833333333333331
+        }
+      }
+    },
+    "cases": [
+      {
+        "seed": 344000016,
+        "complete": 1,
+        "initial_split": 0,
+        "metrics": {
+          "propose": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          }
+        }
+      },
+      {
+        "seed": 344000034,
+        "complete": 1,
+        "initial_split": 0,
+        "metrics": {
+          "propose": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          }
+        }
+      },
+      {
+        "seed": 344000052,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0.25,
+            "individual": 0.5,
+            "order_flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0,
+            "individual": 0.3333333333333333,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000055,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0,
+            "individual": 0.5,
+            "order_flip": 0.3333333333333333,
+            "first": 0.6666666666666666
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0,
+            "individual": 0.3333333333333333,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000056,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0.25,
+            "individual": 0.5,
+            "order_flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 0,
+            "individual": 0.6666666666666666,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 1,
+            "individual": 1.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 1,
+            "individual": 1.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000069,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.75,
+            "high": 0.75,
+            "win": 0.75,
+            "agreement": 0.25,
+            "individual": 0.6666666666666666,
+            "order_flip": 0.6666666666666666,
+            "first": 0.8333333333333334
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0,
+            "individual": 0.3333333333333333,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000074,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.75,
+            "high": 0.75,
+            "win": 0.75,
+            "agreement": 0.25,
+            "individual": 0.6666666666666666,
+            "order_flip": 0.6666666666666666,
+            "first": 0.8333333333333334
+          },
+          "solo": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 0,
+            "individual": 0.6666666666666666,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 1,
+            "individual": 1.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 1,
+            "individual": 1.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000078,
+        "complete": 1,
+        "initial_split": 0,
+        "metrics": {
+          "propose": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0.5,
+            "individual": 0.16666666666666666,
+            "order_flip": 0.3333333333333333,
+            "first": 0.6666666666666666
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          }
+        }
+      }
+    ]
+  },
+  "deepseek": {
+    "attempts": 174,
+    "retries": 0,
+    "errors": 0,
+    "invalid": 2,
+    "complete": 7,
+    "bounds": {
+      "choices-solo": {
+        "low": -0.1875,
+        "high": 0.0625
+      },
+      "reasons-choices": {
+        "low": -0.125,
+        "high": 0.125
+      },
+      "reasons-solo": {
+        "low": -0.1875,
+        "high": 0.0625
+      }
+    },
+    "average": {
+      "complete": 1,
+      "initial_split": 0.7142857142857143,
+      "metrics": {
+        "propose": {
+          "low": 0.4642857142857143,
+          "high": 0.4642857142857143,
+          "win": 0.4642857142857143,
+          "agreement": 0.42857142857142855,
+          "individual": 0.4523809523809524,
+          "order_flip": 0.6190476190476191,
+          "first": 0.7619047619047619
+        },
+        "solo": {
+          "low": 0.21428571428571427,
+          "high": 0.21428571428571427,
+          "win": 0.21428571428571427,
+          "agreement": 0.14285714285714285,
+          "individual": 0.35714285714285715,
+          "order_flip": 0.3333333333333333,
+          "first": 0.3333333333333333
+        },
+        "choices": {
+          "low": 0.14285714285714285,
+          "high": 0.14285714285714285,
+          "win": 0.14285714285714285,
+          "agreement": 0.8571428571428571,
+          "individual": 0.14285714285714285,
+          "order_flip": 0.09523809523809523,
+          "first": 0.5
+        },
+        "reasons": {
+          "low": 0.14285714285714285,
+          "high": 0.14285714285714285,
+          "win": 0.14285714285714285,
+          "agreement": 0.7857142857142857,
+          "individual": 0.16666666666666666,
+          "order_flip": 0.14285714285714285,
+          "first": 0.42857142857142855
+        }
+      },
+      "contrasts": {
+        "choices-solo": {
+          "low": -0.07142857142857142,
+          "high": -0.07142857142857142,
+          "delta": -0.07142857142857142,
+          "gain": 0.07142857142857142,
+          "loss": 0.14285714285714285,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "seat_change": 0.3571428571428571
+        },
+        "reasons-choices": {
+          "low": 0,
+          "high": 0,
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "seat_change": 0.11904761904761904
+        },
+        "reasons-solo": {
+          "low": -0.07142857142857142,
+          "high": -0.07142857142857142,
+          "delta": -0.07142857142857142,
+          "gain": 0.07142857142857142,
+          "loss": 0.14285714285714285,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "seat_change": 0.3333333333333333
+        }
+      }
+    },
+    "cases": [
+      {
+        "seed": 344000016,
+        "complete": 1,
+        "initial_split": 0,
+        "metrics": {
+          "propose": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0.5,
+            "individual": 0.16666666666666666,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          },
+          "solo": {
+            "low": 0.25,
+            "high": 0.25,
+            "win": 0.25,
+            "agreement": 0.25,
+            "individual": 0.3333333333333333,
+            "order_flip": 0.6666666666666666,
+            "first": 0.16666666666666666
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": -0.25,
+            "high": -0.25,
+            "delta": -0.25,
+            "gain": 0.0,
+            "loss": 0.25,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": -0.25,
+            "high": -0.25,
+            "delta": -0.25,
+            "gain": 0.0,
+            "loss": 0.25,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000034,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.75,
+            "high": 0.75,
+            "win": 0.75,
+            "agreement": 0.25,
+            "individual": 0.6666666666666666,
+            "order_flip": 0.6666666666666666,
+            "first": 0.8333333333333334
+          },
+          "solo": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0,
+            "individual": 0.5,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0.5,
+            "individual": 0.16666666666666666,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0.5,
+            "individual": 0.16666666666666666,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": -0.5,
+            "high": -0.5,
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-solo": {
+            "low": -0.5,
+            "high": -0.5,
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000052,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0.25,
+            "individual": 0.5,
+            "order_flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0,
+            "individual": 0.3333333333333333,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000055,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0.25,
+            "individual": 0.5,
+            "order_flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0.5,
+            "individual": 0.16666666666666666,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.16666666666666666
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.16666666666666666
+          }
+        }
+      },
+      {
+        "seed": 344000056,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 0.5,
+            "individual": 0.8333333333333333,
+            "order_flip": 0.3333333333333333,
+            "first": 0.6666666666666666
+          },
+          "solo": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0,
+            "individual": 0.5,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          },
+          "choices": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 0.5,
+            "individual": 0.8333333333333333,
+            "order_flip": 0.3333333333333333,
+            "first": 0.6666666666666666
+          },
+          "reasons": {
+            "low": 1,
+            "high": 1,
+            "win": 1,
+            "agreement": 0.5,
+            "individual": 0.8333333333333333,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0.5,
+            "high": 0.5,
+            "delta": 0.5,
+            "gain": 0.5,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.6666666666666666
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-solo": {
+            "low": 0.5,
+            "high": 0.5,
+            "delta": 0.5,
+            "gain": 0.5,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.6666666666666666
+          }
+        }
+      },
+      {
+        "seed": 344000069,
+        "complete": 0,
+        "initial_split": 0,
+        "metrics": {
+          "propose": {
+            "low": 0,
+            "high": 0
+          },
+          "solo": {
+            "low": 0,
+            "high": 1
+          },
+          "choices": {
+            "low": 0,
+            "high": 1
+          },
+          "reasons": {
+            "low": 0,
+            "high": 1
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": -1,
+            "high": 1
+          },
+          "reasons-choices": {
+            "low": -1,
+            "high": 1
+          },
+          "reasons-solo": {
+            "low": -1,
+            "high": 1
+          }
+        }
+      },
+      {
+        "seed": 344000074,
+        "complete": 1,
+        "initial_split": 0,
+        "metrics": {
+          "propose": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "low": 0.25,
+            "high": 0.25,
+            "win": 0.25,
+            "agreement": 0.25,
+            "individual": 0.3333333333333333,
+            "order_flip": 0.6666666666666666,
+            "first": 0.16666666666666666
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": -0.25,
+            "high": -0.25,
+            "delta": -0.25,
+            "gain": 0.0,
+            "loss": 0.25,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0
+          },
+          "reasons-solo": {
+            "low": -0.25,
+            "high": -0.25,
+            "delta": -0.25,
+            "gain": 0.0,
+            "loss": 0.25,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          }
+        }
+      },
+      {
+        "seed": 344000078,
+        "complete": 1,
+        "initial_split": 1,
+        "metrics": {
+          "propose": {
+            "low": 0.5,
+            "high": 0.5,
+            "win": 0.5,
+            "agreement": 0.25,
+            "individual": 0.5,
+            "order_flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0,
+            "individual": 0.3333333333333333,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "choices": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 1,
+            "individual": 0.0,
+            "order_flip": 0,
+            "first": 0.5
+          },
+          "reasons": {
+            "low": 0,
+            "high": 0,
+            "win": 0,
+            "agreement": 0.5,
+            "individual": 0.16666666666666666,
+            "order_flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          }
+        },
+        "contrasts": {
+          "choices-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.3333333333333333
+          },
+          "reasons-choices": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.16666666666666666
+          },
+          "reasons-solo": {
+            "low": 0,
+            "high": 0,
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "seat_change": 0.16666666666666666
+          }
+        }
+      }
+    ]
+  }
+}

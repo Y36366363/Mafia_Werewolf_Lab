@@ -1,0 +1,10 @@
+{
+  "parent":"9f3e07be1a4b458a06d6c3932610f918a017a6dc",
+  "smoke":345000000,
+  "online":346000000, "runs":8, "length":3072,
+  "eta":0.005, "explore":0.20, "snapshot":128,
+  "test":[347000000,4096], "stress":[348000000,3072],
+  "police":["protect","safe","lock","conditional","copy"],
+  "pool":["protect","safe","lock","conditional"],
+  "mafia":["joint","second","trail","prefix","late","watch","recipient"]
+}

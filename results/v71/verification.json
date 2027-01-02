@@ -1,0 +1,52 @@
+{
+  "games": {
+    "training": 24576,
+    "holdouts": 7168,
+    "follow_up": 5120
+  },
+  "providers": {
+    "gemini": [
+      192,
+      8
+    ],
+    "deepseek": [
+      174,
+      7
+    ]
+  },
+  "digests": {
+    "docs/council_v71.svg": "c033e054927ef3cd16d48b1eccdbfa530e3183409da2f6b16edffe66dfdbbdc5",
+    "results/v71/attribution.json": "46efbc15f40fa6f6d25e6c8c0eb2e7b6f5eaaff0cf07f2ce2f4141d76b806d54",
+    "results/v71/audit.json": "7b901c7ff203760eb9a138915501ca6dbd1df64a5541845a87e88250f78f72df",
+    "results/v71/freeze.json": "d2b25ddc3fa4912b044afbc55631125647902f4dc35f70b7f829b33366bfb9f2",
+    "results/v71/manifest.json": "1a8eb72611d13c7dbb65689bdc6fb86fc16ea3bfa273950ab73a40f7b36fc837",
+    "results/v71/summary.json": "cebefd01fc34fd649792600608d6d54bb83ec82ce97e55c1b5d2aa75d70ae0a2",
+    "results/v71_cases/freeze.json": "949c0878a829e1a8f621ff964681bb7541cf81aada0e260f8359c525cc8b8571",
+    "results/v71_cases/manifest.json": "4337ee1595e3fafd08d33c829a5fcd3b4d1bcdf113db3b742f48fea291872c31",
+    "results/v71_cases/pairs.json": "f3154c773e444adb344f531e06fb011fda5277d28f89d54ebce837ce51372fd0",
+    "results/v71_council/freeze.json": "5e7290c2872331e88222845a5d65c58f4cd0ff3482cd813384593047928403c6",
+    "results/v71_council/manifest.json": "cff86f1df4a8c13144532d30537cb5024e9fa89982b6359dbd0d9fd63728f25b",
+    "results/v71_council/minority.json": "8aa462ada448a892ed60ffac9ea87fe74940c406fca13feb59ce58dc7e0d202e",
+    "results/v71_council/summary.json": "16f91c4c90a191ea0eacffbb3eec46bde566d20c7b5f7f7ce96de64250ea50af",
+    "results/v71_local/freeze.json": "40de1bde00713d62149048d0c4b147afc4896761d443cf6096fa9c83bce083dd",
+    "results/v71_local/manifest.json": "a2864b9fbc624e62b48cfe16166a87d601b535ee4750f48c38ca55d127e89358",
+    "results/v71_local/summary.json": "dfa3f8163b78c667481779ad7bccd5150fce128fd796ae5831d37014beacf645",
+    "results/v71_repair/freeze.json": "2f872b618c5f1e31d4f246e2d1e7e31b915a6af7e484b6587b692ccc7f3d17d7",
+    "results/v71_repair/manifest.json": "60d01ff27c04e4ec524bc86cb0470a0d21f1decc3785985c465ffd81507ab1b7",
+    "results/v71_repair/summary.json": "aa77376686d4776fc26209b1934fd6043bb33bff19d9f09a09250048b97a8130",
+    "scripts/analyze_council_v71.py": "4379af9d9af3853737103430c76a770a67681f9c01786d7065aa9fcee522a5a7",
+    "scripts/analyze_mimic_v71.py": "a8326347a0715f869872ef021abdfb41d061296f3d1fe5408392e09bd9fce69f",
+    "scripts/analyze_repair_v71.py": "dbb6327a7652aa0a398e7f3429a527db458bc3e43201eb5ecd964e3f19b85543",
+    "scripts/attribution_v71.py": "ec3c53f203ea1a4e662c82fb47434d05e222239df97185631dcfec23f2d800bb",
+    "scripts/audit_mimic_v71.py": "1179d85e4bc9b5adc9a4bb9e5a1a57680e88b4c1aa433098b3b5ce0a83334d9a",
+    "scripts/council_cases_v71.py": "4564e65eb11de732340daf54ffe884037bb796650140d5d0d894966bae3a221e",
+    "scripts/council_v71.py": "f4e11d0c6beab05fefb233cc138121a208b58ff4409832698cde503cc31f8a81",
+    "scripts/figures_v71.py": "ad5b567a24ea710b87b2daf97f1288bb5e481ea4d7f55d668bea8062be2c2f27",
+    "scripts/local_council_v71.py": "26897fe6bca0489702f302c2aed41d26f61e35cdf64b9b46f75d2af9bc65057b",
+    "scripts/mimic_v71.py": "c32a5dc0a4642f91521c53187fedc7042d3292dabd56f319b4b40ccb23402b1b",
+    "scripts/minority_v71.py": "f48a134586af54a9d02286212220be5466ad273eafe8a4d2ba3257b6bd7e9914",
+    "scripts/repair_v71.py": "68c2a2f7242a6f2d0202bcb9198c66efb17fd10ee7f1bac7863fc071b918737d",
+    "scripts/verify_mimic_v71.py": "97374ef4b9ac7fa7c9fe80d3645179a972bc1ad6c53b71a0bf87fbc19eb3460b",
+    "tests/test_mimic_v71.py": "729207933bf6572ccd4e9ac1b73b3f7c4c42cc6411af1547ba88d5d8e8370106"
+  }
+}
