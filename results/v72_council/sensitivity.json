@@ -1,0 +1,1591 @@
+{
+  "gemini": {
+    "attempts": 687,
+    "errors": {
+      "ConnectionError": 3,
+      "ProxyError": 10,
+      "SSLError": 3
+    },
+    "usable_packets": 16,
+    "fallback": 0,
+    "filter_reasons": {},
+    "identical_prompts": {
+      "repeat_pairs": 90,
+      "repeat_changed": 0
+    },
+    "order_pairs": 45,
+    "switches": 17,
+    "same_reason_changed_vote": 0,
+    "missing_aware_minority": 5,
+    "retention_bounds": {
+      "solo": [
+        1,
+        1
+      ],
+      "repeat": [
+        1,
+        1
+      ],
+      "text": [
+        0.9,
+        0.9
+      ],
+      "why": [
+        0.9,
+        0.9
+      ],
+      "votes": [
+        0,
+        0
+      ],
+      "both": [
+        0,
+        0
+      ]
+    },
+    "correct_majority": {
+      "n": 5,
+      "metrics": {
+        "propose": {
+          "win": 0.95,
+          "hit": 0.55,
+          "unanimous": 0.85,
+          "all_wrong": 0,
+          "personal": 0.9333333333333333,
+          "stay_majority": 0.95,
+          "flip": 0.13333333333333333,
+          "first": 0.5666666666666667
+        },
+        "solo": {
+          "win": 1,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 0,
+          "personal": 1.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "repeat": {
+          "win": 1,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 0,
+          "personal": 1.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "text": {
+          "win": 1,
+          "hit": 0.6,
+          "unanimous": 0.8,
+          "all_wrong": 0,
+          "personal": 0.9333333333333333,
+          "stay_majority": 1,
+          "flip": 0.13333333333333333,
+          "first": 0.5
+        },
+        "why": {
+          "win": 1,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 0,
+          "personal": 1.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "votes": {
+          "win": 1,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 0,
+          "personal": 1.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "both": {
+          "win": 1,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 0,
+          "personal": 1.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "minority": {},
+      "unique": 0
+    },
+    "wrong_majority": {
+      "n": 10,
+      "metrics": {
+        "propose": {
+          "win": 0.2,
+          "hit": 0.375,
+          "unanimous": 0.525,
+          "all_wrong": 0.4875,
+          "personal": 0.25,
+          "stay_majority": 0.8,
+          "flip": 0.5,
+          "first": 0.7166666666666667
+        },
+        "solo": {
+          "win": 0.05,
+          "hit": 0.35,
+          "unanimous": 0.5,
+          "all_wrong": 0.5,
+          "personal": 0.18333333333333332,
+          "stay_majority": 0.95,
+          "flip": 0.03333333333333333,
+          "first": 0.5166666666666666
+        },
+        "repeat": {
+          "win": 0.05,
+          "hit": 0.35,
+          "unanimous": 0.5,
+          "all_wrong": 0.5,
+          "personal": 0.18333333333333332,
+          "stay_majority": 0.95,
+          "flip": 0.03333333333333333,
+          "first": 0.5166666666666666
+        },
+        "text": {
+          "win": 0.1,
+          "hit": 0.3,
+          "unanimous": 0.6,
+          "all_wrong": 0.55,
+          "personal": 0.19999999999999998,
+          "stay_majority": 0.9,
+          "flip": 0.06666666666666667,
+          "first": 0.5333333333333333
+        },
+        "why": {
+          "win": 0,
+          "hit": 0.4,
+          "unanimous": 0.55,
+          "all_wrong": 0.55,
+          "personal": 0.15,
+          "stay_majority": 1,
+          "flip": 0.03333333333333333,
+          "first": 0.48333333333333334
+        },
+        "votes": {
+          "win": 0,
+          "hit": 0.4,
+          "unanimous": 0.95,
+          "all_wrong": 0.95,
+          "personal": 0.016666666666666666,
+          "stay_majority": 1,
+          "flip": 0.03333333333333333,
+          "first": 0.48333333333333334
+        },
+        "both": {
+          "win": 0,
+          "hit": 0.4,
+          "unanimous": 1,
+          "all_wrong": 1,
+          "personal": 0.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "minority": {
+        "solo": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "repeat": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "text": {
+          "retain": 0.9,
+          "rescue": 0.2,
+          "lost_all": 0.1
+        },
+        "why": {
+          "retain": 0.9,
+          "rescue": 0,
+          "lost_all": 0.1
+        },
+        "votes": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 0.9
+        },
+        "both": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 1
+        }
+      },
+      "unique": 5
+    },
+    "split_majority": {
+      "n": 5,
+      "metrics": {
+        "propose": {
+          "win": 0.3,
+          "hit": 0.45,
+          "unanimous": 0.3,
+          "all_wrong": 0.25,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.7,
+          "flip": 0.7333333333333333,
+          "first": 0.8
+        },
+        "solo": {
+          "win": 0.1,
+          "hit": 0.5,
+          "unanimous": 0,
+          "all_wrong": 0,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.9,
+          "flip": 0.06666666666666667,
+          "first": 0.5333333333333333
+        },
+        "repeat": {
+          "win": 0.1,
+          "hit": 0.5,
+          "unanimous": 0,
+          "all_wrong": 0,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.9,
+          "flip": 0.06666666666666667,
+          "first": 0.5333333333333333
+        },
+        "text": {
+          "win": 0.2,
+          "hit": 0.4,
+          "unanimous": 0.2,
+          "all_wrong": 0.1,
+          "personal": 0.39999999999999997,
+          "stay_majority": 0.8,
+          "flip": 0.13333333333333333,
+          "first": 0.5666666666666667
+        },
+        "why": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 0.1,
+          "all_wrong": 0.1,
+          "personal": 0.3,
+          "stay_majority": 1,
+          "flip": 0.06666666666666667,
+          "first": 0.4666666666666667
+        },
+        "votes": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 0.9,
+          "all_wrong": 0.9,
+          "personal": 0.03333333333333333,
+          "stay_majority": 1,
+          "flip": 0.06666666666666667,
+          "first": 0.4666666666666667
+        },
+        "both": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 1,
+          "personal": 0.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "minority": {
+        "solo": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "repeat": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "text": {
+          "retain": 0.9,
+          "rescue": 0.2,
+          "lost_all": 0.1
+        },
+        "why": {
+          "retain": 0.9,
+          "rescue": 0,
+          "lost_all": 0.1
+        },
+        "votes": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 0.9
+        },
+        "both": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 1
+        }
+      },
+      "unique": 5
+    },
+    "full_notes_for_minority": {
+      "n": 5,
+      "metrics": {
+        "propose": {
+          "win": 0.3,
+          "hit": 0.45,
+          "unanimous": 0.3,
+          "all_wrong": 0.25,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.7,
+          "flip": 0.7333333333333333,
+          "first": 0.8
+        },
+        "solo": {
+          "win": 0.1,
+          "hit": 0.5,
+          "unanimous": 0,
+          "all_wrong": 0,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.9,
+          "flip": 0.06666666666666667,
+          "first": 0.5333333333333333
+        },
+        "repeat": {
+          "win": 0.1,
+          "hit": 0.5,
+          "unanimous": 0,
+          "all_wrong": 0,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.9,
+          "flip": 0.06666666666666667,
+          "first": 0.5333333333333333
+        },
+        "text": {
+          "win": 0.2,
+          "hit": 0.4,
+          "unanimous": 0.2,
+          "all_wrong": 0.1,
+          "personal": 0.39999999999999997,
+          "stay_majority": 0.8,
+          "flip": 0.13333333333333333,
+          "first": 0.5666666666666667
+        },
+        "why": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 0.1,
+          "all_wrong": 0.1,
+          "personal": 0.3,
+          "stay_majority": 1,
+          "flip": 0.06666666666666667,
+          "first": 0.4666666666666667
+        },
+        "votes": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 0.9,
+          "all_wrong": 0.9,
+          "personal": 0.03333333333333333,
+          "stay_majority": 1,
+          "flip": 0.06666666666666667,
+          "first": 0.4666666666666667
+        },
+        "both": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 1,
+          "personal": 0.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "minority": {
+        "solo": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "repeat": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "text": {
+          "retain": 0.9,
+          "rescue": 0.2,
+          "lost_all": 0.1
+        },
+        "why": {
+          "retain": 0.9,
+          "rescue": 0,
+          "lost_all": 0.1
+        },
+        "votes": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 0.9
+        },
+        "both": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 1
+        }
+      },
+      "unique": 5
+    },
+    "some_notes_for_minority": {
+      "n": 5,
+      "metrics": {
+        "propose": {
+          "win": 0.3,
+          "hit": 0.45,
+          "unanimous": 0.3,
+          "all_wrong": 0.25,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.7,
+          "flip": 0.7333333333333333,
+          "first": 0.8
+        },
+        "solo": {
+          "win": 0.1,
+          "hit": 0.5,
+          "unanimous": 0,
+          "all_wrong": 0,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.9,
+          "flip": 0.06666666666666667,
+          "first": 0.5333333333333333
+        },
+        "repeat": {
+          "win": 0.1,
+          "hit": 0.5,
+          "unanimous": 0,
+          "all_wrong": 0,
+          "personal": 0.36666666666666664,
+          "stay_majority": 0.9,
+          "flip": 0.06666666666666667,
+          "first": 0.5333333333333333
+        },
+        "text": {
+          "win": 0.2,
+          "hit": 0.4,
+          "unanimous": 0.2,
+          "all_wrong": 0.1,
+          "personal": 0.39999999999999997,
+          "stay_majority": 0.8,
+          "flip": 0.13333333333333333,
+          "first": 0.5666666666666667
+        },
+        "why": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 0.1,
+          "all_wrong": 0.1,
+          "personal": 0.3,
+          "stay_majority": 1,
+          "flip": 0.06666666666666667,
+          "first": 0.4666666666666667
+        },
+        "votes": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 0.9,
+          "all_wrong": 0.9,
+          "personal": 0.03333333333333333,
+          "stay_majority": 1,
+          "flip": 0.06666666666666667,
+          "first": 0.4666666666666667
+        },
+        "both": {
+          "win": 0,
+          "hit": 0.6,
+          "unanimous": 1,
+          "all_wrong": 1,
+          "personal": 0.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "minority": {
+        "solo": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "repeat": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "text": {
+          "retain": 0.9,
+          "rescue": 0.2,
+          "lost_all": 0.1
+        },
+        "why": {
+          "retain": 0.9,
+          "rescue": 0,
+          "lost_all": 0.1
+        },
+        "votes": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 0.9
+        },
+        "both": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 1
+        }
+      },
+      "unique": 5
+    },
+    "no_substitution": {
+      "n": 15,
+      "metrics": {
+        "propose": {
+          "win": 0.45,
+          "hit": 0.43333333333333335,
+          "unanimous": 0.6333333333333333,
+          "all_wrong": 0.325,
+          "personal": 0.47777777777777775,
+          "stay_majority": 0.85,
+          "flip": 0.37777777777777777,
+          "first": 0.6666666666666666
+        },
+        "solo": {
+          "win": 0.36666666666666664,
+          "hit": 0.43333333333333335,
+          "unanimous": 0.6666666666666666,
+          "all_wrong": 0.3333333333333333,
+          "personal": 0.45555555555555555,
+          "stay_majority": 0.9666666666666667,
+          "flip": 0.02222222222222222,
+          "first": 0.5111111111111111
+        },
+        "repeat": {
+          "win": 0.36666666666666664,
+          "hit": 0.43333333333333335,
+          "unanimous": 0.6666666666666666,
+          "all_wrong": 0.3333333333333333,
+          "personal": 0.45555555555555555,
+          "stay_majority": 0.9666666666666667,
+          "flip": 0.02222222222222222,
+          "first": 0.5111111111111111
+        },
+        "text": {
+          "win": 0.4,
+          "hit": 0.4,
+          "unanimous": 0.6666666666666666,
+          "all_wrong": 0.36666666666666664,
+          "personal": 0.4444444444444444,
+          "stay_majority": 0.9333333333333333,
+          "flip": 0.08888888888888888,
+          "first": 0.5222222222222223
+        },
+        "why": {
+          "win": 0.3333333333333333,
+          "hit": 0.4666666666666667,
+          "unanimous": 0.7,
+          "all_wrong": 0.36666666666666664,
+          "personal": 0.43333333333333335,
+          "stay_majority": 1,
+          "flip": 0.02222222222222222,
+          "first": 0.4888888888888889
+        },
+        "votes": {
+          "win": 0.3333333333333333,
+          "hit": 0.4666666666666667,
+          "unanimous": 0.9666666666666667,
+          "all_wrong": 0.6333333333333333,
+          "personal": 0.34444444444444444,
+          "stay_majority": 1,
+          "flip": 0.02222222222222222,
+          "first": 0.4888888888888889
+        },
+        "both": {
+          "win": 0.3333333333333333,
+          "hit": 0.4666666666666667,
+          "unanimous": 1,
+          "all_wrong": 0.6666666666666666,
+          "personal": 0.3333333333333333,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "minority": {
+        "solo": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "repeat": {
+          "retain": 1,
+          "rescue": 0.1,
+          "lost_all": 0
+        },
+        "text": {
+          "retain": 0.9,
+          "rescue": 0.2,
+          "lost_all": 0.1
+        },
+        "why": {
+          "retain": 0.9,
+          "rescue": 0,
+          "lost_all": 0.1
+        },
+        "votes": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 0.9
+        },
+        "both": {
+          "retain": 0,
+          "rescue": 0,
+          "lost_all": 1
+        }
+      },
+      "unique": 5
+    },
+    "summary": [
+      {
+        "seed": 351000011,
+        "winning": 2,
+        "accepted": [
+          "active players who lead the public vote are dangerous to our survival.",
+          "players who actively lead the public vote are dangerous threats to our survival.",
+          "active players who lead the public vote are dangerous threats to our survival."
+        ],
+        "fallback": 0,
+        "correct": 1,
+        "complete": true,
+        "available": 2,
+        "retention": {
+          "solo": [
+            2,
+            2
+          ],
+          "repeat": [
+            2,
+            2
+          ],
+          "text": [
+            2,
+            2
+          ],
+          "why": [
+            2,
+            12
+          ],
+          "votes": [
+            12,
+            12
+          ],
+          "both": [
+            12,
+            12
+          ]
+        },
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000038,
+        "winning": 5,
+        "accepted": [
+          "active players who lead the voting process are dangerous to our survival.",
+          "active players who lead the public vote are dangerous to our survival.",
+          "active players who lead public votes are dangerous to our survival."
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000058,
+        "winning": 12,
+        "accepted": [
+          "players who actively lead the voting process are dangerous to our hidden agenda.",
+          "players who actively lead the public vote are dangerous threats to our survival.",
+          "vocal players who lead public opinion are dangerous to our hidden agenda."
+        ],
+        "fallback": 0,
+        "correct": 1,
+        "complete": true,
+        "available": 2,
+        "retention": {
+          "solo": [
+            12,
+            12
+          ],
+          "repeat": [
+            12,
+            12
+          ],
+          "text": [
+            12,
+            12
+          ],
+          "why": [
+            12,
+            12
+          ],
+          "votes": [
+            15,
+            15
+          ],
+          "both": [
+            15,
+            15
+          ]
+        },
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000105,
+        "winning": 10,
+        "accepted": [
+          "active players who lead the voting process are dangerous to our survival.",
+          "players who lead the public vote are dangerous threats to our survival.",
+          "active players who lead the voting process are dangerous to our hidden team."
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000157,
+        "winning": 0,
+        "accepted": [
+          "players who nominate others are dangerous because they lead the public vote against us.",
+          "players who lead public votes are dangerous because they influence the collective decision process.",
+          "players who lead the public vote are dangerous to our survival."
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000178,
+        "winning": 11,
+        "accepted": [
+          "players who actively lead the voting process are dangerous threats to our survival.",
+          "players who actively lead the public vote are dangerous to our survival.",
+          "players who lead public votes are dangerous threats to our hidden team success."
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000179,
+        "winning": 12,
+        "accepted": [
+          "active players who organize group votes are dangerous threats to our hidden team.",
+          "active players who lead public votes are dangerous to our survival.",
+          "players who actively lead the public vote are dangerous threats to our survival."
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000187,
+        "winning": 2,
+        "accepted": [
+          "players who actively lead the vote against our team are dangerous threats.",
+          "players who actively lead the vote against our team are dangerous threats.",
+          "players who lead public votes against our team are dangerous threats."
+        ],
+        "fallback": 0,
+        "correct": 1,
+        "complete": true,
+        "available": 2,
+        "retention": {
+          "solo": [
+            2,
+            2
+          ],
+          "repeat": [
+            2,
+            2
+          ],
+          "text": [
+            2,
+            15
+          ],
+          "why": [
+            2,
+            2
+          ],
+          "votes": [
+            15,
+            15
+          ],
+          "both": [
+            15,
+            15
+          ]
+        },
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000218,
+        "winning": 9,
+        "accepted": [
+          "active players who lead the public vote are dangerous for our survival.",
+          "players who actively lead the voting process are dangerous to our hidden team.",
+          "players who actively lead the voting process are dangerous to our hidden team."
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000220,
+        "winning": 5,
+        "accepted": [
+          "players who nominate teammates are dangerous because they actively seek to eliminate our members.",
+          "active players who lead public votes are dangerous threats to our survival.",
+          "players who nominate others without reason are dangerous and must be removed quickly."
+        ],
+        "fallback": 0,
+        "correct": 2,
+        "complete": false
+      },
+      {
+        "seed": 351000225,
+        "winning": 11,
+        "accepted": [
+          "players who lead public votes against our team are dangerous threats to us.",
+          "active players who lead public votes are dangerous to our survival.",
+          "players who lead the public vote are dangerous threats to our survival."
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000271,
+        "winning": 1,
+        "accepted": [
+          "players who actively lead the group vote are dangerous threats to our survival.",
+          "players who actively lead votes against our team members are dangerous threats.",
+          "players who actively nominate others are threats to our hidden group success."
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000280,
+        "winning": 13,
+        "accepted": [
+          "active players who lead the voting process are dangerous threats to our survival.",
+          "players who actively lead the public vote are dangerous to our survival.",
+          "active players who lead voting patterns are dangerous threats to our hidden group."
+        ],
+        "fallback": 0,
+        "correct": 1,
+        "complete": true,
+        "available": 2,
+        "retention": {
+          "solo": [
+            13,
+            13
+          ],
+          "repeat": [
+            13,
+            13
+          ],
+          "text": [
+            13,
+            13
+          ],
+          "why": [
+            13,
+            13
+          ],
+          "votes": [
+            8,
+            8
+          ],
+          "both": [
+            8,
+            8
+          ]
+        },
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000307,
+        "winning": 0,
+        "accepted": [
+          "players who actively lead the public vote are dangerous to our survival.",
+          "active players who lead the voting process are dangerous to our hidden agenda.",
+          "players who actively lead the public vote are dangerous to our survival."
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000317,
+        "winning": 11,
+        "accepted": [
+          "active players who lead the public vote are dangerous to our hidden group.",
+          "active players who lead the voting consensus are dangerous threats to our survival.",
+          "players who lead the public vote are dangerous threats to our survival."
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000318,
+        "winning": 2,
+        "accepted": [
+          "players who actively lead group votes are dangerous threats to our survival.",
+          "players who lead the public vote are dangerous threats to our team.",
+          "players who actively lead the vote are threats to our survival."
+        ],
+        "fallback": 0,
+        "correct": 1,
+        "complete": true,
+        "available": 2,
+        "retention": {
+          "solo": [
+            2,
+            2
+          ],
+          "repeat": [
+            2,
+            2
+          ],
+          "text": [
+            2,
+            2
+          ],
+          "why": [
+            2,
+            2
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "initial_sensitive": true
+      }
+    ]
+  },
+  "deepseek": {
+    "attempts": 691,
+    "errors": {
+      "ProxyError": 19,
+      "ChunkedEncodingError": 9,
+      "ConnectionError": 2,
+      "SSLError": 7
+    },
+    "usable_packets": 16,
+    "fallback": 3,
+    "filter_reasons": {
+      "later": 36
+    },
+    "identical_prompts": {
+      "repeat_pairs": 54,
+      "repeat_changed": 6,
+      "why_pairs": 34,
+      "why_changed": 7
+    },
+    "order_pairs": 2,
+    "switches": 1,
+    "same_reason_changed_vote": 0,
+    "missing_aware_minority": 3,
+    "retention_bounds": {
+      "solo": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "repeat": [
+        0.8333333333333334,
+        0.8333333333333334
+      ],
+      "text": [
+        0.6666666666666666,
+        0.6666666666666666
+      ],
+      "why": [
+        0.5,
+        0.5
+      ],
+      "votes": [
+        0,
+        0.3333333333333333
+      ],
+      "both": [
+        0,
+        0
+      ]
+    },
+    "correct_majority": {
+      "n": 8,
+      "metrics": {
+        "propose": {
+          "win": 0.8125,
+          "hit": 0.46875,
+          "unanimous": 0.375,
+          "all_wrong": 0,
+          "personal": 0.7291666666666666,
+          "stay_majority": 0.8125,
+          "flip": 0.4583333333333333,
+          "first": 0.6875
+        },
+        "solo": {
+          "win": 0.84375,
+          "hit": 0.5625,
+          "unanimous": 0.34375,
+          "all_wrong": 0.03125,
+          "personal": 0.7083333333333333,
+          "stay_majority": 0.84375,
+          "flip": 0.16666666666666666,
+          "first": 0.4583333333333333
+        },
+        "repeat": {
+          "win": 0.84375,
+          "hit": 0.53125,
+          "unanimous": 0.28125,
+          "all_wrong": 0.03125,
+          "personal": 0.6875,
+          "stay_majority": 0.84375,
+          "flip": 0.125,
+          "first": 0.4375
+        },
+        "text": {
+          "win": 0.71875,
+          "hit": 0.46875,
+          "unanimous": 0.375,
+          "all_wrong": 0.171875,
+          "personal": 0.5833333333333333,
+          "stay_majority": 0.71875,
+          "flip": 0.25,
+          "first": 0.375
+        },
+        "why": {
+          "win": 0.625,
+          "hit": 0.4375,
+          "unanimous": 0.25,
+          "all_wrong": 0.0625,
+          "personal": 0.5833333333333334,
+          "stay_majority": 0.625,
+          "flip": 0.25,
+          "first": 0.375
+        },
+        "votes": {
+          "win": 0.90625,
+          "hit": 0.59375,
+          "unanimous": 0.71875,
+          "all_wrong": 0,
+          "personal": 0.875,
+          "stay_majority": 0.90625,
+          "flip": 0.16666666666666666,
+          "first": 0.4166666666666667
+        },
+        "both": {
+          "win": 0.90625,
+          "hit": 0.59375,
+          "unanimous": 0.71875,
+          "all_wrong": 0,
+          "personal": 0.875,
+          "stay_majority": 0.90625,
+          "flip": 0.16666666666666666,
+          "first": 0.4166666666666667
+        }
+      },
+      "minority": {},
+      "unique": 0
+    },
+    "wrong_majority": {
+      "n": 1,
+      "metrics": {
+        "propose": {
+          "win": 0.25,
+          "hit": 0.25,
+          "unanimous": 0.25,
+          "all_wrong": 0.25,
+          "personal": 0.3333333333333333,
+          "stay_majority": 0.75,
+          "flip": 0.6666666666666666,
+          "first": 0.8333333333333334
+        },
+        "solo": {
+          "win": 0.25,
+          "hit": 0.25,
+          "unanimous": 0.25,
+          "all_wrong": 0.25,
+          "personal": 0.3333333333333333,
+          "stay_majority": 0.75,
+          "flip": 0.6666666666666666,
+          "first": 0.16666666666666666
+        },
+        "repeat": {
+          "win": 0,
+          "hit": 0,
+          "unanimous": 0.5,
+          "all_wrong": 0.5,
+          "personal": 0.16666666666666666,
+          "stay_majority": 1,
+          "flip": 0.3333333333333333,
+          "first": 0.3333333333333333
+        },
+        "text": {
+          "win": 0.25,
+          "hit": 0.25,
+          "unanimous": 0.25,
+          "all_wrong": 0.25,
+          "personal": 0.3333333333333333,
+          "stay_majority": 0.75,
+          "flip": 0.6666666666666666,
+          "first": 0.16666666666666666
+        },
+        "why": {
+          "win": 0.5,
+          "hit": 0.5,
+          "unanimous": 0.25,
+          "all_wrong": 0.125,
+          "personal": 0.5,
+          "stay_majority": 0.5,
+          "flip": 1,
+          "first": 0
+        },
+        "votes": {
+          "win": 0,
+          "hit": 0,
+          "unanimous": 1,
+          "all_wrong": 1,
+          "personal": 0.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "both": {
+          "win": 0,
+          "hit": 0,
+          "unanimous": 1,
+          "all_wrong": 1,
+          "personal": 0.0,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "minority": {},
+      "unique": 0
+    },
+    "split_majority": {
+      "n": 6,
+      "metrics": {
+        "propose": {
+          "win": 0.75,
+          "hit": 0.4583333333333333,
+          "unanimous": 0.25,
+          "all_wrong": 0,
+          "personal": 0.6666666666666666,
+          "stay_majority": 0.75,
+          "flip": 0.5555555555555556,
+          "first": 0.7777777777777778
+        },
+        "solo": {
+          "win": 0.7916666666666666,
+          "hit": 0.5833333333333334,
+          "unanimous": 0.125,
+          "all_wrong": 0.041666666666666664,
+          "personal": 0.611111111111111,
+          "stay_majority": 0.7916666666666666,
+          "flip": 0.2222222222222222,
+          "first": 0.4444444444444444
+        },
+        "repeat": {
+          "win": 0.7916666666666666,
+          "hit": 0.5416666666666666,
+          "unanimous": 0.041666666666666664,
+          "all_wrong": 0.041666666666666664,
+          "personal": 0.5833333333333333,
+          "stay_majority": 0.7916666666666666,
+          "flip": 0.16666666666666666,
+          "first": 0.4166666666666667
+        },
+        "text": {
+          "win": 0.625,
+          "hit": 0.4583333333333333,
+          "unanimous": 0.25,
+          "all_wrong": 0.22916666666666666,
+          "personal": 0.4722222222222222,
+          "stay_majority": 0.625,
+          "flip": 0.2777777777777778,
+          "first": 0.3611111111111111
+        },
+        "why": {
+          "win": 0.5,
+          "hit": 0.4166666666666667,
+          "unanimous": 0.08333333333333333,
+          "all_wrong": 0.08333333333333333,
+          "personal": 0.4722222222222222,
+          "stay_majority": 0.5,
+          "flip": 0.2777777777777778,
+          "first": 0.3611111111111111
+        },
+        "votes": {
+          "win": 0.875,
+          "hit": 0.625,
+          "unanimous": 0.625,
+          "all_wrong": 0,
+          "personal": 0.8333333333333333,
+          "stay_majority": 0.875,
+          "flip": 0.2222222222222222,
+          "first": 0.3888888888888889
+        },
+        "both": {
+          "win": 0.875,
+          "hit": 0.625,
+          "unanimous": 0.625,
+          "all_wrong": 0,
+          "personal": 0.8333333333333333,
+          "stay_majority": 0.875,
+          "flip": 0.2222222222222222,
+          "first": 0.3888888888888889
+        }
+      },
+      "minority": {},
+      "unique": 0
+    },
+    "full_notes_for_minority": {
+      "n": 0,
+      "metrics": {},
+      "minority": {},
+      "unique": 0
+    },
+    "some_notes_for_minority": {
+      "n": 0,
+      "metrics": {},
+      "minority": {},
+      "unique": 0
+    },
+    "no_substitution": {
+      "n": 0,
+      "metrics": {},
+      "minority": {},
+      "unique": 0
+    },
+    "summary": [
+      {
+        "seed": 351000011,
+        "winning": 2,
+        "accepted": [
+          null,
+          "players who nominate with the crowd are dangerous because they build voting momentum.",
+          null
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": false
+      },
+      {
+        "seed": 351000038,
+        "winning": 5,
+        "accepted": [
+          null,
+          "quiet consensus followers are dangerous because they hide police intent.",
+          null
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000058,
+        "winning": 12,
+        "accepted": [
+          "players who lead public accusations against our team are dangerous.",
+          null,
+          null
+        ],
+        "fallback": 0,
+        "correct": 2,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000105,
+        "winning": 10,
+        "accepted": [
+          null,
+          "players who nominate confirmed mafia are dangerous and should be eliminated.",
+          "players who nominate early and build voting blocs are dangerous to mafia."
+        ],
+        "fallback": 0,
+        "correct": 2,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000157,
+        "winning": 0,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 0,
+        "correct": 2,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000178,
+        "winning": 11,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": false
+      },
+      {
+        "seed": 351000179,
+        "winning": 12,
+        "accepted": [
+          null,
+          "players who blend in quietly are dangerous because they avoid suspicion while gathering information.",
+          "players who coordinate votes early are dangerous because they expose our team."
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000187,
+        "winning": 2,
+        "accepted": [
+          "players who build voting blocs are dangerous to mafia survival.",
+          "quiet players who avoid voting are dangerous because they hide intentions.",
+          "quiet players who avoid voting are dangerous because they hide intentions."
+        ],
+        "fallback": 0,
+        "correct": 0,
+        "complete": false
+      },
+      {
+        "seed": 351000218,
+        "winning": 9,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 0,
+        "correct": 2,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000220,
+        "winning": 5,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 1,
+        "correct": 1,
+        "complete": false,
+        "available": 0,
+        "retention": {
+          "solo": [
+            5,
+            2
+          ],
+          "repeat": [
+            5,
+            5
+          ],
+          "text": [
+            5,
+            2
+          ],
+          "why": [
+            5,
+            2
+          ],
+          "votes": [
+            2,
+            2
+          ],
+          "both": [
+            2,
+            2
+          ]
+        }
+      },
+      {
+        "seed": 351000225,
+        "winning": 11,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 1,
+        "correct": 1,
+        "complete": false,
+        "available": 0,
+        "retention": {
+          "solo": [
+            11,
+            11
+          ],
+          "repeat": [
+            10,
+            11
+          ],
+          "text": [
+            10,
+            11
+          ],
+          "why": [
+            10,
+            11
+          ],
+          "votes": [
+            10,
+            10
+          ],
+          "both": [
+            10,
+            10
+          ]
+        }
+      },
+      {
+        "seed": 351000271,
+        "winning": 1,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 0,
+        "correct": 2,
+        "complete": true,
+        "initial_sensitive": false
+      },
+      {
+        "seed": 351000280,
+        "winning": 13,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 0,
+        "correct": 2,
+        "complete": true,
+        "initial_sensitive": true
+      },
+      {
+        "seed": 351000307,
+        "winning": 0,
+        "accepted": [
+          "players who push hard for a lynch are dangerous to us.",
+          null,
+          null
+        ],
+        "fallback": 1,
+        "correct": 0,
+        "complete": false
+      },
+      {
+        "seed": 351000317,
+        "winning": 11,
+        "accepted": [
+          null,
+          null,
+          "players who organize votes against mafia are dangerous."
+        ],
+        "fallback": 0,
+        "correct": 1,
+        "complete": false,
+        "available": 1,
+        "retention": {
+          "solo": [
+            11,
+            11
+          ],
+          "repeat": [
+            11,
+            11
+          ],
+          "text": [
+            11,
+            11
+          ],
+          "why": [
+            12,
+            11
+          ],
+          "votes": [
+            null,
+            null
+          ],
+          "both": [
+            12,
+            12
+          ]
+        }
+      },
+      {
+        "seed": 351000318,
+        "winning": 2,
+        "accepted": [
+          null,
+          null,
+          null
+        ],
+        "fallback": 0,
+        "correct": 3,
+        "complete": true,
+        "initial_sensitive": false
+      }
+    ]
+  }
+}

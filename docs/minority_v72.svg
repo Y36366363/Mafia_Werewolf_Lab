@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="595" viewBox="0 0 1140 595" role="img" aria-labelledby="title desc">
+<title id="title">How often does a lone correct vote survive?</title>
+<desc id="desc">Left measures retention by the only initial winner. Right measures a correct majority on the very same deals.</desc>
+<rect width="100%" height="100%" fill="#f8fafb"/>
+<text x="26" y="31" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#15685e" text-anchor="start">V72    /    THREE-SEAT MAFIA COUNCIL</text>
+<text x="26" y="71" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e3448" text-anchor="start">Keeping a correct vote and winning the majority</text>
+<text x="26" y="103" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1e3448" text-anchor="start">Only complete deals that started with one correct vote. Values average all eight ballot-order combinations.</text>
+<text x="148" y="148" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#15685e" text-anchor="start">Original voter stays correct</text>
+<text x="193" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Solo</text>
+<text x="287" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Neutral</text>
+<text x="381" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Reason</text>
+<text x="475" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Vote</text>
+<text x="569" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Both</text>
+<text x="640" y="148" font-family="Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#345985" text-anchor="start">Team switches to the winning target</text>
+<text x="685" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Solo</text>
+<text x="779" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Neutral</text>
+<text x="873" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Reason</text>
+<text x="967" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Vote</text>
+<text x="1061" y="180" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="middle">Both</text>
+<text x="26" y="214" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="start">Gemini   /   5 deals</text>
+<text x="26" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">351000011</text>
+<rect x="148" y="226" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="193" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="242" y="226" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="287" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="336" y="226" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.53"/>
+<text x="381" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">50%</text>
+<rect x="430" y="226" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="475" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="524" y="226" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="569" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="640" y="226" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="685" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="734" y="226" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="779" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="828" y="226" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="873" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="922" y="226" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="967" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="1016" y="226" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="1061" y="249" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<text x="26" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">351000058</text>
+<rect x="148" y="268" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="193" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="242" y="268" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="287" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="336" y="268" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="381" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="430" y="268" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="475" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="524" y="268" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="569" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="640" y="268" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="685" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="734" y="268" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="779" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="828" y="268" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="873" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="922" y="268" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="967" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="1016" y="268" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="1061" y="291" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<text x="26" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">351000187</text>
+<rect x="148" y="310" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="193" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="242" y="310" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.53"/>
+<text x="287" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">50%</text>
+<rect x="336" y="310" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="381" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="430" y="310" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="475" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="524" y="310" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="569" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="640" y="310" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="685" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="734" y="310" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="779" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="828" y="310" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="873" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="922" y="310" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="967" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="1016" y="310" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="1061" y="333" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<text x="26" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">351000280</text>
+<rect x="148" y="352" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="193" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="242" y="352" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="287" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="336" y="352" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="381" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="430" y="352" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="475" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="524" y="352" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="569" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="640" y="352" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="685" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="734" y="352" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="779" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="828" y="352" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="873" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="922" y="352" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="967" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="1016" y="352" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="1061" y="375" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<text x="26" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">351000318</text>
+<rect x="148" y="394" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="193" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="242" y="394" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="287" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="336" y="394" width="89" height="35" rx="5" fill="#13776c" fill-opacity="1.0"/>
+<text x="381" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="430" y="394" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="475" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="524" y="394" width="89" height="35" rx="5" fill="#13776c" fill-opacity="0.06"/>
+<text x="569" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="640" y="394" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.53"/>
+<text x="685" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">50%</text>
+<rect x="734" y="394" width="89" height="35" rx="5" fill="#305d95" fill-opacity="1.0"/>
+<text x="779" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">100%</text>
+<rect x="828" y="394" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="873" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="922" y="394" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="967" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<rect x="1016" y="394" width="89" height="35" rx="5" fill="#305d95" fill-opacity="0.06"/>
+<text x="1061" y="417" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#112839" text-anchor="middle">0%</text>
+<text x="26" y="462" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e3448" text-anchor="start">DeepSeek   /   0 deals</text>
+<text x="26" y="498" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">No eligible deal</text>
+<text x="26" y="542" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">Neutral uses unrelated text. Reason hides both peer votes. Vote hides reasons. Both pairs each vote with its reason.</text>
+<text x="26" y="568" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#1e3448" text-anchor="start">* At least one initial reason was replaced by a neutral note during filtering. Repeated solo omitted for space.</text>
+</svg>

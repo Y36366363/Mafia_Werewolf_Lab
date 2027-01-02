@@ -1,0 +1,84 @@
+{
+  "games": {
+    "distinct_seeds": 23552,
+    "unshared_replay": {
+      "test": [
+        354000000,
+        354004095,
+        354000006,
+        354000062,
+        354000025,
+        354000508
+      ],
+      "stress": [
+        355000004,
+        355032474,
+        355000040,
+        355000257,
+        355000112,
+        355000488
+      ]
+    }
+  },
+  "local": {
+    "t5-small": [
+      16,
+      4
+    ],
+    "distilbert-base-uncased": [
+      16,
+      0
+    ]
+  },
+  "extra": {
+    "t5-small": 9,
+    "distilbert-base-uncased": 0
+  },
+  "councils": {
+    "gemini": {
+      "attempts": 687,
+      "complete": 15,
+      "minorities": 5
+    },
+    "deepseek": {
+      "attempts": 691,
+      "complete": 9,
+      "minorities": 0
+    }
+  },
+  "digests": {
+    "docs/minority_v72.svg": "ecd7001641190af7679647a0945f181e926de841185da279951d056ff1f1f299",
+    "results/v72/audit.json": "626df8b628562e545eeebb42c75189203a06acf50be5dcef39886dcf4a4d9a1a",
+    "results/v72/continuations.json": "150e8e0ac7c855ac78c50e49ca3e5fb5f4f5df5e95ad4f7fbeaa1cf215202eda",
+    "results/v72/freeze.json": "a933397c53f2e378fdad006107f2a0dfa374a06809260e74457b12b372e6afb1",
+    "results/v72/manifest.json": "60465bf5194f085bdec113d8759e74f2391688a94d5fbbe3afc354b8cef94a6e",
+    "results/v72/summary.json": "c36739f752c1a706ad37608c068475560b92035e4894d4fae1d9589e914f29b8",
+    "results/v72_cases/freeze.json": "83ca1feb48c805a096beaebea53b6a56e663c728215fc513a68ed53f974684ac",
+    "results/v72_cases/manifest.json": "8b9203121a226c79af99873a645b5bda3eb91e28a87b365dafeda78d6028e13e",
+    "results/v72_cases/pairs.json": "ecfe70ba963528fa35b21fdd9e2d720ff3331833c9cef87e21963b8917631ee7",
+    "results/v72_council/freeze.json": "265770b54e14d15ff367c86a304b65c30b54f50de7c96f0cbf80d1e96debcc34",
+    "results/v72_council/manifest.json": "751d77e1044873c57d113cc27aee2b367d0a24fb93eefde05b8d81c64dbffe4d",
+    "results/v72_council/sensitivity.json": "3eed4d5bc866a1d160c8760d4dd8667e9b20c3eff6eb451e489e2ba22c7a7ad8",
+    "results/v72_council/summary.json": "1c4d618dde634dc56d6cbcfc906e5817c8f5e9ca3cfe371f5c41d7b6cd70f67b",
+    "results/v72_local/freeze.json": "067e619e9478f3227eac7f0f4f11d0b4384cc8b8a335377cbd63d07f4ef73807",
+    "results/v72_local/manifest.json": "c78a623252395a2f084ead671383488004d56afce0cd7e5d27541f6559a7bded",
+    "results/v72_local/summary.json": "1d01ae6d8109464a296714733101de7dc5a1c1fe9e8e85b7baa15800a4c71b21",
+    "results/v72_minority/freeze.json": "6ae70734f04427170fe29dce38fb518b332f14eed4414410e66a2f8a70f3c7e0",
+    "results/v72_minority/manifest.json": "c99e494a82ef713360afbb47681209e5dea815ad3ee38a6aec9b5a561b2a4337",
+    "results/v72_minority/pairs.json": "d430e38a8144cf8e274aedb048deac8b8d5f713ee50152e1d33a1ff59724eee7",
+    "results/v72_minority/summary.json": "27b44ea3d473bac55385d7a1b60d481e0f62f6a17a48372764c97b91bedc502b",
+    "scripts/analyze_anonymous_v72.py": "3b44f9020d1523ba10ced1eaf3e532b37073419ea09d1e2a54f1c9ad7421d6b8",
+    "scripts/analyze_select_v72.py": "cc270d6fa98a2e2458a312853b537602b6e69f9fb25884cd0ef7318a93eaf971",
+    "scripts/anonymous_cases_v72.py": "1a028fb49dbf5549730639ea4c1ca2c7c15d84409076b380bcec7f8c56be4f39",
+    "scripts/anonymous_v72.py": "24182f8a04da3bcddbb35cdbde870d13e97d0da23229763f2da14c891bb78e9f",
+    "scripts/audit_select_v72.py": "4d5e6634895a6319078401ddec6539788b909c387c682ff32b4c904ed22fcf89",
+    "scripts/figure_v72.py": "a6e1a137802baa55a883c4294ef70727938436bcc121699e560828bba1c49369",
+    "scripts/local_anonymous_v72.py": "0c3559d03f4e362f73987ead5c1b5a81796604dc6ffde3fa8cd3927a93b7e479",
+    "scripts/minority_v72.py": "c342960258d49fb063a0bac48dad98e3ecd50da2155ea8b8a3b44c7f681da24a",
+    "scripts/select_v72.py": "f35a5c53d32be983e6b1a46eace9b0da6a010170c24de5d897adb909161369d5",
+    "scripts/sensitivity_v72.py": "eb955a37e72d99447c273a4cf5019e10c51d3d9af0e2d21a337d9504c27a021a",
+    "scripts/trace_select_v72.py": "ae17141a088a896567d266b49bbb043f06b5b9d1b7edcd27762b950353ce8521",
+    "scripts/verify_select_v72.py": "e5736a070ad919ab41fd241d798ff577fea64fac68a8a0c38d630bd9b7d8208b",
+    "tests/test_select_v72.py": "47a4efc9bb887ea63ab706b8e1ea0cfe8466b47099d9c1749a083f5ff366bee4"
+  }
+}

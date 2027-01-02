@@ -1,0 +1,283 @@
+{
+  "test": {
+    "counts": {
+      "deals": 4096,
+      "police_active": 1087,
+      "police_effect": 148,
+      "unchanged": 3708,
+      "mafia_total": 24576,
+      "mafia_active": 11086,
+      "mafia_effect": 1793,
+      "same_exile": 51,
+      "acted": 54,
+      "raw": 5,
+      "pass_vote": 49,
+      "hit_other": 0,
+      "silence_retarget": 44,
+      "watch_retarget": 8,
+      "recipient_retarget": 8,
+      "joint_retarget": 5,
+      "prefix_retarget": 1
+    },
+    "examples": {
+      "silence1": {
+        "seed": 354000025,
+        "roles": "mpmcpccpcccpcmmc",
+        "edits": [
+          [
+            1,
+            14,
+            13,
+            14,
+            null
+          ]
+        ],
+        "exile": 14,
+        "before": 4,
+        "after": 1
+      },
+      "watch-1": {
+        "seed": 354000508,
+        "roles": "cccmcpppmmpccccm",
+        "edits": [
+          [
+            6,
+            15,
+            7,
+            15,
+            7
+          ]
+        ],
+        "exile": 15,
+        "before": 14,
+        "after": 6
+      },
+      "recipient-1": {
+        "seed": 354000508,
+        "roles": "cccmcpppmmpccccm",
+        "edits": [
+          [
+            6,
+            15,
+            7,
+            15,
+            7
+          ]
+        ],
+        "exile": 15,
+        "before": 14,
+        "after": 7
+      },
+      "silence-1": {
+        "seed": 354001928,
+        "roles": "mcpcccmpcmmpccpc",
+        "edits": [
+          [
+            7,
+            0,
+            8,
+            0,
+            null
+          ]
+        ],
+        "exile": 0,
+        "before": 15,
+        "after": 7
+      },
+      "joint-1": {
+        "seed": 354002958,
+        "roles": "ccccpcccpmcpmmmp",
+        "edits": [
+          [
+            11,
+            13,
+            9,
+            13,
+            null
+          ]
+        ],
+        "exile": 13,
+        "before": 11,
+        "after": 0
+      }
+    },
+    "variability": {
+      "all": {
+        "value_sd": 0.0005829495080433396,
+        "gap_sd": 0.0005618158417142345,
+        "p_mean_tv": 0.0525675364988729,
+        "q_mean_tv": 0.05319352455184165
+      },
+      "gate": {
+        "value_sd": 0.0002772887980494027,
+        "gap_sd": 0.00028445366721817047,
+        "p_mean_tv": 0.02309711280290367,
+        "q_mean_tv": 0.03022095171586236
+      }
+    }
+  },
+  "stress": {
+    "counts": {
+      "deals": 3072,
+      "police_active": 877,
+      "police_effect": 90,
+      "unchanged": 2705,
+      "mafia_total": 18432,
+      "mafia_active": 11881,
+      "mafia_effect": 2108,
+      "same_exile": 161,
+      "acted": 173,
+      "raw": 14,
+      "pass_vote": 159,
+      "hit_other": 0,
+      "silence_retarget": 122,
+      "joint_retarget": 32,
+      "watch_retarget": 35,
+      "recipient_retarget": 36
+    },
+    "examples": {
+      "watch-1": {
+        "seed": 355001199,
+        "roles": "pppmmpccccmccccm",
+        "edits": [
+          [
+            1,
+            10,
+            2,
+            10,
+            2
+          ]
+        ],
+        "exile": 10,
+        "before": 9,
+        "after": 1
+      },
+      "recipient-1": {
+        "seed": 355001199,
+        "roles": "pppmmpccccmccccm",
+        "edits": [
+          [
+            1,
+            10,
+            2,
+            10,
+            2
+          ]
+        ],
+        "exile": 10,
+        "before": 9,
+        "after": 2
+      },
+      "joint-1": {
+        "seed": 355002835,
+        "roles": "cpmcccpmmmpccpcc",
+        "edits": [
+          [
+            6,
+            8,
+            2,
+            8,
+            null
+          ]
+        ],
+        "exile": 8,
+        "before": 6,
+        "after": 11
+      },
+      "silence1": {
+        "seed": 355003452,
+        "roles": "ccpcccccmpmppmcm",
+        "edits": [
+          [
+            9,
+            15,
+            13,
+            15,
+            null
+          ]
+        ],
+        "exile": 15,
+        "before": 3,
+        "after": 9
+      },
+      "joint1": {
+        "seed": 355004868,
+        "roles": "ppcmmpcccmmccccp",
+        "edits": [
+          [
+            1,
+            10,
+            2,
+            10,
+            null
+          ]
+        ],
+        "exile": 10,
+        "before": 1,
+        "after": 2
+      },
+      "watch1": {
+        "seed": 355004868,
+        "roles": "ppcmmpcccmmccccp",
+        "edits": [
+          [
+            1,
+            10,
+            2,
+            10,
+            null
+          ]
+        ],
+        "exile": 10,
+        "before": 1,
+        "after": 2
+      },
+      "recipient1": {
+        "seed": 355004868,
+        "roles": "ppcmmpcccmmccccp",
+        "edits": [
+          [
+            1,
+            10,
+            2,
+            10,
+            null
+          ]
+        ],
+        "exile": 10,
+        "before": 1,
+        "after": 2
+      },
+      "silence-1": {
+        "seed": 355006153,
+        "roles": "pcccpcmmppcccmmc",
+        "edits": [
+          [
+            4,
+            13,
+            5,
+            13,
+            null
+          ]
+        ],
+        "exile": 13,
+        "before": 12,
+        "after": 4
+      }
+    },
+    "variability": {
+      "all": {
+        "value_sd": 0.00022864250564765782,
+        "gap_sd": 0.00025548671038610994,
+        "p_mean_tv": 0.0525675364988729,
+        "q_mean_tv": 0.05319352455184165
+      },
+      "gate": {
+        "value_sd": 0.0001636567453712659,
+        "gap_sd": 0.00011738230924398609,
+        "p_mean_tv": 0.02309711280290367,
+        "q_mean_tv": 0.03022095171586236
+      }
+    }
+  }
+}

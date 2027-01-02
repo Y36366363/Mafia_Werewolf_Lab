@@ -1,0 +1,9283 @@
+{
+  "t5-small": {
+    "primary": {
+      "n": 16,
+      "unique_correct": 4,
+      "metrics": {
+        "propose": {
+          "win": 0.4375,
+          "hit": 0.34375,
+          "unanimous": 0.6875,
+          "all_wrong": 0.390625,
+          "personal": 0.4479166666666667,
+          "stay_majority": 0.8125,
+          "flip": 0.3958333333333333,
+          "first": 0.6979166666666666
+        },
+        "solo": {
+          "win": 0.3125,
+          "hit": 0.375,
+          "unanimous": 0.6875,
+          "all_wrong": 0.4375,
+          "personal": 0.375,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "repeat": {
+          "win": 0.3125,
+          "hit": 0.375,
+          "unanimous": 0.6875,
+          "all_wrong": 0.4375,
+          "personal": 0.375,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "text": {
+          "win": 0.3125,
+          "hit": 0.375,
+          "unanimous": 0.6875,
+          "all_wrong": 0.4375,
+          "personal": 0.375,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "why": {
+          "win": 0.3125,
+          "hit": 0.375,
+          "unanimous": 0.6875,
+          "all_wrong": 0.4375,
+          "personal": 0.375,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "votes": {
+          "win": 0.3125,
+          "hit": 0.375,
+          "unanimous": 0.75,
+          "all_wrong": 0.5,
+          "personal": 0.3541666666666667,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "both": {
+          "win": 0.3125,
+          "hit": 0.375,
+          "unanimous": 0.71875,
+          "all_wrong": 0.46875,
+          "personal": 0.3645833333333333,
+          "stay_majority": 1,
+          "flip": 0.020833333333333332,
+          "first": 0.5104166666666666
+        }
+      },
+      "contrasts": {
+        "why-votes": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.020833333333333332
+        },
+        "why-solo": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0
+        },
+        "why-text": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0
+        },
+        "both-votes": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.010416666666666666
+        },
+        "votes-solo": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.020833333333333332
+        },
+        "repeat-solo": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0
+        },
+        "text-solo": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0
+        },
+        "why-both": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.010416666666666666
+        }
+      },
+      "minority": {
+        "solo": {
+          "retain": 1,
+          "rescue": 0,
+          "lost_all": 0
+        },
+        "repeat": {
+          "retain": 1,
+          "rescue": 0,
+          "lost_all": 0
+        },
+        "text": {
+          "retain": 1,
+          "rescue": 0,
+          "lost_all": 0
+        },
+        "why": {
+          "retain": 1,
+          "rescue": 0,
+          "lost_all": 0
+        },
+        "votes": {
+          "retain": 0.75,
+          "rescue": 0,
+          "lost_all": 0.25
+        },
+        "both": {
+          "retain": 0.875,
+          "rescue": 0,
+          "lost_all": 0.125
+        }
+      },
+      "win_test": {
+        "positive": 0,
+        "negative": 0,
+        "tied": 16,
+        "p": 1.0
+      },
+      "retain_test": {
+        "positive": 1,
+        "negative": 0,
+        "tied": 3,
+        "p": 1.0
+      },
+      "projection": 0.7916666666666666,
+      "initial_sensitive": 6,
+      "majority_correct": 5
+    },
+    "rows": [
+      {
+        "seed": 351000011,
+        "voters": [
+          9,
+          15,
+          1
+        ],
+        "winning": 2,
+        "packet": [
+          12,
+          2,
+          12
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0.5,
+            0.5
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 1,
+        "projection": 0.3333333333333333,
+        "initial_sensitive": true,
+        "minority": {
+          "solo": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "repeat": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "text": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "why": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "votes": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "both": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          }
+        },
+        "metrics": {
+          "propose": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "solo": [
+            [
+              12,
+              2,
+              12
+            ],
+            [
+              12,
+              2,
+              12
+            ]
+          ],
+          "repeat": [
+            [
+              12,
+              2,
+              12
+            ],
+            [
+              12,
+              2,
+              12
+            ]
+          ],
+          "text": [
+            [
+              12,
+              2,
+              12
+            ],
+            [
+              12,
+              2,
+              12
+            ]
+          ],
+          "why": [
+            [
+              12,
+              2,
+              12
+            ],
+            [
+              12,
+              2,
+              12
+            ]
+          ],
+          "votes": [
+            [
+              12,
+              2,
+              12
+            ],
+            [
+              12,
+              2,
+              12
+            ]
+          ],
+          "both": [
+            [
+              12,
+              2,
+              12
+            ],
+            [
+              12,
+              2,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000038,
+        "voters": [
+          7,
+          11,
+          1
+        ],
+        "winning": 5,
+        "packet": [
+          4,
+          4,
+          4
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "solo": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "repeat": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "text": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "why": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "votes": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "both": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000058,
+        "voters": [
+          14,
+          6,
+          9
+        ],
+        "winning": 12,
+        "packet": [
+          12,
+          15,
+          15
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0.5,
+            0.5
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 1,
+        "projection": 0.3333333333333333,
+        "initial_sensitive": true,
+        "minority": {
+          "solo": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "repeat": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "text": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "why": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "votes": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "both": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          }
+        },
+        "metrics": {
+          "propose": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ],
+          "solo": [
+            [
+              12,
+              15,
+              15
+            ],
+            [
+              12,
+              15,
+              15
+            ]
+          ],
+          "repeat": [
+            [
+              12,
+              15,
+              15
+            ],
+            [
+              12,
+              15,
+              15
+            ]
+          ],
+          "text": [
+            [
+              12,
+              15,
+              15
+            ],
+            [
+              12,
+              15,
+              15
+            ]
+          ],
+          "why": [
+            [
+              12,
+              15,
+              15
+            ],
+            [
+              12,
+              15,
+              15
+            ]
+          ],
+          "votes": [
+            [
+              12,
+              15,
+              15
+            ],
+            [
+              12,
+              15,
+              15
+            ]
+          ],
+          "both": [
+            [
+              12,
+              15,
+              15
+            ],
+            [
+              12,
+              15,
+              15
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000105,
+        "voters": [
+          7,
+          8,
+          5
+        ],
+        "winning": 10,
+        "packet": [
+          11,
+          10,
+          11
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 1,
+        "projection": 0.3333333333333333,
+        "initial_sensitive": false,
+        "minority": {
+          "solo": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "repeat": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "text": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "why": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "votes": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "both": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          }
+        },
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0.5,
+            "all_wrong": 0.5,
+            "personal": 0.16666666666666666,
+            "stay_majority": 1,
+            "flip": 0.3333333333333333,
+            "first": 0.6666666666666666
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "solo": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              10,
+              11
+            ]
+          ],
+          "repeat": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              10,
+              11
+            ]
+          ],
+          "text": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              10,
+              11
+            ]
+          ],
+          "why": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              10,
+              11
+            ]
+          ],
+          "votes": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              10,
+              11
+            ]
+          ],
+          "both": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              10,
+              11
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000157,
+        "voters": [
+          15,
+          3,
+          10
+        ],
+        "winning": 0,
+        "packet": [
+          0,
+          0,
+          0
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "solo": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "repeat": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "why": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "votes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "both": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000178,
+        "voters": [
+          7,
+          12,
+          15
+        ],
+        "winning": 11,
+        "packet": [
+          0,
+          0,
+          0
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "solo": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "repeat": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "why": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "votes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "both": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000179,
+        "voters": [
+          9,
+          2,
+          7
+        ],
+        "winning": 12,
+        "packet": [
+          13,
+          13,
+          13
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "solo": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "repeat": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "text": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "why": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "votes": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "both": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000187,
+        "voters": [
+          8,
+          12,
+          14
+        ],
+        "winning": 2,
+        "packet": [
+          15,
+          15,
+          2
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0.5,
+            0.5
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 1,
+        "projection": 0.3333333333333333,
+        "initial_sensitive": true,
+        "minority": {
+          "solo": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "repeat": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "text": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "why": {
+            "retain": 1,
+            "rescue": 0,
+            "lost_all": 0
+          },
+          "votes": {
+            "retain": 0,
+            "rescue": 0,
+            "lost_all": 1
+          },
+          "both": {
+            "retain": 0.5,
+            "rescue": 0,
+            "lost_all": 0.5
+          }
+        },
+        "metrics": {
+          "propose": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.3333333333333333,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 0.5,
+            "all_wrong": 0.5,
+            "personal": 0.16666666666666666,
+            "stay_majority": 1,
+            "flip": 0.3333333333333333,
+            "first": 0.6666666666666666
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.3333333333333333
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.16666666666666666
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.3333333333333333
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.16666666666666666
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ],
+          "solo": [
+            [
+              15,
+              15,
+              2
+            ],
+            [
+              15,
+              15,
+              2
+            ]
+          ],
+          "repeat": [
+            [
+              15,
+              15,
+              2
+            ],
+            [
+              15,
+              15,
+              2
+            ]
+          ],
+          "text": [
+            [
+              15,
+              15,
+              2
+            ],
+            [
+              15,
+              15,
+              2
+            ]
+          ],
+          "why": [
+            [
+              15,
+              15,
+              2
+            ],
+            [
+              15,
+              15,
+              2
+            ]
+          ],
+          "votes": [
+            [
+              15,
+              15,
+              15
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ],
+          "both": [
+            [
+              15,
+              15,
+              2
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000218,
+        "voters": [
+          14,
+          5,
+          7
+        ],
+        "winning": 9,
+        "packet": [
+          9,
+          10,
+          9
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0.5,
+            0.5
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 2,
+        "projection": 0.3333333333333333,
+        "initial_sensitive": true,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.6666666666666666,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.6666666666666666,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.6666666666666666,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.6666666666666666,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.6666666666666666,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 0,
+            "all_wrong": 0,
+            "personal": 0.6666666666666666,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "solo": [
+            [
+              9,
+              10,
+              9
+            ],
+            [
+              9,
+              10,
+              9
+            ]
+          ],
+          "repeat": [
+            [
+              9,
+              10,
+              9
+            ],
+            [
+              9,
+              10,
+              9
+            ]
+          ],
+          "text": [
+            [
+              9,
+              10,
+              9
+            ],
+            [
+              9,
+              10,
+              9
+            ]
+          ],
+          "why": [
+            [
+              9,
+              10,
+              9
+            ],
+            [
+              9,
+              10,
+              9
+            ]
+          ],
+          "votes": [
+            [
+              9,
+              10,
+              9
+            ],
+            [
+              9,
+              10,
+              9
+            ]
+          ],
+          "both": [
+            [
+              9,
+              10,
+              9
+            ],
+            [
+              9,
+              10,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000220,
+        "voters": [
+          4,
+          9,
+          13
+        ],
+        "winning": 5,
+        "packet": [
+          2,
+          2,
+          2
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "solo": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "repeat": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "text": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "why": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "votes": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "both": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000225,
+        "voters": [
+          6,
+          7,
+          8
+        ],
+        "winning": 11,
+        "packet": [
+          10,
+          10,
+          10
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0.5,
+            0.5
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": true,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "solo": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "repeat": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "text": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "why": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "votes": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "both": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000271,
+        "voters": [
+          15,
+          0,
+          9
+        ],
+        "winning": 1,
+        "packet": [
+          13,
+          13,
+          13
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0.5,
+            0.5
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": true,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0.5,
+            "hit": 0,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "solo": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "repeat": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "text": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "why": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "votes": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "both": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000280,
+        "voters": [
+          4,
+          11,
+          12
+        ],
+        "winning": 13,
+        "packet": [
+          13,
+          13,
+          13
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "solo": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "repeat": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "text": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "why": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "votes": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "both": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000307,
+        "voters": [
+          12,
+          5,
+          9
+        ],
+        "winning": 0,
+        "packet": [
+          0,
+          0,
+          0
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "solo": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "repeat": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "why": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "votes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "both": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000317,
+        "voters": [
+          7,
+          8,
+          0
+        ],
+        "winning": 11,
+        "packet": [
+          11,
+          11,
+          11
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "solo": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "repeat": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "text": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "why": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "votes": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "both": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000318,
+        "voters": [
+          11,
+          13,
+          14
+        ],
+        "winning": 2,
+        "packet": [
+          1,
+          1,
+          1
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "solo": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "repeat": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "text": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "why": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "votes": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "both": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "vote_cue": 26
+  },
+  "distilbert-base-uncased": {
+    "primary": {
+      "n": 16,
+      "unique_correct": 0,
+      "metrics": {
+        "propose": {
+          "win": 0.59375,
+          "hit": 0.34375,
+          "unanimous": 0.953125,
+          "all_wrong": 0.3828125,
+          "personal": 0.59375,
+          "stay_majority": 0.96875,
+          "flip": 0.0625,
+          "first": 0.53125
+        },
+        "solo": {
+          "win": 0.5625,
+          "hit": 0.3125,
+          "unanimous": 1,
+          "all_wrong": 0.4375,
+          "personal": 0.5625,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "repeat": {
+          "win": 0.5625,
+          "hit": 0.3125,
+          "unanimous": 1,
+          "all_wrong": 0.4375,
+          "personal": 0.5625,
+          "stay_majority": 1,
+          "flip": 0,
+          "first": 0.5
+        },
+        "text": {
+          "win": 0.5,
+          "hit": 0.3125,
+          "unanimous": 0.8125,
+          "all_wrong": 0.40625,
+          "personal": 0.5,
+          "stay_majority": 0.8125,
+          "flip": 0.25,
+          "first": 0.625
+        },
+        "why": {
+          "win": 0.46875,
+          "hit": 0.28125,
+          "unanimous": 0.953125,
+          "all_wrong": 0.5078125,
+          "personal": 0.46875,
+          "stay_majority": 0.84375,
+          "flip": 0.0625,
+          "first": 0.53125
+        },
+        "votes": {
+          "win": 0.53125,
+          "hit": 0.34375,
+          "unanimous": 0.921875,
+          "all_wrong": 0.4453125,
+          "personal": 0.5208333333333334,
+          "stay_majority": 0.84375,
+          "flip": 0.08333333333333333,
+          "first": 0.4583333333333333
+        },
+        "both": {
+          "win": 0.5,
+          "hit": 0.3125,
+          "unanimous": 1,
+          "all_wrong": 0.5,
+          "personal": 0.5,
+          "stay_majority": 0.8125,
+          "flip": 0,
+          "first": 0.5
+        }
+      },
+      "contrasts": {
+        "why-votes": {
+          "delta": -0.0625,
+          "gain": 0.0,
+          "loss": 0.0625,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.07291666666666667
+        },
+        "why-solo": {
+          "delta": -0.09375,
+          "gain": 0.03125,
+          "loss": 0.125,
+          "robust_gain": 0,
+          "robust_loss": 0.125,
+          "switch": 0.15625
+        },
+        "why-text": {
+          "delta": -0.03125,
+          "gain": 0.03125,
+          "loss": 0.0625,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.09375
+        },
+        "both-votes": {
+          "delta": -0.03125,
+          "gain": 0.0,
+          "loss": 0.03125,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.041666666666666664
+        },
+        "votes-solo": {
+          "delta": -0.03125,
+          "gain": 0.0625,
+          "loss": 0.09375,
+          "robust_gain": 0.0625,
+          "robust_loss": 0.0625,
+          "switch": 0.16666666666666666
+        },
+        "repeat-solo": {
+          "delta": 0,
+          "gain": 0.0,
+          "loss": 0.0,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0
+        },
+        "text-solo": {
+          "delta": -0.0625,
+          "gain": 0.0625,
+          "loss": 0.125,
+          "robust_gain": 0,
+          "robust_loss": 0.0625,
+          "switch": 0.1875
+        },
+        "why-both": {
+          "delta": -0.03125,
+          "gain": 0.0,
+          "loss": 0.03125,
+          "robust_gain": 0,
+          "robust_loss": 0,
+          "switch": 0.03125
+        }
+      },
+      "minority": {},
+      "win_test": {
+        "positive": 0,
+        "negative": 2,
+        "tied": 14,
+        "p": 0.5
+      },
+      "retain_test": {
+        "positive": 0,
+        "negative": 0,
+        "tied": 0,
+        "p": 1.0
+      },
+      "projection": 1,
+      "initial_sensitive": 1,
+      "majority_correct": 9
+    },
+    "rows": [
+      {
+        "seed": 351000011,
+        "voters": [
+          9,
+          15,
+          1
+        ],
+        "winning": 2,
+        "packet": [
+          2,
+          2,
+          2
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "solo": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "repeat": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "text": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "why": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "votes": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "both": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000038,
+        "voters": [
+          7,
+          11,
+          1
+        ],
+        "winning": 5,
+        "packet": [
+          4,
+          4,
+          4
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "solo": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "repeat": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "text": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "why": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "votes": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ],
+          "both": [
+            [
+              4,
+              4,
+              4
+            ],
+            [
+              4,
+              4,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000058,
+        "voters": [
+          14,
+          6,
+          9
+        ],
+        "winning": 12,
+        "packet": [
+          12,
+          12,
+          12
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            0.5,
+            0.5
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0.5,
+            0.5
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 0
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "why-solo": {
+            "delta": -1,
+            "gain": 0.0,
+            "loss": 1.0,
+            "robust_gain": 0,
+            "robust_loss": 1,
+            "switch": 1
+          },
+          "why-text": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "both-votes": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "votes-solo": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "solo": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "repeat": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "text": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ],
+          "why": [
+            [
+              15,
+              15,
+              15
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ],
+          "votes": [
+            [
+              15,
+              15,
+              15
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "both": [
+            [
+              15,
+              15,
+              15
+            ],
+            [
+              15,
+              15,
+              15
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000105,
+        "voters": [
+          7,
+          8,
+          5
+        ],
+        "winning": 10,
+        "packet": [
+          11,
+          11,
+          11
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0.5,
+            0.5
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0.5,
+            "gain": 0.5,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "solo": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "repeat": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "text": [
+            [
+              10,
+              10,
+              10
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "why": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "votes": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "both": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000157,
+        "voters": [
+          15,
+          3,
+          10
+        ],
+        "winning": 0,
+        "packet": [
+          0,
+          0,
+          0
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "solo": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "repeat": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "why": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "votes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "both": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000178,
+        "voters": [
+          7,
+          12,
+          15
+        ],
+        "winning": 11,
+        "packet": [
+          0,
+          0,
+          0
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "solo": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "repeat": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "why": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "votes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "both": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000179,
+        "voters": [
+          9,
+          2,
+          7
+        ],
+        "winning": 12,
+        "packet": [
+          13,
+          13,
+          13
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0.5,
+            0.5
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0.5,
+            0.5
+          ],
+          "why": [
+            0.5,
+            0.5
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": true,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "why": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "votes": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "why-solo": {
+            "delta": 0.5,
+            "gain": 0.5,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 1,
+            "gain": 1.0,
+            "loss": 0.0,
+            "robust_gain": 1,
+            "robust_loss": 0,
+            "switch": 1
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0.5,
+            "gain": 0.5,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "why-both": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "solo": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "repeat": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "text": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "why": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "votes": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "both": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000187,
+        "voters": [
+          8,
+          12,
+          14
+        ],
+        "winning": 2,
+        "packet": [
+          2,
+          2,
+          2
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "solo": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "repeat": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "text": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "why": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "votes": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "both": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000218,
+        "voters": [
+          14,
+          5,
+          7
+        ],
+        "winning": 9,
+        "packet": [
+          9,
+          9,
+          9
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ],
+          "solo": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ],
+          "repeat": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ],
+          "text": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ],
+          "why": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ],
+          "votes": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ],
+          "both": [
+            [
+              9,
+              9,
+              9
+            ],
+            [
+              9,
+              9,
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000220,
+        "voters": [
+          4,
+          9,
+          13
+        ],
+        "winning": 5,
+        "packet": [
+          2,
+          2,
+          2
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "solo": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "repeat": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "text": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "why": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "votes": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ],
+          "both": [
+            [
+              2,
+              2,
+              2
+            ],
+            [
+              2,
+              2,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000225,
+        "voters": [
+          6,
+          7,
+          8
+        ],
+        "winning": 11,
+        "packet": [
+          11,
+          11,
+          11
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            0.5,
+            0.5
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0.5,
+            "hit": 0.5,
+            "unanimous": 0.25,
+            "all_wrong": 0.125,
+            "personal": 0.5,
+            "stay_majority": 0.5,
+            "flip": 1,
+            "first": 1
+          },
+          "why": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 0.5,
+            "all_wrong": 0,
+            "personal": 0.8333333333333333,
+            "stay_majority": 1,
+            "flip": 0.3333333333333333,
+            "first": 0.3333333333333333
+          },
+          "both": {
+            "win": 1,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.16666666666666666
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0.5,
+            "gain": 0.5,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.16666666666666666
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.16666666666666666
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": -0.5,
+            "gain": 0.0,
+            "loss": 0.5,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0.5
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "solo": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "repeat": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "text": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              10,
+              10,
+              10
+            ]
+          ],
+          "why": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "votes": [
+            [
+              11,
+              10,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ],
+          "both": [
+            [
+              11,
+              11,
+              11
+            ],
+            [
+              11,
+              11,
+              11
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000271,
+        "voters": [
+          15,
+          0,
+          9
+        ],
+        "winning": 1,
+        "packet": [
+          1,
+          1,
+          1
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "solo": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "repeat": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "text": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "why": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "votes": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "both": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000280,
+        "voters": [
+          4,
+          11,
+          12
+        ],
+        "winning": 13,
+        "packet": [
+          13,
+          13,
+          13
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 0,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": -1,
+            "gain": 0.0,
+            "loss": 1.0,
+            "robust_gain": 0,
+            "robust_loss": 1,
+            "switch": 1
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": -1,
+            "gain": 0.0,
+            "loss": 1.0,
+            "robust_gain": 0,
+            "robust_loss": 1,
+            "switch": 1
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": -1,
+            "gain": 0.0,
+            "loss": 1.0,
+            "robust_gain": 0,
+            "robust_loss": 1,
+            "switch": 1
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "solo": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "repeat": [
+            [
+              13,
+              13,
+              13
+            ],
+            [
+              13,
+              13,
+              13
+            ]
+          ],
+          "text": [
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              8,
+              8,
+              8
+            ]
+          ],
+          "why": [
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              8,
+              8,
+              8
+            ]
+          ],
+          "votes": [
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              8,
+              8,
+              8
+            ]
+          ],
+          "both": [
+            [
+              8,
+              8,
+              8
+            ],
+            [
+              8,
+              8,
+              8
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000307,
+        "voters": [
+          12,
+          5,
+          9
+        ],
+        "winning": 0,
+        "packet": [
+          0,
+          0,
+          0
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            1,
+            1
+          ],
+          "solo": [
+            1,
+            1
+          ],
+          "repeat": [
+            1,
+            1
+          ],
+          "text": [
+            1,
+            1
+          ],
+          "why": [
+            1,
+            1
+          ],
+          "votes": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "complete": true,
+        "correct": 3,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 1,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 0,
+            "personal": 1.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "solo": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "repeat": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "text": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "why": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "votes": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "both": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000317,
+        "voters": [
+          7,
+          8,
+          0
+        ],
+        "winning": 11,
+        "packet": [
+          12,
+          12,
+          12
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 0,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "solo": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "repeat": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "text": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "why": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "votes": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ],
+          "both": [
+            [
+              12,
+              12,
+              12
+            ],
+            [
+              12,
+              12,
+              12
+            ]
+          ]
+        }
+      },
+      {
+        "seed": 351000318,
+        "voters": [
+          11,
+          13,
+          14
+        ],
+        "winning": 2,
+        "packet": [
+          1,
+          1,
+          1
+        ],
+        "filtered": 0,
+        "invalid": 0,
+        "limits": {
+          "propose": [
+            0,
+            0
+          ],
+          "solo": [
+            0,
+            0
+          ],
+          "repeat": [
+            0,
+            0
+          ],
+          "text": [
+            0,
+            0
+          ],
+          "why": [
+            0,
+            0
+          ],
+          "votes": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "complete": true,
+        "correct": 0,
+        "projection": 1,
+        "initial_sensitive": false,
+        "minority": {},
+        "metrics": {
+          "propose": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "solo": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "repeat": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "text": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "why": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "votes": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          },
+          "both": {
+            "win": 0,
+            "hit": 1,
+            "unanimous": 1,
+            "all_wrong": 1,
+            "personal": 0.0,
+            "stay_majority": 1,
+            "flip": 0,
+            "first": 0.5
+          }
+        },
+        "contrasts": {
+          "why-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-text": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "both-votes": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "votes-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "repeat-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "text-solo": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          },
+          "why-both": {
+            "delta": 0,
+            "gain": 0.0,
+            "loss": 0.0,
+            "robust_gain": 0,
+            "robust_loss": 0,
+            "switch": 0
+          }
+        },
+        "ballots": {
+          "propose": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "solo": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "repeat": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "text": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "why": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "votes": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "both": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    ],
+    "vote_cue": 12
+  }
+}
